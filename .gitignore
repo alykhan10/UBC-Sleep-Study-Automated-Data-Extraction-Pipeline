@@ -1,0 +1,15 @@
+# Virtual environments
+   .venv/
+   venv/
+   __pycache__/
+   *.pyc
+
+   # Data and generated outputs (keep directory structure via .gitkeep if desired)
+   data/input/*.pdf
+   data/output/
+   logs/
+
+   # OS / IDE files
+   .DS_Store
+   .vscode/
+   .idea/

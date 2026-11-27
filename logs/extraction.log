@@ -1,0 +1,127 @@
+2026-11-27 05:10:12,250 [INFO] Found 1 PDFs to process.
+2026-11-27 05:10:12,452 [INFO] Extracting tables from Cederberg_2022.pdf...
+2026-11-27 05:10:12,452 [INFO] detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-11-27 05:10:12,814 [INFO] Going to convert document batch...
+2026-11-27 05:10:12,815 [INFO] Initializing pipeline for StandardPdfPipeline with options hash 748d17c592611beeaa4f6757b1c0e4d3
+2026-11-27 05:10:12,823 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 05:10:12,825 [INFO] Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-11-27 05:10:12,832 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 05:10:12,943 [INFO] Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-11-27 05:10:12,955 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 05:10:12,958 [INFO] Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-11-27 05:10:16,033 [INFO] Initializing Transformers object-detection engine
+2026-11-27 05:10:16,033 [INFO] Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+2026-11-27 05:10:16,033 [INFO] Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-11-27 05:10:16,288 [INFO] HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,390 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,479 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/tree/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,579 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:16,579 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-27 05:10:16,600 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2F.gitattributes=&etag=%22a6344aac8c09253b3b630fb776ae94478aa0275b%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,619 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2F.gitattributes=&etag=%22a6344aac8c09253b3b630fb776ae94478aa0275b%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,629 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:16,639 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:16,649 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2Fconfig.json=&etag=%2298434d37ace2399b824d685b0795ab7a68e53dd2%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,659 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:16,659 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2Fpreprocessor_config.json=&etag=%22fcdff16b42e5ebc51d28f59184490c6eff91a88b%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,669 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2FREADME.md=&etag=%222c5b32c47fb9789ed49606988f58bc4741a731ab%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,669 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2Fconfig.json=&etag=%2298434d37ace2399b824d685b0795ab7a68e53dd2%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,679 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:16,680 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2Fpreprocessor_config.json=&etag=%22fcdff16b42e5ebc51d28f59184490c6eff91a88b%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,689 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2FREADME.md=&etag=%222c5b32c47fb9789ed49606988f58bc4741a731ab%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,699 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2Fdocling_heron_400.png=&etag=%22d7a3a823e847c4b091ef0094bf9840129f167a62%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,717 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-layout-heron/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png?%2Fdocling-project%2Fdocling-layout-heron%2Fresolve%2F8f39ad3c0b4c58e9c2d2c84a38465abf757272d8%2Fdocling_heron_400.png=&etag=%22d7a3a823e847c4b091ef0094bf9840129f167a62%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:16,979 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/xet-read-token/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8 "HTTP/1.1 200 OK"
+2026-11-27 05:10:25,868 [INFO] Downloaded model docling-project/docling-layout-heron to C:\Users\alykh\.cache\huggingface\hub\models--docling-project--docling-layout-heron\snapshots\8f39ad3c0b4c58e9c2d2c84a38465abf757272d8 in 9.84 sec.
+2026-11-27 05:10:25,868 [INFO] Accelerator device: 'cpu'
+2026-11-27 05:10:34,619 [INFO] Transformers engine ready (device=cpu, dtype=torch.float32)
+2026-11-27 05:10:34,632 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 05:10:34,636 [INFO] Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+2026-11-27 05:10:34,636 [INFO] Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-11-27 05:10:34,827 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+2026-11-27 05:10:34,917 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/tree/fc0f2d45e2218ea24bce5045f58a389aed16dc23?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,008 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitattributes "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:35,027 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitattributes?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2F.gitattributes=&etag=%22575b058b45230d48a06df9b1944f4bd40949db1d%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,037 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:35,047 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitattributes?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2F.gitattributes=&etag=%22575b058b45230d48a06df9b1944f4bd40949db1d%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,057 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/config.json?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2Fconfig.json=&etag=%224dc84c9101238bb955158144660155da99438490%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,057 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/xet-read-token/fc0f2d45e2218ea24bce5045f58a389aed16dc23 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,067 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:35,077 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/config.json?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2Fconfig.json=&etag=%224dc84c9101238bb955158144660155da99438490%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,087 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/README.md?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2FREADME.md=&etag=%22887b06ffad8cc669c554c6bebd703ba7bd11a417%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,087 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/fast/tm_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:35,107 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts%2Ftableformer%2Ffast%2Ftm_config.json?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2Fmodel_artifacts%2Ftableformer%2Ffast%2Ftm_config.json=&etag=%22d02c5889d288b8baefd42e9e4da094f0cea07bbe%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,107 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/README.md?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2FREADME.md=&etag=%22887b06ffad8cc669c554c6bebd703ba7bd11a417%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,117 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/accurate/tm_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:35,127 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts%2Ftableformer%2Ffast%2Ftm_config.json?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2Fmodel_artifacts%2Ftableformer%2Ffast%2Ftm_config.json=&etag=%22d02c5889d288b8baefd42e9e4da094f0cea07bbe%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,137 [INFO] HTTP Request: HEAD https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitignore "HTTP/1.1 307 Temporary Redirect"
+2026-11-27 05:10:35,137 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts%2Ftableformer%2Faccurate%2Ftm_config.json?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2Fmodel_artifacts%2Ftableformer%2Faccurate%2Ftm_config.json=&etag=%225036aa114b9393f607440cb0f6cc54229b5b30e1%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,159 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitignore?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2F.gitignore=&etag=%229430eb3c89847aa8f80af5c96df3c348fca6da63%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,159 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts%2Ftableformer%2Faccurate%2Ftm_config.json?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2Fmodel_artifacts%2Ftableformer%2Faccurate%2Ftm_config.json=&etag=%225036aa114b9393f607440cb0f6cc54229b5b30e1%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:35,178 [INFO] HTTP Request: GET https://huggingface.co/api/resolve-cache/models/docling-project/docling-models/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitignore?%2Fdocling-project%2Fdocling-models%2Fresolve%2Ffc0f2d45e2218ea24bce5045f58a389aed16dc23%2F.gitignore=&etag=%229430eb3c89847aa8f80af5c96df3c348fca6da63%22 "HTTP/1.1 200 OK"
+2026-11-27 05:10:45,973 [INFO] Downloaded model docling-project/docling-models to C:\Users\alykh\.cache\huggingface\hub\models--docling-project--docling-models\snapshots\fc0f2d45e2218ea24bce5045f58a389aed16dc23 in 11.34 sec.
+2026-11-27 05:10:46,059 [INFO] Accelerator device: 'cpu'
+2026-11-27 05:10:47,282 [INFO] Processing document Cederberg_2022.pdf
+2026-11-27 05:11:52,337 [INFO] Finished converting document Cederberg_2022.pdf in 99.88 sec.
+2026-11-27 05:11:53,232 [INFO] Saved Cederberg_2022.json (6 tables extracted).
+2026-11-27 06:08:58,961 [INFO] Found 1 PDFs to process.
+2026-11-27 06:09:46,763 [INFO] Found 1 PDFs to process.
+2026-11-27 06:09:47,295 [INFO] detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-11-27 06:09:47,935 [INFO] Going to convert document batch...
+2026-11-27 06:09:47,936 [INFO] Initializing pipeline for StandardPdfPipeline with options hash a581ddc2b0c2bfd7b014df73ffd3e475
+2026-11-27 06:09:47,957 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:09:47,994 [INFO] Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-11-27 06:09:48,004 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:09:48,223 [INFO] Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-11-27 06:09:48,237 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:09:48,242 [INFO] Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-11-27 06:09:55,492 [INFO] Initializing Transformers object-detection engine
+2026-11-27 06:09:55,492 [INFO] Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+2026-11-27 06:09:55,492 [INFO] Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-11-27 06:09:55,778 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-11-27 06:09:55,803 [INFO] Model docling-project/docling-layout-heron already cached at C:\Users\alykh\.cache\huggingface\hub\models--docling-project--docling-layout-heron\snapshots\8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-11-27 06:09:55,803 [INFO] Accelerator device: 'cpu'
+2026-11-27 06:10:12,686 [INFO] Transformers engine ready (device=cpu, dtype=torch.float32)
+2026-11-27 06:10:12,702 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:10:12,767 [INFO] Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+2026-11-27 06:10:12,767 [INFO] Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-11-27 06:10:12,896 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+2026-11-27 06:10:12,919 [INFO] Model docling-project/docling-models already cached at C:\Users\alykh\.cache\huggingface\hub\models--docling-project--docling-models\snapshots\fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-11-27 06:10:12,965 [INFO] Accelerator device: 'cpu'
+2026-11-27 06:10:13,465 [INFO] Processing document Cederberg_2022.pdf
+2026-11-27 06:10:45,557 [INFO] Finished converting document Cederberg_2022.pdf in 58.26 sec.
+2026-11-27 06:10:48,545 [INFO] Saved Cederberg_2022.json (6 tables extracted).
+2026-11-27 06:17:15,219 [INFO] Found 1 PDFs to process.
+2026-11-27 06:17:15,491 [INFO] detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-11-27 06:17:16,028 [INFO] Going to convert document batch...
+2026-11-27 06:17:16,029 [INFO] Initializing pipeline for StandardPdfPipeline with options hash a7f78cb25e73b084fd66dcf044bc676c
+2026-11-27 06:17:16,156 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:17:16,203 [INFO] Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-11-27 06:17:16,223 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:17:16,343 [INFO] Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-11-27 06:17:16,362 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:17:16,385 [INFO] Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-11-27 06:17:21,648 [INFO] Initializing Transformers object-detection engine
+2026-11-27 06:17:21,648 [INFO] Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+2026-11-27 06:17:21,648 [INFO] Fetching model docling-project/docling-layout-heron (revision: main)...
+2026-11-27 06:17:21,950 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+2026-11-27 06:17:21,973 [INFO] Model docling-project/docling-layout-heron already cached at C:\Users\alykh\.cache\huggingface\hub\models--docling-project--docling-layout-heron\snapshots\8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+2026-11-27 06:17:21,973 [INFO] Accelerator device: 'cpu'
+2026-11-27 06:17:34,015 [INFO] Transformers engine ready (device=cpu, dtype=torch.float32)
+2026-11-27 06:17:34,024 [INFO] Loading plugin 'docling_defaults'
+2026-11-27 06:17:34,087 [INFO] Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+2026-11-27 06:17:34,087 [INFO] Fetching model docling-project/docling-models (revision: v2.3.0)...
+2026-11-27 06:17:34,214 [INFO] HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+2026-11-27 06:17:34,221 [INFO] Model docling-project/docling-models already cached at C:\Users\alykh\.cache\huggingface\hub\models--docling-project--docling-models\snapshots\fc0f2d45e2218ea24bce5045f58a389aed16dc23
+2026-11-27 06:17:34,254 [INFO] Accelerator device: 'cpu'
+2026-11-27 06:17:34,501 [INFO] Processing document Cederberg_2022.pdf
+2026-11-27 06:18:07,927 [INFO] Finished converting document Cederberg_2022.pdf in 52.44 sec.
+2026-11-27 06:18:08,320 [INFO] Saved Cederberg_2022.json (6 tables extracted).
+2026-11-27 07:35:50,110 [INFO] Found 1 PDFs to process.
+2026-11-27 07:35:50,111 [INFO] Using cached extraction for Cederberg_2022.pdf.
+2026-11-27 07:35:50,516 [INFO] Excel workbook saved to: E:\Data Transfer\Aly Khan\Professional\2026\UBC Sleep Disorder Clinic\Tasks\Data Extraction\data\output\SleepStudies_Extracted.xlsx
+2026-11-27 07:44:03,526 [INFO] Found 1 PDFs to process.
+2026-11-27 07:44:03,526 [INFO] Using cached extraction for Cederberg_2022.pdf.
+2026-11-27 07:44:47,180 [INFO] Found 1 PDFs to process.
+2026-11-27 07:44:47,180 [INFO] Using cached extraction for Cederberg_2022.pdf.
+2026-11-27 07:44:47,204 [INFO] Excel workbook saved to: E:\Data Transfer\Aly Khan\Professional\2026\UBC Sleep Disorder Clinic\Tasks\Data Extraction\data\output\SleepStudies_Extracted.xlsx

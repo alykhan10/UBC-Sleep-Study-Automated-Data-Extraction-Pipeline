@@ -1,0 +1,1017 @@
+{
+  "metadata": {
+    "paper_id": "Cederberg_2022",
+    "title": "Proteomic Biomarkers of the Apnea Hypopnea Index and Obstructive Sleep Apnea: Insights into the Pathophysiology of Presence, Severity, and Treatment Response",
+    "authors": "Katie L. J. Cederberg, Umaer Hanif, Vicente Peris Sempere, Julien Hédou, Eileen B. Leary, Logan D. Schneider, Ling Lin, Jing Zhang, Anne M. Morse, Adam Blackman, Paula K. Schweitzer, Suresh Kotagal, Richard Bogan, Clete A. Kushida, Yo-El S. Ju, Nayia Petousi, Chris D. Turnbull, Emmanuel Mignot and The STAGES Cohort Investigator Group",
+    "year": 2022,
+    "doi": "10.3390/ijms23147983",
+    "page_count": 19,
+    "page_1_header_text": "Citation: Cederberg, K.L.J.; Hanif, U.;\nPeris Sempere, V.; Hédou, J.; Leary,\nE.B.; Schneider, L.D.; Lin, L.; Zhang,\nJ.; Morse, A.M.; Blackman, A.; et al.\nProteomic Biomarkers of the Apnea\nHypopnea Index and Obstructive\nSleep Apnea: Insights into the\nPathophysiology of Presence,\nSeverity, and Treatment Response.\nInt. J. Mol. Sci. 2022, 23, 7983.\nhttps://doi.org/10.3390/ijms23147983\nAcademic Editors: David Gozal,\nRene Cortese and Sina A. Gharib\nReceived: 24 June 2022\nAccepted: 17 July 2022\nPublished: 20 July 2022\nPublisher’s Note: MDPI stays neutral\nwith regard to jurisdictional claims in\npublished maps and institutional afﬁl-\niations.\nCopyright:\n© 2022 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed\nunder\nthe\nterms\nand\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\n \nInternational Journal of \nMolecular Sciences\nArticle\nProteomic Biomarkers of the Apnea Hypopnea Index and\nObstructive Sleep Apnea: Insights into the Pathophysiology of\nPresence, Severity, and Treatment Response\nKatie L. J. Cederberg 1\n, Umaer Hanif 1,2,3, Vicente Peris Sempere 1, Julien Hédou 1, Eileen B. Leary 1,4\n,\nLogan D. Schneider 1,5,6, Ling Lin 1, Jing Zhang 1, Anne M. Morse 7, Adam Blackman 8, Paula K. Schweitzer 9,\nSuresh Kotagal 10, Richard Bogan 11\n, Clete A. Kushida 1, Yo-El S. Ju 12,13,14, Nayia Petousi 15,16,17,\nChris D. Turnbull 16,17\n, Emmanuel Mignot 1,* and The STAGES Cohort Inv"
+  },
+  "extraction": {
+    "paper_id": "Cederberg_2022",
+    "source_file": "Cederberg_2022.pdf",
+    "table_count": 6,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1. Demographic and clinical characteristics of participants included in final analyses (n = 1391).",
+        "row_count": 35,
+        "column_count": 5,
+        "columns": [
+          "",
+          "Mean",
+          "Std",
+          "Min",
+          "Max"
+        ],
+        "rows": [
+          {
+            "": "",
+            "Mean": "Demographic Characteristics",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Age (years)",
+            "Mean": "46.1",
+            "Std": "15.2",
+            "Min": "13.0",
+            "Max": "84.0"
+          },
+          {
+            "": "Sex (M)",
+            "Mean": "720 (52%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "BMI (kg/m )",
+            "Mean": "30.9",
+            "Std": "8.7",
+            "Min": "11.9",
+            "Max": "75.0"
+          },
+          {
+            "": "Race",
+            "Mean": "",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Caucasian/White",
+            "Mean": "1112 (80%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Asian",
+            "Mean": "141 (10%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Two or More",
+            "Mean": "89 (6%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Other (Black/African American/American Indian/Alaska Native/Pacific Islander)",
+            "Mean": "49 (4%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Ethnicity (Hispanic Origin; yes)",
+            "Mean": "87 (6%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "",
+            "Mean": "Comorbidities",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Hypertension",
+            "Mean": "430 (32%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Cardiovascular Problems",
+            "Mean": "175 (13%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "High Cholesterol",
+            "Mean": "373 (27%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Diabetes II",
+            "Mean": "129 (9%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Asthma",
+            "Mean": "283 (21%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Chronic Obstructive Pulmonary Disease",
+            "Mean": "57 (4%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Other Pulmonary Problems",
+            "Mean": "52 (3%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "",
+            "Mean": "Polysomnography Outcomes",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Sleep Duration (h)",
+            "Mean": "5.6",
+            "Std": "1.7",
+            "Min": "1.0",
+            "Max": "10.2"
+          },
+          {
+            "": "AHI (number/hour)",
+            "Mean": "15.6",
+            "Std": "19.7",
+            "Min": "0.0",
+            "Max": "154.6"
+          },
+          {
+            "": "Total Apnea events (n)",
+            "Mean": "30.1",
+            "Std": "60.7",
+            "Min": "0.0",
+            "Max": "862.0"
+          },
+          {
+            "": "Average Apnea Duration (s)",
+            "Mean": "19.4",
+            "Std": "7.7",
+            "Min": "6.5",
+            "Max": "63.8"
+          },
+          {
+            "": "Total Hypopnea Events (n)",
+            "Mean": "44.3",
+            "Std": "63.1",
+            "Min": "0.0",
+            "Max": "528.0"
+          },
+          {
+            "": "Average Hypopnea Duration (s)",
+            "Mean": "20.8",
+            "Std": "7.9",
+            "Min": "0.0",
+            "Max": "71.8"
+          },
+          {
+            "": "Total Desaturations (n)",
+            "Mean": "35.8",
+            "Std": "74.8",
+            "Min": "0.0",
+            "Max": "866.0"
+          },
+          {
+            "": "Average Desaturation Duration (s)",
+            "Mean": "29.4",
+            "Std": "11.1",
+            "Min": "5.0",
+            "Max": "98.4"
+          },
+          {
+            "": "CPAP Use During PSG",
+            "Mean": "94 (7%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Previous OSA Diagnosis",
+            "Mean": "273 (20%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "CPAP/PAP Use",
+            "Mean": "98 (7%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Supplemental Oxygen Use",
+            "Mean": "11 (<1%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Prior Sleep Apnea Surgery",
+            "Mean": "8 (<1%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "",
+            "Mean": "Plasma Sample Characteristics",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Draw Period (n (%))",
+            "Mean": "455 (33%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "AM (6:00-11:59)",
+            "Mean": "455 (33%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "PM (12:00-23:59)",
+            "Mean": "936 (67%)",
+            "Std": "",
+            "Min": "",
+            "Max": ""
+          },
+          {
+            "": "Time to Blood Processing (h)",
+            "Mean": "31.0",
+            "Std": "14.0",
+            "Min": "6.8",
+            "Max": "126.3"
+          }
+        ],
+        "markdown": "|                                                    | Mean                          | Std                           | Min                           | Max                           |\n|:---------------------------------------------------|:------------------------------|:------------------------------|:------------------------------|:------------------------------|\n| Demographic Characteristics                        | Demographic Characteristics   | Demographic Characteristics   | Demographic Characteristics   | Demographic Characteristics   |\n| Age (years)                                        | 46.1                          | 15.2                          | 13.0                          | 84.0                          |\n| Sex (M) 2                                          | 720 (52%) 30.9                | 8.7                           | 11.9                          | 75.0                          |\n| BMI (kg/m ) Race Caucasian/White                   | 1112 (80%)                    |                               |                               |                               |\n| Asian                                              | 141 (10%)                     |                               |                               |                               |\n|                                                    | 89 (6%)                       |                               |                               |                               |\n| Two or More Other (Black/African American/American | 49 (4%)                       |                               |                               |                               |\n| Indian/Alaska Native/Pacific Islander)             | 87 (6%)                       |                               |                               |                               |\n| Ethnicity (Hispanic Origin; yes)                   |                               |                               |                               |                               |\n| Comorbidities                                      | Comorbidities                 | Comorbidities                 | Comorbidities                 | Comorbidities                 |\n| Hypertension                                       | 430 (32%)                     |                               |                               |                               |\n| Cardiovascular Problems                            | 175 (13%)                     |                               |                               |                               |\n| High Cholesterol                                   | 373 (27%)                     |                               |                               |                               |\n| Diabetes II                                        | 129 (9%)                      |                               |                               |                               |\n| Asthma                                             | 283 (21%)                     |                               |                               |                               |\n| Chronic Obstructive Pulmonary Disease              | 57 (4%)                       |                               |                               |                               |\n| Other Pulmonary Problems                           | 52 (3%)                       |                               |                               |                               |\n| Polysomnography Outcomes                           | Polysomnography Outcomes      | Polysomnography Outcomes      | Polysomnography Outcomes      | Polysomnography Outcomes      |\n| Sleep Duration (h)                                 | 5.6                           | 1.7                           | 1.0                           | 10.2                          |\n| AHI (number/hour)                                  | 15.6                          | 19.7                          | 0.0                           | 154.6                         |\n| Total Apnea events (n)                             | 30.1                          | 60.7                          | 0.0                           | 862.0                         |\n| Average Apnea Duration (s)                         | 19.4                          | 7.7                           | 6.5                           | 63.8                          |\n| Total Hypopnea Events (n)                          | 44.3                          | 63.1                          | 0.0                           | 528.0                         |\n| Average Hypopnea Duration (s)                      | 20.8                          | 7.9                           | 0.0                           | 71.8                          |\n| Total Desaturations (n)                            | 35.8                          | 74.8                          | 0.0                           | 866.0                         |\n| Average Desaturation Duration (s)                  | 29.4                          | 11.1                          | 5.0                           | 98.4                          |\n| CPAP Use During PSG                                | 94 (7%)                       |                               |                               |                               |\n| Previous OSA Diagnosis                             | 273 (20%)                     |                               |                               |                               |\n| CPAP/PAP Use                                       | 98 (7%)                       |                               |                               |                               |\n| Supplemental Oxygen Use                            | 11 (<1%)                      |                               |                               |                               |\n| Prior Sleep Apnea Surgery                          | 8 (<1%)                       |                               |                               |                               |\n| Plasma Sample Characteristics                      | Plasma Sample Characteristics | Plasma Sample Characteristics | Plasma Sample Characteristics | Plasma Sample Characteristics |\n| Draw Period (n (%))                                | 455 (33%)                     |                               |                               |                               |\n| AM (6:00-11:59) PM (12:00-23:59)                   | 936 (67%)                     |                               |                               |                               |\n| Time to Blood Processing (h)                       | 31.0                          | 14.0                          | 6.8                           | 126.3                         |"
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2. The 84 proteins significantly associated with the apnea-hypopnea index (AHI) after 5% FDR correction.",
+        "row_count": 17,
+        "column_count": 5,
+        "columns": [
+          "Target",
+          "UniProt ID",
+          "Entrez Gene Symbol",
+          "FDR p",
+          "β"
+        ],
+        "rows": [
+          {
+            "Target": "sE-Selectin",
+            "UniProt ID": "P16581",
+            "Entrez Gene Symbol": "SELE",
+            "FDR p": "0.000029",
+            "β": "0.06051"
+          },
+          {
+            "Target": "SHBG",
+            "UniProt ID": "P04278",
+            "Entrez Gene Symbol": "SHBG",
+            "FDR p": "0.000029",
+            "β": "-0.089355"
+          },
+          {
+            "Target": "Amyloid-like protein 1",
+            "UniProt ID": "P51693",
+            "Entrez Gene Symbol": "APLP1",
+            "FDR p": "0.000029",
+            "β": "-0.045214"
+          },
+          {
+            "Target": "Desmoglein-2",
+            "UniProt ID": "Q14126",
+            "Entrez Gene Symbol": "DSG2",
+            "FDR p": "0.000029",
+            "β": "-0.034139"
+          },
+          {
+            "Target": "tPA",
+            "UniProt ID": "P00750",
+            "Entrez Gene Symbol": "PLAT",
+            "FDR p": "0.000031",
+            "β": "0.069885"
+          },
+          {
+            "Target": "PAI-1",
+            "UniProt ID": "P05121",
+            "Entrez Gene Symbol": "SERPINE1",
+            "FDR p": "0.000036",
+            "β": "0.063664"
+          },
+          {
+            "Target": "Albumin",
+            "UniProt ID": "P02768",
+            "Entrez Gene Symbol": "ALB",
+            "FDR p": "0.000062",
+            "β": "-0.020515"
+          },
+          {
+            "Target": "SCG3",
+            "UniProt ID": "Q8WXD2",
+            "Entrez Gene Symbol": "SCG3",
+            "FDR p": "0.000162",
+            "β": "-0.033395"
+          },
+          {
+            "Target": "sCD163",
+            "UniProt ID": "Q86VB7",
+            "Entrez Gene Symbol": "CD163",
+            "FDR p": "0.000205",
+            "β": "0.042673"
+          },
+          {
+            "Target": "NEGR1.2",
+            "UniProt ID": "Q7Z3B1",
+            "Entrez Gene Symbol": "NEGR1",
+            "FDR p": "0.000225",
+            "β": "-0.018214"
+          },
+          {
+            "Target": "NEGR1.1",
+            "UniProt ID": "Q7Z3B1",
+            "Entrez Gene Symbol": "NEGR1",
+            "FDR p": "0.000225",
+            "β": "-0.018214"
+          },
+          {
+            "Target": "SEZ6L",
+            "UniProt ID": "Q9BYH1",
+            "Entrez Gene Symbol": "SEZ6L",
+            "FDR p": "0.00033",
+            "β": "-0.020777"
+          },
+          {
+            "Target": "TFPI",
+            "UniProt ID": "P10646",
+            "Entrez Gene Symbol": "TFPI",
+            "FDR p": "0.00033",
+            "β": "0.029951"
+          },
+          {
+            "Target": "Aminoacylase-1",
+            "UniProt ID": "Q03154",
+            "Entrez Gene Symbol": "ACY1",
+            "FDR p": "0.000471",
+            "β": "0.075644"
+          },
+          {
+            "Target": "P5I11",
+            "UniProt ID": "O14683",
+            "Entrez Gene Symbol": "TP53I11",
+            "FDR p": "0.001001",
+            "β": "0.085686"
+          },
+          {
+            "Target": "GP116",
+            "UniProt ID": "Q8IZF2",
+            "Entrez Gene Symbol": "ADGRF5",
+            "FDR p": "0.001001",
+            "β": "0.051286"
+          },
+          {
+            "Target": "NAR3",
+            "UniProt ID": "Q13508",
+            "Entrez Gene Symbol": "ART3",
+            "FDR p": "0.001001",
+            "β": "-0.033656"
+          }
+        ],
+        "markdown": "| Target                 | UniProt ID   | Entrez Gene Symbol   |    FDR p |         β |\n|:-----------------------|:-------------|:---------------------|---------:|----------:|\n| sE-Selectin            | P16581       | SELE                 | 2.9e-05  |  0.06051  |\n| SHBG                   | P04278       | SHBG                 | 2.9e-05  | -0.089355 |\n| Amyloid-like protein 1 | P51693       | APLP1                | 2.9e-05  | -0.045214 |\n| Desmoglein-2           | Q14126       | DSG2                 | 2.9e-05  | -0.034139 |\n| tPA                    | P00750       | PLAT                 | 3.1e-05  |  0.069885 |\n| PAI-1                  | P05121       | SERPINE1             | 3.6e-05  |  0.063664 |\n| Albumin                | P02768       | ALB                  | 6.2e-05  | -0.020515 |\n| SCG3                   | Q8WXD2       | SCG3                 | 0.000162 | -0.033395 |\n| sCD163                 | Q86VB7       | CD163                | 0.000205 |  0.042673 |\n| NEGR1.2                | Q7Z3B1       | NEGR1                | 0.000225 | -0.018214 |\n| NEGR1.1                | Q7Z3B1       | NEGR1                | 0.000225 | -0.018214 |\n| SEZ6L                  | Q9BYH1       | SEZ6L                | 0.00033  | -0.020777 |\n| TFPI                   | P10646       | TFPI                 | 0.00033  |  0.029951 |\n| Aminoacylase-1         | Q03154       | ACY1                 | 0.000471 |  0.075644 |\n| P5I11                  | O14683       | TP53I11              | 0.001001 |  0.085686 |\n| GP116                  | Q8IZF2       | ADGRF5               | 0.001001 |  0.051286 |\n| NAR3                   | Q13508       | ART3                 | 0.001001 | -0.033656 |"
+      },
+      {
+        "table_index": 3,
+        "page": 5,
+        "caption": "Table 2. Cont.",
+        "row_count": 58,
+        "column_count": 5,
+        "columns": [
+          "Target",
+          "UniProt ID",
+          "Entrez Gene Symbol",
+          "FDR p",
+          "β"
+        ],
+        "rows": [
+          {
+            "Target": "IGFBP-5",
+            "UniProt ID": "P24593",
+            "Entrez Gene Symbol": "IGFBP5",
+            "FDR p": "0.001157",
+            "β": "-0.036965"
+          },
+          {
+            "Target": "IGFBP-2",
+            "UniProt ID": "P18065",
+            "Entrez Gene Symbol": "IGFBP2",
+            "FDR p": "0.001182",
+            "β": "-0.056639"
+          },
+          {
+            "Target": "Agrin",
+            "UniProt ID": "O00468",
+            "Entrez Gene Symbol": "AGRN",
+            "FDR p": "0.001399",
+            "β": "0.030074"
+          },
+          {
+            "Target": "ADH4",
+            "UniProt ID": "P08319",
+            "Entrez Gene Symbol": "ADH4",
+            "FDR p": "0.001399",
+            "β": "0.078678"
+          },
+          {
+            "Target": "CRIP1",
+            "UniProt ID": "P50238",
+            "Entrez Gene Symbol": "CRIP1",
+            "FDR p": "0.001419",
+            "β": "0.042984"
+          },
+          {
+            "Target": "QORL1",
+            "UniProt ID": "O95825",
+            "Entrez Gene Symbol": "CRYZL1",
+            "FDR p": "0.001419",
+            "β": "0.059314"
+          },
+          {
+            "Target": "CPLX2",
+            "UniProt ID": "Q6PUV4",
+            "Entrez Gene Symbol": "CPLX2",
+            "FDR p": "0.001419",
+            "β": "-0.040126"
+          },
+          {
+            "Target": "TrATPase",
+            "UniProt ID": "P13686",
+            "Entrez Gene Symbol": "ACP5",
+            "FDR p": "0.00142",
+            "β": "0.028185"
+          },
+          {
+            "Target": "LG3BP",
+            "UniProt ID": "Q08380",
+            "Entrez Gene Symbol": "LGALS3BP",
+            "FDR p": "0.001451",
+            "β": "0.043542"
+          },
+          {
+            "Target": "TMCC3",
+            "UniProt ID": "Q9ULS5",
+            "Entrez Gene Symbol": "TMCC3",
+            "FDR p": "0.001893",
+            "β": "0.04806"
+          },
+          {
+            "Target": "Adiponectin",
+            "UniProt ID": "Q15848",
+            "Entrez Gene Symbol": "ADIPOQ",
+            "FDR p": "0.00193",
+            "β": "-0.048973"
+          },
+          {
+            "Target": "Retinal dehydrogenase 1",
+            "UniProt ID": "P00352",
+            "Entrez Gene Symbol": "ALDH1A1",
+            "FDR p": "0.002368",
+            "β": "0.050139"
+          },
+          {
+            "Target": "ECOP",
+            "UniProt ID": "Q96AW1",
+            "Entrez Gene Symbol": "VOPP1",
+            "FDR p": "0.002368",
+            "β": "-0.03208"
+          },
+          {
+            "Target": "RGMB",
+            "UniProt ID": "Q6NW40",
+            "Entrez Gene Symbol": "RGMB",
+            "FDR p": "0.002787",
+            "β": "-0.01764"
+          },
+          {
+            "Target": "IL-1F6",
+            "UniProt ID": "Q9UHA7",
+            "Entrez Gene Symbol": "IL36A",
+            "FDR p": "0.004977",
+            "β": "0.049501"
+          },
+          {
+            "Target": "MXRA8",
+            "UniProt ID": "Q9BRK3",
+            "Entrez Gene Symbol": "MXRA8",
+            "FDR p": "0.005084",
+            "β": "-0.021983"
+          },
+          {
+            "Target": "Apo F",
+            "UniProt ID": "Q13790",
+            "Entrez Gene Symbol": "APOF",
+            "FDR p": "0.005695",
+            "β": "-0.049634"
+          },
+          {
+            "Target": "DCNL5",
+            "UniProt ID": "Q9BTE7",
+            "Entrez Gene Symbol": "DCUN1D5",
+            "FDR p": "0.005695",
+            "β": "0.034994"
+          },
+          {
+            "Target": "TGF-b R III",
+            "UniProt ID": "Q03167",
+            "Entrez Gene Symbol": "TGFBR3",
+            "FDR p": "0.006",
+            "β": "-0.017724"
+          },
+          {
+            "Target": "DKK3",
+            "UniProt ID": "Q9UBP4",
+            "Entrez Gene Symbol": "DKK3",
+            "FDR p": "0.006746",
+            "β": "-0.022198"
+          },
+          {
+            "Target": "BGLR",
+            "UniProt ID": "P08236",
+            "Entrez Gene Symbol": "GUSB",
+            "FDR p": "0.006973",
+            "β": "0.05775"
+          },
+          {
+            "Target": "ALDOB",
+            "UniProt ID": "P05062",
+            "Entrez Gene Symbol": "ALDOB",
+            "FDR p": "0.006973",
+            "β": "0.060758"
+          },
+          {
+            "Target": "NG36",
+            "UniProt ID": "Q96KQ7",
+            "Entrez Gene Symbol": "EHMT2",
+            "FDR p": "0.006973",
+            "β": "-0.034322"
+          },
+          {
+            "Target": "GLTD2",
+            "UniProt ID": "A6NH11",
+            "Entrez Gene Symbol": "GLTPD2",
+            "FDR p": "0.00784",
+            "β": "0.025655"
+          },
+          {
+            "Target": "SSRA",
+            "UniProt ID": "P43307",
+            "Entrez Gene Symbol": "SSR1",
+            "FDR p": "0.008692",
+            "β": "0.023203"
+          },
+          {
+            "Target": "LSAMP Nectin-like protein 3",
+            "UniProt ID": "Q13449 Q8N3J6",
+            "Entrez Gene Symbol": "LSAMP CADM2",
+            "FDR p": "0.009783 0.009832",
+            "β": "-0.016283 -0.028616"
+          },
+          {
+            "Target": "Nectin-like protein 3",
+            "UniProt ID": "Q8N3J6",
+            "Entrez Gene Symbol": "CADM2",
+            "FDR p": "0.009832",
+            "β": "-0.028616"
+          },
+          {
+            "Target": "ADH1G",
+            "UniProt ID": "P00326",
+            "Entrez Gene Symbol": "ADH1C",
+            "FDR p": "0.010797",
+            "β": "0.082389"
+          },
+          {
+            "Target": "Keratin 7",
+            "UniProt ID": "P08729",
+            "Entrez Gene Symbol": "KRT7",
+            "FDR p": "0.011084",
+            "β": ""
+          },
+          {
+            "Target": "ADH1A",
+            "UniProt ID": "P07327",
+            "Entrez Gene Symbol": "ADH1A",
+            "FDR p": "0.012978",
+            "β": "-0.035521 0.048781"
+          },
+          {
+            "Target": "Notch-3",
+            "UniProt ID": "Q9UM47",
+            "Entrez Gene Symbol": "NOTCH3",
+            "FDR p": "0.013526",
+            "β": "-0.016603"
+          },
+          {
+            "Target": "WISP-2",
+            "UniProt ID": "O76076",
+            "Entrez Gene Symbol": "WISP2",
+            "FDR p": "0.013526",
+            "β": "-0.02948"
+          },
+          {
+            "Target": "ATF6B",
+            "UniProt ID": "Q99941",
+            "Entrez Gene Symbol": "ATF6B",
+            "FDR p": "0.014183",
+            "β": "0.021569"
+          },
+          {
+            "Target": "Siglec-7",
+            "UniProt ID": "Q9Y286",
+            "Entrez Gene Symbol": "SIGLEC7",
+            "FDR p": "0.014183",
+            "β": "0.019849"
+          },
+          {
+            "Target": "HTRA1",
+            "UniProt ID": "Q92743",
+            "Entrez Gene Symbol": "HTRA1",
+            "FDR p": "0.014939",
+            "β": "0.02271"
+          },
+          {
+            "Target": "GPDA",
+            "UniProt ID": "P21695",
+            "Entrez Gene Symbol": "GPD1",
+            "FDR p": "0.015466",
+            "β": "0.041435"
+          },
+          {
+            "Target": "LECT2",
+            "UniProt ID": "O14960",
+            "Entrez Gene Symbol": "LECT2",
+            "FDR p": "0.015466",
+            "β": "0.040275"
+          },
+          {
+            "Target": "UNC5H4",
+            "UniProt ID": "Q6UXZ4",
+            "Entrez Gene Symbol": "UNC5D",
+            "FDR p": "0.015833",
+            "β": "-0.040023"
+          },
+          {
+            "Target": "CNTFR alpha",
+            "UniProt ID": "P26992",
+            "Entrez Gene Symbol": "CNTFR",
+            "FDR p": "0.016",
+            "β": "-0.018317"
+          },
+          {
+            "Target": "CRP",
+            "UniProt ID": "P02741",
+            "Entrez Gene Symbol": "CRP",
+            "FDR p": "0.016692",
+            "β": "0.085334"
+          },
+          {
+            "Target": "TSG-6",
+            "UniProt ID": "P98066",
+            "Entrez Gene Symbol": "TNFAIP6",
+            "FDR p": "0.017048",
+            "β": "-0.036688"
+          },
+          {
+            "Target": "CRDL1",
+            "UniProt ID": "Q9BU40",
+            "Entrez Gene Symbol": "CHRDL1",
+            "FDR p": "0.017249",
+            "β": "-0.019389"
+          },
+          {
+            "Target": "EphB6",
+            "UniProt ID": "O15197",
+            "Entrez Gene Symbol": "EPHB6",
+            "FDR p": "0.017249",
+            "β": "-0.014918"
+          },
+          {
+            "Target": "SERC",
+            "UniProt ID": "Q9Y617",
+            "Entrez Gene Symbol": "PSAT1",
+            "FDR p": "0.019394",
+            "β": "0.059281"
+          },
+          {
+            "Target": "APEL",
+            "UniProt ID": "Q9ULZ1",
+            "Entrez Gene Symbol": "APLN",
+            "FDR p": "0.019471",
+            "β": "0.017664"
+          },
+          {
+            "Target": "Factor I",
+            "UniProt ID": "P05156",
+            "Entrez Gene Symbol": "CFI",
+            "FDR p": "0.019664",
+            "β": "0.010343"
+          },
+          {
+            "Target": "NOTUM",
+            "UniProt ID": "Q6P988",
+            "Entrez Gene Symbol": "NOTUM",
+            "FDR p": "0.021415",
+            "β": "0.031373"
+          },
+          {
+            "Target": "TICN3",
+            "UniProt ID": "Q9BQ16",
+            "Entrez Gene Symbol": "SPOCK3",
+            "FDR p": "0.02557",
+            "β": "0.04362"
+          },
+          {
+            "Target": "SDC3",
+            "UniProt ID": "O75056",
+            "Entrez Gene Symbol": "SDC3",
+            "FDR p": "0.026477",
+            "β": "0.024861"
+          },
+          {
+            "Target": "TPMT",
+            "UniProt ID": "P51580",
+            "Entrez Gene Symbol": "TPMT",
+            "FDR p": "0.029611",
+            "β": "0.024919"
+          },
+          {
+            "Target": "SLIK1",
+            "UniProt ID": "Q96PX8",
+            "Entrez Gene Symbol": "SLITRK1",
+            "FDR p": "0.030448",
+            "β": "-0.035068"
+          },
+          {
+            "Target": "Cathepsin A",
+            "UniProt ID": "P10619",
+            "Entrez Gene Symbol": "CTSA",
+            "FDR p": "0.031241",
+            "β": "0.037457"
+          },
+          {
+            "Target": "IGF-II receptor",
+            "UniProt ID": "P11717",
+            "Entrez Gene Symbol": "IGF2R",
+            "FDR p": "0.036093",
+            "β": "0.018009"
+          },
+          {
+            "Target": "DUSP13",
+            "UniProt ID": "Q6B8I1",
+            "Entrez Gene Symbol": "DUSP13",
+            "FDR p": "0.036472",
+            "β": "-0.032443"
+          },
+          {
+            "Target": "SCG1",
+            "UniProt ID": "P05060",
+            "Entrez Gene Symbol": "CHGB",
+            "FDR p": "0.037039",
+            "β": "-0.020791"
+          },
+          {
+            "Target": "Cytochrome P450 3A4.2",
+            "UniProt ID": "P08684",
+            "Entrez Gene Symbol": "CYP3A4",
+            "FDR p": "0.03901",
+            "β": "0.030195"
+          },
+          {
+            "Target": "Cytochrome P450 3A4.1",
+            "UniProt ID": "P08684",
+            "Entrez Gene Symbol": "CYP3A4",
+            "FDR p": "0.03901",
+            "β": "0.030195"
+          },
+          {
+            "Target": "HEM4",
+            "UniProt ID": "P10746",
+            "Entrez Gene Symbol": "UROS",
+            "FDR p": "0.039722",
+            "β": "0.027314"
+          },
+          {
+            "Target": "GGT2",
+            "UniProt ID": "P36268",
+            "Entrez Gene Symbol": "GGT2",
+            "FDR p": "0.039722",
+            "β": "0.047757"
+          }
+        ],
+        "markdown": "| Target                      | UniProt ID    | Entrez Gene Symbol   | FDR p             | β                   |\n|:----------------------------|:--------------|:---------------------|:------------------|:--------------------|\n| IGFBP-5                     | P24593        | IGFBP5               | 0.001157          | -0.036965           |\n| IGFBP-2                     | P18065        | IGFBP2               | 0.001182          | -0.056639           |\n| Agrin                       | O00468        | AGRN                 | 0.001399          | 0.030074            |\n| ADH4                        | P08319        | ADH4                 | 0.001399          | 0.078678            |\n| CRIP1                       | P50238        | CRIP1                | 0.001419          | 0.042984            |\n| QORL1                       | O95825        | CRYZL1               | 0.001419          | 0.059314            |\n| CPLX2                       | Q6PUV4        | CPLX2                | 0.001419          | -0.040126           |\n| TrATPase                    | P13686        | ACP5                 | 0.00142           | 0.028185            |\n| LG3BP                       | Q08380        | LGALS3BP             | 0.001451          | 0.043542            |\n| TMCC3                       | Q9ULS5        | TMCC3                | 0.001893          | 0.04806             |\n| Adiponectin                 | Q15848        | ADIPOQ               | 0.00193           | -0.048973           |\n| Retinal dehydrogenase 1     | P00352        | ALDH1A1              | 0.002368          | 0.050139            |\n| ECOP                        | Q96AW1        | VOPP1                | 0.002368          | -0.03208            |\n| RGMB                        | Q6NW40        | RGMB                 | 0.002787          | -0.01764            |\n| IL-1F6                      | Q9UHA7        | IL36A                | 0.004977          | 0.049501            |\n| MXRA8                       | Q9BRK3        | MXRA8                | 0.005084          | -0.021983           |\n| Apo F                       | Q13790        | APOF                 | 0.005695          | -0.049634           |\n| DCNL5                       | Q9BTE7        | DCUN1D5              | 0.005695          | 0.034994            |\n| TGF-b R III                 | Q03167        | TGFBR3               | 0.006             | -0.017724           |\n| DKK3                        | Q9UBP4        | DKK3                 | 0.006746          | -0.022198           |\n| BGLR                        | P08236        | GUSB                 | 0.006973          | 0.05775             |\n| ALDOB                       | P05062        | ALDOB                | 0.006973          | 0.060758            |\n| NG36                        | Q96KQ7        | EHMT2                | 0.006973          | -0.034322           |\n| GLTD2                       | A6NH11        | GLTPD2               | 0.00784           | 0.025655            |\n| SSRA                        | P43307        | SSR1                 | 0.008692          | 0.023203            |\n| LSAMP Nectin-like protein 3 | Q13449 Q8N3J6 | LSAMP CADM2          | 0.009783 0.009832 | -0.016283 -0.028616 |\n| ADH1G                       | P00326        | ADH1C                | 0.010797          | 0.082389            |\n| Keratin 7                   | P08729        | KRT7                 | 0.011084          |                     |\n| ADH1A                       | P07327        | ADH1A                | 0.012978          | -0.035521 0.048781  |\n| Notch-3                     | Q9UM47        | NOTCH3               | 0.013526          | -0.016603           |\n| WISP-2                      | O76076        | WISP2                | 0.013526          | -0.02948            |\n| ATF6B                       | Q99941        | ATF6B                | 0.014183          | 0.021569            |\n| Siglec-7                    | Q9Y286        | SIGLEC7              | 0.014183          | 0.019849            |\n| HTRA1                       | Q92743        | HTRA1                | 0.014939          | 0.02271             |\n| GPDA                        | P21695        | GPD1                 | 0.015466          | 0.041435            |\n| LECT2                       | O14960        | LECT2                | 0.015466          | 0.040275            |\n| UNC5H4                      | Q6UXZ4        | UNC5D                | 0.015833          | -0.040023           |\n| CNTFR alpha                 | P26992        | CNTFR                | 0.016             | -0.018317           |\n| CRP                         | P02741        | CRP                  | 0.016692          | 0.085334            |\n| TSG-6                       | P98066        | TNFAIP6              | 0.017048          | -0.036688           |\n| CRDL1                       | Q9BU40        | CHRDL1               | 0.017249          | -0.019389           |\n| EphB6                       | O15197        | EPHB6                | 0.017249          | -0.014918           |\n| SERC                        | Q9Y617        | PSAT1                | 0.019394          | 0.059281            |\n| APEL                        | Q9ULZ1        | APLN                 | 0.019471          | 0.017664            |\n| Factor I                    | P05156        | CFI                  | 0.019664          | 0.010343            |\n| NOTUM                       | Q6P988        | NOTUM                | 0.021415          | 0.031373            |\n| TICN3                       | Q9BQ16        | SPOCK3               | 0.02557           | 0.04362             |\n|                             | O75056        | SDC3                 | 0.026477          | 0.024861            |\n| SDC3 TPMT                   | P51580        | TPMT                 | 0.029611          | 0.024919            |\n| SLIK1                       | Q96PX8        | SLITRK1              | 0.030448          | -0.035068           |\n| Cathepsin A                 | P10619        | CTSA                 | 0.031241          | 0.037457            |\n| IGF-II receptor             | P11717        | IGF2R                | 0.036093          | 0.018009            |\n| DUSP13                      | Q6B8I1        | DUSP13               | 0.036472          | -0.032443           |\n| SCG1                        | P05060        | CHGB                 | 0.037039          | -0.020791           |\n| Cytochrome P450 3A4.2       | P08684        | CYP3A4               | 0.03901           | 0.030195 0.030195   |\n| Cytochrome P450 3A4.1 HEM4  | P08684 P10746 | CYP3A4 UROS          | 0.03901 0.039722  | 0.027314            |\n|                             | P36268        | GGT2                 | 0.039722          | 0.047757            |\n| GGT2                        |               |                      |                   |                     |"
+      },
+      {
+        "table_index": 4,
+        "page": 6,
+        "caption": "Table 2. Cont.",
+        "row_count": 8,
+        "column_count": 5,
+        "columns": [
+          "Target",
+          "UniProt ID",
+          "Entrez Gene Symbol",
+          "FDR p",
+          "β"
+        ],
+        "rows": [
+          {
+            "Target": "JTB",
+            "UniProt ID": "O76095",
+            "Entrez Gene Symbol": "JTB",
+            "FDR p": "0.041075",
+            "β": "-0.016475"
+          },
+          {
+            "Target": "TPP1",
+            "UniProt ID": "O14773",
+            "Entrez Gene Symbol": "TPP1",
+            "FDR p": "0.042957",
+            "β": "0.025119"
+          },
+          {
+            "Target": "CBPM",
+            "UniProt ID": "P14384",
+            "Entrez Gene Symbol": "CPM",
+            "FDR p": "0.042957",
+            "β": "0.021753"
+          },
+          {
+            "Target": "ARMEL",
+            "UniProt ID": "Q49AH0",
+            "Entrez Gene Symbol": "CDNF",
+            "FDR p": "0.044989",
+            "β": "-0.02417"
+          },
+          {
+            "Target": "AZGP1",
+            "UniProt ID": "P25311",
+            "Entrez Gene Symbol": "AZGP1",
+            "FDR p": "0.044989",
+            "β": "-0.014643"
+          },
+          {
+            "Target": "Coagulation factor IXab",
+            "UniProt ID": "P00740",
+            "Entrez Gene Symbol": "F9",
+            "FDR p": "0.046407",
+            "β": "0.021377"
+          },
+          {
+            "Target": "Macrophage mannose receptor",
+            "UniProt ID": "P22897",
+            "Entrez Gene Symbol": "MRC1",
+            "FDR p": "0.046663",
+            "β": "0.01932"
+          },
+          {
+            "Target": "PGD2 synthase",
+            "UniProt ID": "P41222",
+            "Entrez Gene Symbol": "PTGDS",
+            "FDR p": "0.049592",
+            "β": "-0.024343"
+          }
+        ],
+        "markdown": "| Target                      | UniProt ID   | Entrez Gene Symbol   |    FDR p |         β |\n|:----------------------------|:-------------|:---------------------|---------:|----------:|\n| JTB                         | O76095       | JTB                  | 0.041075 | -0.016475 |\n| TPP1                        | O14773       | TPP1                 | 0.042957 |  0.025119 |\n| CBPM                        | P14384       | CPM                  | 0.042957 |  0.021753 |\n| ARMEL                       | Q49AH0       | CDNF                 | 0.044989 | -0.02417  |\n| AZGP1                       | P25311       | AZGP1                | 0.044989 | -0.014643 |\n| Coagulation factor IXab     | P00740       | F9                   | 0.046407 |  0.021377 |\n| Macrophage mannose receptor | P22897       | MRC1                 | 0.046663 |  0.01932  |\n| PGD2 synthase               | P41222       | PTGDS                | 0.049592 | -0.024343 |"
+      },
+      {
+        "table_index": 5,
+        "page": 7,
+        "caption": "6. Effect of CPAP and Supplemental Oxygen on Protein Markers \nTable 3. Performance metrics of a machine learning classifier for moderate-to-severe OSA (AHI ≥ 15)\ntrained on 974 samples (331 cases, 643 controls) and validated on 417 samples (142 cases, 275 controls).",
+        "row_count": 3,
+        "column_count": 6,
+        "columns": [
+          "Model",
+          "F1",
+          "Accuracy",
+          "Sensitivity",
+          "Specificity",
+          "AUC"
+        ],
+        "rows": [
+          {
+            "Model": "1. Proteins + Demographics",
+            "F1": "0.598",
+            "Accuracy": "0.664",
+            "Sensitivity": "0.732",
+            "Specificity": "0.629",
+            "AUC": "0.741"
+          },
+          {
+            "Model": "2. Proteins",
+            "F1": "0.603",
+            "Accuracy": "0.669",
+            "Sensitivity": "0.739",
+            "Specificity": "0.633",
+            "AUC": "0.741"
+          },
+          {
+            "Model": "3. Demographics",
+            "F1": "0.566",
+            "Accuracy": "0.635",
+            "Sensitivity": "0.697",
+            "Specificity": "0.604",
+            "AUC": "0.700"
+          }
+        ],
+        "markdown": "| Model         |    F1 |   Accuracy |   Sensitivity |   Specificity |   AUC |\\n|:---------------------------|------:|-----------:|--------------:|--------------:|------:|\\n| 1. Proteins + Demographics | 0.598 |      0.664 |         0.732 |         0.629 | 0.741 |\\n| 2. Proteins                | 0.603 |      0.669 |         0.739 |         0.633 | 0.741  |\\n| 3. Demographics            | 0.566 |      0.635 |         0.697 |         0.604 | 0.7   |\"                                                     | comparison, we F1              | only used the paired Accuracy   | 84 proteins samples tests Sensitivity   | previously comparing pre- Specificity   | shown to be and post- AUC   |\n|:---------------------------------------------------------------------------|:-------------------------------|:--------------------------------|:----------------------------------------|:----------------------------------------|:----------------------------|\n| with total AHI. intervention protein expression 1. Proteins + Demographics | Nonparametric identified 0.598 | 5 proteins 0.664                | significantly 0.732                     | reduced 0.629                           | following use 0.741         |\n| 2. Proteins                                                                | 0.603                          | 0.669                           | 0.739                                   | 0.633                                   | 0.741                       |\n| CPAP/PAP: CRP (change 3. Demographics                                      | = -12.3%; 0.566                | p = 0.004), 0.635               | PAI-1 (change 0.697                     | = -10.6%; 0.604                         | p = 0.007), 0.700           |"
+      },
+      {
+        "table_index": 6,
+        "page": 9,
+        "caption": "Table 4. Performance metrics of a machine learning classifier using only the 5 replicated proteins that were also CPAP responsive for moderate-to-severe OSA (AHI ≥ 15) trained on 974 samples (331 cases, 643 controls) and validated on 417 samples (142 cases, 275 controls).",
+        "row_count": 3,
+        "column_count": 6,
+        "columns": [
+          "All Proteins Model",
+          "F1",
+          "Accuracy",
+          "Sensitivity",
+          "Specificity",
+          "AUC"
+        ],
+        "rows": [
+          {
+            "All Proteins Model": "1. Proteins + Demographics",
+            "F1": "0.571",
+            "Accuracy": "0.657",
+            "Sensitivity": "0.669",
+            "Specificity": "0.651",
+            "AUC": "0.734"
+          },
+          {
+            "All Proteins Model": "2. Proteins",
+            "F1": "0.534",
+            "Accuracy": "0.619",
+            "Sensitivity": "0.641",
+            "Specificity": "0.607",
+            "AUC": "0.670"
+          },
+          {
+            "All Proteins Model": "3. Demographics",
+            "F1": "0.566",
+            "Accuracy": "0.635",
+            "Sensitivity": "0.697",
+            "Specificity": "0.604",
+            "AUC": "0.700"
+          }
+        ],
+        "markdown": "| All Proteins Model         |    F1 |   Accuracy |   Sensitivity |   Specificity |   AUC |\n|:---------------------------|------:|-----------:|--------------:|--------------:|------:|\n| 1. Proteins + Demographics | 0.571 |      0.657 |         0.669 |         0.651 | 0.734 |\n| 2. Proteins                | 0.534 |      0.619 |         0.641 |         0.607 | 0.67  |\n| 3. Demographics            | 0.566 |      0.635 |         0.697 |         0.604 | 0.7   |"
+      }
+    ]
+  }
+}
