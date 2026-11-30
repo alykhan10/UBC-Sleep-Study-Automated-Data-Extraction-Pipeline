@@ -1,6 +1,6 @@
 # UBC Sleep Study – Automated Data Extraction Pipeline
 
-An automated Python pipeline for extracting bibliographic metadata and structured table data from sleep research publications and exporting the results into Excel.
+An automated Python pipeline for extracting bibliographic structured table data from sleep research publications and exporting the results into Excel.
 
 ## Overview
 
@@ -13,11 +13,10 @@ The initial development and testing phase uses individual research papers to eva
 ## Key Features
 
 - **PDF processing:** Processes research papers stored in a designated input directory.
-- **Metadata extraction:** Retrieves available bibliographic information, including paper title, authors, publication year, DOI, and page count.
 - **Automated table detection:** Uses Docling's table-structure recognition to identify tables within research PDFs.
 - **Table reconstruction:** Uses PDF word coordinates and detected table boundaries to reconstruct rows and columns while reducing the inclusion of surrounding body text.
 - **Continuation handling:** Identifies and combines tables that continue across multiple pages.
-- **Structured JSON output:** Saves extracted metadata and table contents as individual JSON files for each paper.
+- **Structured JSON output:** Saves extracted table contents as individual JSON files for each paper.
 - **Excel generation:** Consolidates extracted information into a formatted workbook with a paper index and individual worksheets for each publication.
 - **Extraction caching:** Reuses previously generated JSON files to avoid unnecessarily processing papers again.
 
@@ -30,10 +29,6 @@ Research PDFs
      |
      v
 PDF Input Directory
-     |
-     v
-Metadata Extraction
-(PyMuPDF)
      |
      v
 Table Detection
@@ -59,7 +54,6 @@ Consolidated Excel Workbook
 | Module | Responsibility |
 |---|---|
 | `main.py` | Coordinates PDF processing, JSON generation, caching, and Excel export. |
-| `extraction/metadata_extractor.py` | Extracts bibliographic metadata from PDF properties and first-page text. |
 | `extraction/table_extractor.py` | Detects tables, reconstructs table structures, and captures captions, page numbers, headers, and rows. |
 | `schemas/excel_exporter.py` | Consolidates extracted JSON files and generates the formatted Excel workbook. |
 
@@ -74,7 +68,6 @@ UBC-Sleep-Study-Automated-Data-Extraction-Pipeline/
 │       └── extracted_tables/  # Individual JSON extraction files
 │
 ├── extraction/
-│   ├── metadata_extractor.py  # Bibliographic metadata extraction
 │   └── table_extractor.py     # Table detection and reconstruction
 │
 ├── schemas/
@@ -92,7 +85,7 @@ UBC-Sleep-Study-Automated-Data-Extraction-Pipeline/
 |---|---|
 | Python | Core programming language and pipeline orchestration |
 | Docling | PDF document parsing and table-structure recognition |
-| PyMuPDF | PDF metadata extraction and coordinate-based text reconstruction |
+| PyMuPDF | PDF coordinate-based text reconstruction |
 | Pandas | Tabular data manipulation |
 | openpyxl | Excel workbook creation and formatting |
 | Pydantic | Data validation dependency |
@@ -157,11 +150,10 @@ python main.py
 
 For each PDF, the pipeline:
 
-1. Extracts available bibliographic metadata.
-2. Detects and reconstructs tables.
-3. Saves the extracted information as a JSON file.
-4. Collects the JSON outputs for Excel generation.
-5. Exports the results into a consolidated workbook.
+1. Detects and reconstructs tables.
+2. Saves the extracted information as a JSON file.
+3. Collects the JSON outputs for Excel generation.
+4. Exports the results into a consolidated workbook.
 
 ### 3. Access the outputs
 
