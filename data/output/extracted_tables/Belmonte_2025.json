@@ -1,0 +1,413 @@
+{
+  "metadata": {
+    "paper_id": "Belmonte_2025",
+    "title": "Synergic Integration of the miRNome, Machine Learning and Bioinformatics for the Identification of Potential Disease-Modifying Agents in Obstructive Sleep Apnea",
+    "authors": "Thalia Belmonte,Iván D. Benitez,María C.García-Hidalgo,Marta Molinero, Lucía Pinilla,Olga Mínguez,Rafaela Vaca,Maria Aguilà,Anna Moncusí-Moix, Gerard Torres,Olga Mediano,Juan F. Masa,Maria J.Masdeu,Blanca Montero-San-Martín, Mercè Ibarz,Pablo Martinez-Camblor,Alberto Gómez-Carballa,Antonio Salas, Federico Martinón-Torres,Ferran Barbé,Manuel Sánchez-de-la-Torre, David de Gonzalo-Calvo",
+    "year": 2025,
+    "doi": "10.1016/j.arbres.2024.11.011",
+    "page_count": 11
+  },
+  "extraction": {
+    "paper_id": "Belmonte_2025",
+    "source_file": "Belmonte_2025.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "Table 1 Clinical Characteristics of the Study Population at Baseline (Discovery and Technical Validation Phases).",
+        "row_count": 8,
+        "column_count": 6,
+        "columns": [
+          "Column_1",
+          "All n = 53",
+          "Non-OSA n = 26",
+          "OSA n = 27",
+          "p-value",
+          "n"
+        ],
+        "rows": [
+          {
+            "Column_1": "Clinical data",
+            "All n = 53": "",
+            "Non-OSA n = 26": "",
+            "OSA n = 27": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Demographic/anthropometric",
+            "All n = 53": "",
+            "Non-OSA n = 26": "",
+            "OSA n = 27": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Age, years",
+            "All n = 53": "59.0 [52.0;65.0]",
+            "Non-OSA n = 26": "57.0 [52.5;60.0]",
+            "OSA n = 27": "61.0 [53.0;67.0]",
+            "p-value": "0.200",
+            "n": "53"
+          },
+          {
+            "Column_1": "Sex, female",
+            "All n = 53": "22 (41.5%)",
+            "Non-OSA n = 26": "11 (42.3%)",
+            "OSA n = 27": "11 (40.7%)",
+            "p-value": "1.000",
+            "n": "53"
+          },
+          {
+            "Column_1": "BMI, kg/m2",
+            "All n = 53": "24.0 [12.0;37.0]",
+            "Non-OSA n = 26": "20.0 [10.2;36.2]",
+            "OSA n = 27": "27.0 [15.5;38.0]",
+            "p-value": "0.262",
+            "n": "53"
+          },
+          {
+            "Column_1": "Polysomnographic data",
+            "All n = 53": "",
+            "Non-OSA n = 26": "",
+            "OSA n = 27": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Respiratory disturbances",
+            "All n = 53": "",
+            "Non-OSA n = 26": "",
+            "OSA n = 27": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "AHI, events/h",
+            "All n = 53": "15.1 [10.1;39.9]",
+            "Non-OSA n = 26": "9.75 [3.01;12.6]",
+            "OSA n = 27": "39.9 [33.1;56.3]",
+            "p-value": "<0.001",
+            "n": "53"
+          }
+        ],
+        "markdown": "| Column_1                   | All n = 53       | Non-OSA n = 26   | OSA n = 27       | p-value   |   n |\n|:---------------------------|:-----------------|:-----------------|:-----------------|:----------|----:|\n| Clinical data              |                  |                  |                  |           |     |\n| Demographic/anthropometric |                  |                  |                  |           |     |\n| Age, years                 | 59.0 [52.0;65.0] | 57.0 [52.5;60.0] | 61.0 [53.0;67.0] | 0.200     |  53 |\n| Sex, female                | 22 (41.5%)       | 11 (42.3%)       | 11 (40.7%)       | 1.000     |  53 |\n| BMI, kg/m2                 | 24.0 [12.0;37.0] | 20.0 [10.2;36.2] | 27.0 [15.5;38.0] | 0.262     |  53 |\n| Polysomnographic data      |                  |                  |                  |           |     |\n| Respiratory disturbances   |                  |                  |                  |           |     |\n| AHI, events/h              | 15.1 [10.1;39.9] | 9.75 [3.01;12.6] | 39.9 [33.1;56.3] | <0.001    |  53 |"
+      },
+      {
+        "table_index": 2,
+        "page": 7,
+        "caption": "Table 2 Characteristics of the Study Population (Comprehensive Evaluation).",
+        "row_count": 37,
+        "column_count": 6,
+        "columns": [
+          "Column_1",
+          "All n = 427",
+          "Non-OSA n = 108",
+          "OSA n = 319",
+          "p-value",
+          "n"
+        ],
+        "rows": [
+          {
+            "Column_1": "Clinical data",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Demographic/anthropometric",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Age, years",
+            "All n = 427": "51.0 [45.0;57.0]",
+            "Non-OSA n = 108": "45.5 [39.0;53.2]",
+            "OSA n = 319": "53.0 [47.0;58.5]",
+            "p-value": "<0.001",
+            "n": "427"
+          },
+          {
+            "Column_1": "Female",
+            "All n = 427": "129 (30.2%)",
+            "Non-OSA n = 108": "51 (47.2%)",
+            "OSA n = 319": "78 (24.5%)",
+            "p-value": "<0.001",
+            "n": "427"
+          },
+          {
+            "Column_1": "BMI, kg/m2",
+            "All n = 427": "30.9 [27.2;35.2]",
+            "Non-OSA n = 108": "27.8 [25.1;32.0]",
+            "OSA n = 319": "32.0 [28.4;35.8]",
+            "p-value": "<0.001",
+            "n": "427"
+          },
+          {
+            "Column_1": "Smoking status",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "0.863",
+            "n": "423"
+          },
+          {
+            "Column_1": "Never smoker",
+            "All n = 427": "164 (38.8%)",
+            "Non-OSA n = 108": "44 (40.7%)",
+            "OSA n = 319": "120 (38.1%)",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Current smoker",
+            "All n = 427": "114 (27.0%)",
+            "Non-OSA n = 108": "29 (26.9%)",
+            "OSA n = 319": "85 (27.0%)",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Former smoker",
+            "All n = 427": "145 (34.3%)",
+            "Non-OSA n = 108": "35 (32.4%)",
+            "OSA n = 319": "110 (34.9%)",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Comorbidities",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Hypertension",
+            "All n = 427": "178 (41.7%)",
+            "Non-OSA n = 108": "26 (24.1%)",
+            "OSA n = 319": "152 (47.6%)",
+            "p-value": "<0.001",
+            "n": "427"
+          },
+          {
+            "Column_1": "Cardiovascular disease",
+            "All n = 427": "83 (19.7%)",
+            "Non-OSA n = 108": "13 (12.1%)",
+            "OSA n = 319": "70 (22.2%)",
+            "p-value": "0.034",
+            "n": "422"
+          },
+          {
+            "Column_1": "Diabetes",
+            "All n = 427": "58 (13.6%)",
+            "Non-OSA n = 108": "6 (5.56%)",
+            "OSA n = 319": "52 (16.3%)",
+            "p-value": "0.008",
+            "n": "427"
+          },
+          {
+            "Column_1": "Dyslipidemia",
+            "All n = 427": "135 (32.1%)",
+            "Non-OSA n = 108": "20 (18.7%)",
+            "OSA n = 319": "115 (36.6%)",
+            "p-value": "0.001",
+            "n": "421"
+          },
+          {
+            "Column_1": "Medications use",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "ACE inhibitors",
+            "All n = 427": "92 (21.5%)",
+            "Non-OSA n = 108": "13 (12.0%)",
+            "OSA n = 319": "79 (24.8%)",
+            "p-value": "0.008",
+            "n": "427"
+          },
+          {
+            "Column_1": "Beta-blockers",
+            "All n = 427": "63 (14.8%)",
+            "Non-OSA n = 108": "7 (6.48%)",
+            "OSA n = 319": "56 (17.6%)",
+            "p-value": "0.008",
+            "n": "427"
+          },
+          {
+            "Column_1": "Diuretic agents",
+            "All n = 427": "65 (15.3%)",
+            "Non-OSA n = 108": "12 (11.2%)",
+            "OSA n = 319": "53 (16.7%)",
+            "p-value": "0.230",
+            "n": "425"
+          },
+          {
+            "Column_1": "Calcium-channel blockers",
+            "All n = 427": "35 (8.22%)",
+            "Non-OSA n = 108": "7 (6.48%)",
+            "OSA n = 319": "28 (8.81%)",
+            "p-value": "0.578",
+            "n": "426"
+          },
+          {
+            "Column_1": "Angiotensin II receptor blockers",
+            "All n = 427": "42 (9.86%)",
+            "Non-OSA n = 108": "9 (8.33%)",
+            "OSA n = 319": "33 (10.4%)",
+            "p-value": "0.668",
+            "n": "426"
+          },
+          {
+            "Column_1": "Anticoagulants",
+            "All n = 427": "14 (3.28%)",
+            "Non-OSA n = 108": "1 (0.93%)",
+            "OSA n = 319": "13 (4.08%)",
+            "p-value": "0.206",
+            "n": "427"
+          },
+          {
+            "Column_1": "Insulin",
+            "All n = 427": "22 (5.15%)",
+            "Non-OSA n = 108": "1 (0.93%)",
+            "OSA n = 319": "21 (6.58%)",
+            "p-value": "0.041",
+            "n": "427"
+          },
+          {
+            "Column_1": "Lipid-lowering drugs",
+            "All n = 427": "95 (22.3%)",
+            "Non-OSA n = 108": "15 (13.9%)",
+            "OSA n = 319": "80 (25.2%)",
+            "p-value": "0.022",
+            "n": "426"
+          },
+          {
+            "Column_1": "Polysomnography data",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Respiratory disturbances",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "AHI, events/h",
+            "All n = 427": "31.6 [14.7;57.5]",
+            "Non-OSA n = 108": "8.34 [4.30;11.6]",
+            "OSA n = 319": "43.5 [27.4;65.4]",
+            "p-value": "<0.001",
+            "n": "427"
+          },
+          {
+            "Column_1": "Hypopneas, events/h",
+            "All n = 427": "17.4 [9.66;28.9]",
+            "Non-OSA n = 108": "6.96 [3.61;10.2]",
+            "OSA n = 319": "22.4 [15.3;33.2]",
+            "p-value": "<0.001",
+            "n": "422"
+          },
+          {
+            "Column_1": "Nocturnal hypoxemia",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Mean SaO2, %",
+            "All n = 427": "93.0 [91.0;94.0]",
+            "Non-OSA n = 108": "94.0 [93.0;95.0]",
+            "OSA n = 319": "92.0 [91.0;94.0]",
+            "p-value": "<0.001",
+            "n": "427"
+          },
+          {
+            "Column_1": "Minimum SaO2, %",
+            "All n = 427": "82.0 [73.0;87.0]",
+            "Non-OSA n = 108": "88.5 [85.0;91.0]",
+            "OSA n = 319": "79.0 [71.0;84.0]",
+            "p-value": "<0.001",
+            "n": "421"
+          },
+          {
+            "Column_1": "Percentage of time spent with O2 saturation below 90% (CT90), %",
+            "All n = 427": "2.97 [0.30;14.1]",
+            "Non-OSA n = 108": "0.09 [0.00;0.66]",
+            "OSA n = 319": "5.60 [1.60;21.1]",
+            "p-value": "<0.001",
+            "n": "425"
+          },
+          {
+            "Column_1": "Sleep fragmentation",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "Arousal index, events/h",
+            "All n = 427": "36.7 [24.6;58.8]",
+            "Non-OSA n = 108": "19.5 [13.9;26.4]",
+            "OSA n = 319": "46.1 [32.6;65.5]",
+            "p-value": "<0.001",
+            "n": "422"
+          },
+          {
+            "Column_1": "Movement arousal index, events/h",
+            "All n = 427": "2.80 [0.84;6.35]",
+            "Non-OSA n = 108": "4.18 [2.00;7.18]",
+            "OSA n = 319": "2.30 [0.55;5.94]",
+            "p-value": "0.001",
+            "n": "420"
+          },
+          {
+            "Column_1": "Respiratory arousal index, events/h",
+            "All n = 427": "19.5 [7.27;39.1]",
+            "Non-OSA n = 108": "4.88 [1.96;7.93]",
+            "OSA n = 319": "25.7 [15.7;48.4]",
+            "p-value": "<0.001",
+            "n": "416"
+          },
+          {
+            "Column_1": "Sleep quality",
+            "All n = 427": "",
+            "Non-OSA n = 108": "",
+            "OSA n = 319": "",
+            "p-value": "",
+            "n": ""
+          },
+          {
+            "Column_1": "ESS",
+            "All n = 427": "10.0 [7.00;14.0]",
+            "Non-OSA n = 108": "11.0 [7.00;14.0]",
+            "OSA n = 319": "10.0 [6.00;14.2]",
+            "p-value": "0.618",
+            "n": "413"
+          }
+        ],
+        "markdown": "| Column_1                                                        | All n = 427      | Non-OSA n = 108   | OSA n = 319      | p-value   |   n |\n|:----------------------------------------------------------------|:-----------------|:------------------|:-----------------|:----------|----:|\n| Clinical data                                                   |                  |                   |                  |           |     |\n| Demographic/anthropometric                                      |                  |                   |                  |           |     |\n| Age, years                                                      | 51.0 [45.0;57.0] | 45.5 [39.0;53.2]  | 53.0 [47.0;58.5] | <0.001    | 427 |\n| Female                                                          | 129 (30.2%)      | 51 (47.2%)        | 78 (24.5%)       | <0.001    | 427 |\n| BMI, kg/m2                                                      | 30.9 [27.2;35.2] | 27.8 [25.1;32.0]  | 32.0 [28.4;35.8] | <0.001    | 427 |\n| Smoking status                                                  |                  |                   |                  | 0.863     | 423 |\n| Never smoker                                                    | 164 (38.8%)      | 44 (40.7%)        | 120 (38.1%)      |           |     |\n| Current smoker                                                  | 114 (27.0%)      | 29 (26.9%)        | 85 (27.0%)       |           |     |\n| Former smoker                                                   | 145 (34.3%)      | 35 (32.4%)        | 110 (34.9%)      |           |     |\n| Comorbidities                                                   |                  |                   |                  |           |     |\n| Hypertension                                                    | 178 (41.7%)      | 26 (24.1%)        | 152 (47.6%)      | <0.001    | 427 |\n| Cardiovascular disease                                          | 83 (19.7%)       | 13 (12.1%)        | 70 (22.2%)       | 0.034     | 422 |\n| Diabetes                                                        | 58 (13.6%)       | 6 (5.56%)         | 52 (16.3%)       | 0.008     | 427 |\n| Dyslipidemia                                                    | 135 (32.1%)      | 20 (18.7%)        | 115 (36.6%)      | 0.001     | 421 |\n| Medications use                                                 |                  |                   |                  |           |     |\n| ACE inhibitors                                                  | 92 (21.5%)       | 13 (12.0%)        | 79 (24.8%)       | 0.008     | 427 |\n| Beta-blockers                                                   | 63 (14.8%)       | 7 (6.48%)         | 56 (17.6%)       | 0.008     | 427 |\n| Diuretic agents                                                 | 65 (15.3%)       | 12 (11.2%)        | 53 (16.7%)       | 0.230     | 425 |\n| Calcium-channel blockers                                        | 35 (8.22%)       | 7 (6.48%)         | 28 (8.81%)       | 0.578     | 426 |\n| Angiotensin II receptor blockers                                | 42 (9.86%)       | 9 (8.33%)         | 33 (10.4%)       | 0.668     | 426 |\n| Anticoagulants                                                  | 14 (3.28%)       | 1 (0.93%)         | 13 (4.08%)       | 0.206     | 427 |\n| Insulin                                                         | 22 (5.15%)       | 1 (0.93%)         | 21 (6.58%)       | 0.041     | 427 |\n| Lipid-lowering drugs                                            | 95 (22.3%)       | 15 (13.9%)        | 80 (25.2%)       | 0.022     | 426 |\n| Polysomnography data                                            |                  |                   |                  |           |     |\n| Respiratory disturbances                                        |                  |                   |                  |           |     |\n| AHI, events/h                                                   | 31.6 [14.7;57.5] | 8.34 [4.30;11.6]  | 43.5 [27.4;65.4] | <0.001    | 427 |\n| Hypopneas, events/h                                             | 17.4 [9.66;28.9] | 6.96 [3.61;10.2]  | 22.4 [15.3;33.2] | <0.001    | 422 |\n| Nocturnal hypoxemia                                             |                  |                   |                  |           |     |\n| Mean SaO2, %                                                    | 93.0 [91.0;94.0] | 94.0 [93.0;95.0]  | 92.0 [91.0;94.0] | <0.001    | 427 |\n| Minimum SaO2, %                                                 | 82.0 [73.0;87.0] | 88.5 [85.0;91.0]  | 79.0 [71.0;84.0] | <0.001    | 421 |\n| Percentage of time spent with O2 saturation below 90% (CT90), % | 2.97 [0.30;14.1] | 0.09 [0.00;0.66]  | 5.60 [1.60;21.1] | <0.001    | 425 |\n| Sleep fragmentation                                             |                  |                   |                  |           |     |\n| Arousal index, events/h                                         | 36.7 [24.6;58.8] | 19.5 [13.9;26.4]  | 46.1 [32.6;65.5] | <0.001    | 422 |\n| Movement arousal index, events/h                                | 2.80 [0.84;6.35] | 4.18 [2.00;7.18]  | 2.30 [0.55;5.94] | 0.001     | 420 |\n| Respiratory arousal index, events/h                             | 19.5 [7.27;39.1] | 4.88 [1.96;7.93]  | 25.7 [15.7;48.4] | <0.001    | 416 |\n| Sleep quality                                                   |                  |                   |                  |           |     |\n| ESS                                                             | 10.0 [7.00;14.0] | 11.0 [7.00;14.0]  | 10.0 [6.00;14.2] | 0.618     | 413 |"
+      }
+    ]
+  }
+}

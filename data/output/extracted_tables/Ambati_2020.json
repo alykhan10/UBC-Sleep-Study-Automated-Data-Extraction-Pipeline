@@ -1,0 +1,995 @@
+{
+  "metadata": {
+    "paper_id": "Ambati_2020",
+    "title": "Proteomic biomarkers of sleep apnea",
+    "authors": "Aditya Ambati, Yo-El Ju, Ling Lin, Alexander N. Olesen, Henriette Koch, Julien Jacques Hedou, Eileen B. Leary, Vicente Peris Sempere, Emmanuel Mignot, and Shahrad Taheri",
+    "year": 2020,
+    "doi": "10.1093/sleep/zsaa086",
+    "page_count": 12,
+    "page_1_header_text": "1\nSubmitted: 26 October, 2019; Revised: 9 April, 2020\n© Sleep Research Society 2020. Published by Oxford University Press on behalf of the Sleep Research Society. \nAll rights reserved. For permissions, please e-mail journals.permissions@oup.com.\nOriginal Article\nProteomic biomarkers of sleep apnea\nAditya Ambati1, Yo-El Ju2, Ling Lin1, Alexander N. Olesen1, Henriette Koch1, \nJulien Jacques Hedou1, Eileen B. Leary1, , Vicente Peris Sempere1,  \nEmmanuelMignot1,* and ShahradTaheri3,*\n1Center for Sleep Sciences and Medicine, Stanford University School of Medicine, Palo Alto, CA 94304, 2Department \nof Neurology, Washington University School of Medicine, St. Louis, MO and 3Department of Medicine and Clinical \nResearch Core, Weill Cornell Medicine—Qatar, Qatar Foundation—Education City, Doha, Qatar\n*Corresponding author. Emmanuel Mignot, Stanford University Center for Sleep Sciences and Medicine, 3165 Porter Drive, Palo Alto, CA 94304. Email: \nmignot@stanford.edu or Shahrad Taheri, Department of Medicine and Clinical Research Core, Weill Cornell Medicine—Qatar, Qatar Foundation—\nEducation City, PO Box 24144, Doha, Qatar. Email: staheri@me.com.\nAbstract\nStudy Objectives: Obstructive sleep apnea (OSA) is characterized by recurrent partial to complete upper airway obstructions during sleep, \nleading to repetitive arousals and oxygen desaturations. Although many OSA biomarkers have been reported individually, only a small \nsubset have been validated through both cross-sectional and inter"
+  },
+  "extraction": {
+    "paper_id": "Ambati_2020",
+    "source_file": "Ambati_2020.pdf",
+    "table_count": 4,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1. Summary of Variables Classified by Apnea Status in the Study Cohort (n = 713)",
+        "row_count": 35,
+        "column_count": 6,
+        "columns": [
+          "Variables",
+          "Moderate/severe (n = 351) (Range or N)",
+          "Control/mild apnea (n = 362) (Range or N)",
+          "p",
+          "Statistic",
+          "95% CI"
+        ],
+        "rows": [
+          {
+            "Variables": "PSG variables",
+            "Moderate/severe (n = 351) (Range or N)": "",
+            "Control/mild apnea (n = 362) (Range or N)": "",
+            "p": "",
+            "Statistic": "",
+            "95% CI": ""
+          },
+          {
+            "Variables": "Sleep stage s1 %",
+            "Moderate/severe (n = 351) (Range or N)": "14.34 (0–66.6)",
+            "Control/mild apnea (n = 362) (Range or N)": "9.62 (0–49.46)",
+            "p": "1.3e−10",
+            "Statistic": "6.53",
+            "95% CI": "3.3 ± 6.13"
+          },
+          {
+            "Variables": "Sleep stage s2 %",
+            "Moderate/severe (n = 351) (Range or N)": "62.13 (19.52–91.94)",
+            "Control/mild apnea (n = 362) (Range or N)": "63.27 (14.92–98.2)",
+            "p": "0.21180",
+            "Statistic": "−1.25",
+            "95% CI": "−2.94 ± 0.65"
+          },
+          {
+            "Variables": "Sleep stage s3 %",
+            "Moderate/severe (n = 351) (Range or N)": "4.61 (0–25.26)",
+            "Control/mild apnea (n = 362) (Range or N)": "6.73 (0–36.88)",
+            "p": "1.4e−06",
+            "Statistic": "−4.87",
+            "95% CI": "−2.98 ± −1.27"
+          },
+          {
+            "Variables": "Sleep stage s4 %",
+            "Moderate/severe (n = 351) (Range or N)": "2.56 (0–28.85)",
+            "Control/mild apnea (n = 362) (Range or N)": "3.7 (0–44.63)",
+            "p": "0.00994",
+            "Statistic": "−2.59",
+            "95% CI": "−2 ± −0.27"
+          },
+          {
+            "Variables": "REM ratio %",
+            "Moderate/severe (n = 351) (Range or N)": "16.37 (0–37.13)",
+            "Control/mild apnea (n = 362) (Range or N)": "16.67 (0–36.28)",
+            "p": "0.55591",
+            "Statistic": "−0.59",
+            "95% CI": "−1.32 ± 0.71"
+          },
+          {
+            "Variables": "Sleep efficiency %",
+            "Moderate/severe (n = 351) (Range or N)": "77.77 (27.34–97.38)",
+            "Control/mild apnea (n = 362) (Range or N)": "78.16 (21.91–98.1)",
+            "p": "0.68846",
+            "Statistic": "−0.4",
+            "95% CI": "−2.33 ± 1.54"
+          },
+          {
+            "Variables": "2% Oxygen desaturation events",
+            "Moderate/severe (n = 351) (Range or N)": "162.89 (5–651)",
+            "Control/mild apnea (n = 362) (Range or N)": "61.68 (0–459)",
+            "p": "<2e−16",
+            "Statistic": "15.56",
+            "95% CI": "88.43 ± 113.99"
+          },
+          {
+            "Variables": "3% Oxygen desaturation events",
+            "Moderate/severe (n = 351) (Range or N)": "76.9 (0–432)",
+            "Control/mild apnea (n = 362) (Range or N)": "21.13 (0–239)",
+            "p": "<2e−16",
+            "Statistic": "13.32",
+            "95% CI": "47.54 ± 64.01"
+          },
+          {
+            "Variables": "Mean SaO2 %",
+            "Moderate/severe (n = 351) (Range or N)": "95.39 (16.2–99.4)",
+            "Control/mild apnea (n = 362) (Range or N)": "96.3 (0–100.2)",
+            "p": "0.03624",
+            "Statistic": "−2.1",
+            "95% CI": "−1.75 ± −0.06"
+          },
+          {
+            "Variables": "Low SaO2 %",
+            "Moderate/severe (n = 351) (Range or N)": "87.53 (32–98.3)",
+            "Control/mild apnea (n = 362) (Range or N)": "92.3 (76.7–98.9)",
+            "p": "<2e−16",
+            "Statistic": "−11.59",
+            "95% CI": "−5.58 ± −3.96"
+          },
+          {
+            "Variables": "Baseline SaO2 % awake",
+            "Moderate/severe (n = 351) (Range or N)": "97.4 (92.38–100)",
+            "Control/mild apnea (n = 362) (Range or N)": "97.94 (92.68–100.08)",
+            "p": "9.2e−06",
+            "Statistic": "−4.47",
+            "95% CI": "−0.77 ± −0.3"
+          },
+          {
+            "Variables": "Demographic variables",
+            "Moderate/severe (n = 351) (Range or N)": "",
+            "Control/mild apnea (n = 362) (Range or N)": "",
+            "p": "",
+            "Statistic": "",
+            "95% CI": ""
+          },
+          {
+            "Variables": "Age (years)",
+            "Moderate/severe (n = 351) (Range or N)": "48.87 (18.9–90.5)",
+            "Control/mild apnea (n = 362) (Range or N)": "42.49 (13–77.9)",
+            "p": "2.0e−10",
+            "Statistic": "6.45",
+            "95% CI": "4.44 ± 8.32"
+          },
+          {
+            "Variables": "BMI",
+            "Moderate/severe (n = 351) (Range or N)": "28.44 (9.77–73.52)",
+            "Control/mild apnea (n = 362) (Range or N)": "25.89 (15.08–78.66)",
+            "p": "1.3e−07",
+            "Statistic": "5.34",
+            "95% CI": "1.61 ± 3.49"
+          },
+          {
+            "Variables": "Height (m)",
+            "Moderate/severe (n = 351) (Range or N)": "1.74 (1.01–2.27)",
+            "Control/mild apnea (n = 362) (Range or N)": "1.72 (1.22–1.98)",
+            "p": "0.02436",
+            "Statistic": "2.26",
+            "95% CI": "0 ± 0.03"
+          },
+          {
+            "Variables": "Weight (kg)",
+            "Moderate/severe (n = 351) (Range or N)": "85.79 (39.7–170.1)",
+            "Control/mild apnea (n = 362) (Range or N)": "76.61 (43.5–227.32)",
+            "p": "4.0e−10",
+            "Statistic": "6.35",
+            "95% CI": "6.34 ± 12.02"
+          },
+          {
+            "Variables": "Gender, male %",
+            "Moderate/severe (n = 351) (Range or N)": "67.5% (237)",
+            "Control/mild apnea (n = 362) (Range or N)": "52.4% (184)",
+            "p": "6.7e−06",
+            "Statistic": "0.5",
+            "95% CI": "0.36 ± 0.68"
+          },
+          {
+            "Variables": "Systolic BP (mm/Hg)",
+            "Moderate/severe (n = 351) (Range or N)": "129.22 (90–181)",
+            "Control/mild apnea (n = 362) (Range or N)": "124.6 (84–184)",
+            "p": "0.00049",
+            "Statistic": "3.5",
+            "95% CI": "2.03 ± 7.2"
+          },
+          {
+            "Variables": "Diastolic BP (mm/Hg)",
+            "Moderate/severe (n = 351) (Range or N)": "80.67 (40–112)",
+            "Control/mild apnea (n = 362) (Range or N)": "77.89 (33–116)",
+            "p": "0.00164",
+            "Statistic": "3.16",
+            "95% CI": "1.05 ± 4.5"
+          },
+          {
+            "Variables": "Comorbidities",
+            "Moderate/severe (n = 351) (Range or N)": "",
+            "Control/mild apnea (n = 362) (Range or N)": "",
+            "p": "",
+            "Statistic": "",
+            "95% CI": ""
+          },
+          {
+            "Variables": "Hypertension",
+            "Moderate/severe (n = 351) (Range or N)": "42.7% (150)",
+            "Control/mild apnea (n = 362) (Range or N)": "30.5% (107)",
+            "p": "0.00032",
+            "Statistic": "0.56",
+            "95% CI": "0.41 ± 0.78"
+          },
+          {
+            "Variables": "Depression",
+            "Moderate/severe (n = 351) (Range or N)": "15.1% (53)",
+            "Control/mild apnea (n = 362) (Range or N)": "19.7% (69)",
+            "p": "0.16526",
+            "Statistic": "1.32",
+            "95% CI": "0.88 ± 2"
+          },
+          {
+            "Variables": "Asthma",
+            "Moderate/severe (n = 351) (Range or N)": "3.4% (12)",
+            "Control/mild apnea (n = 362) (Range or N)": "4.8% (17)",
+            "p": "0.45045",
+            "Statistic": "1.39",
+            "95% CI": "0.62 ± 3.25"
+          },
+          {
+            "Variables": "Thyroid disorders",
+            "Moderate/severe (n = 351) (Range or N)": "5.7% (20)",
+            "Control/mild apnea (n = 362) (Range or N)": "2.6% (9)",
+            "p": "0.03637",
+            "Statistic": "0.42",
+            "95% CI": "0.17 ± 0.99"
+          },
+          {
+            "Variables": "Type 2 diabetes",
+            "Moderate/severe (n = 351) (Range or N)": "1.4% (5)",
+            "Control/mild apnea (n = 362) (Range or N)": "1.4% (5)",
+            "p": "1.00000",
+            "Statistic": "0.97",
+            "95% CI": "0.22 ± 4.25"
+          },
+          {
+            "Variables": "Gastroesophageal reflux disease",
+            "Moderate/severe (n = 351) (Range or N)": "6% (21)",
+            "Control/mild apnea (n = 362) (Range or N)": "4.3% (15)",
+            "p": "0.30604",
+            "Statistic": "0.68",
+            "95% CI": "0.32 ± 1.41"
+          },
+          {
+            "Variables": "Hypercholesterolemia",
+            "Moderate/severe (n = 351) (Range or N)": "26.2% (92)",
+            "Control/mild apnea (n = 362) (Range or N)": "16.8% (59)",
+            "p": "0.00132",
+            "Statistic": "0.55",
+            "95% CI": "0.37 ± 0.8"
+          },
+          {
+            "Variables": "Blood variables",
+            "Moderate/severe (n = 351) (Range or N)": "",
+            "Control/mild apnea (n = 362) (Range or N)": "",
+            "p": "",
+            "Statistic": "",
+            "95% CI": ""
+          },
+          {
+            "Variables": "Glucose (mg/dL)",
+            "Moderate/severe (n = 351) (Range or N)": "91.32 (46–174)",
+            "Control/mild apnea (n = 362) (Range or N)": "88.34 (4–205)",
+            "p": "0.01594",
+            "Statistic": "2.42",
+            "95% CI": "0.56 ± 5.4"
+          },
+          {
+            "Variables": "Triglycerides (mg/dL)",
+            "Moderate/severe (n = 351) (Range or N)": "141.35 (25–741)",
+            "Control/mild apnea (n = 362) (Range or N)": "121.85 (28–508)",
+            "p": "0.00223",
+            "Statistic": "3.07",
+            "95% CI": "7.03 ± 31.97"
+          },
+          {
+            "Variables": "Low density lipoproteins (mg/dL)",
+            "Moderate/severe (n = 351) (Range or N)": "129.69 (52–251)",
+            "Control/mild apnea (n = 362) (Range or N)": "123.09 (19–331)",
+            "p": "0.01370",
+            "Statistic": "2.47",
+            "95% CI": "1.36 ± 11.85"
+          },
+          {
+            "Variables": "High density lipoproteins (mg/dL)",
+            "Moderate/severe (n = 351) (Range or N)": "47.85 (6–106)",
+            "Control/mild apnea (n = 362) (Range or N)": "52.46 (23–100)",
+            "p": "2.5e−05",
+            "Statistic": "−4.24",
+            "95% CI": "−6.74 ± −2.47"
+          },
+          {
+            "Variables": "Total cholesterol (mg/dL)",
+            "Moderate/severe (n = 351) (Range or N)": "197.47 (105–345)",
+            "Control/mild apnea (n = 362) (Range or N)": "193.01 (87–339)",
+            "p": "0.13147",
+            "Statistic": "1.51",
+            "95% CI": "−1.34 ± 10.26"
+          },
+          {
+            "Variables": "Very low density lipoproteins (mg/dL)",
+            "Moderate/severe (n = 351) (Range or N)": "8.17 (2–66)",
+            "Control/mild apnea (n = 362) (Range or N)": "7.7 (2–32)",
+            "p": "0.75662",
+            "Statistic": "0.31",
+            "95% CI": "−2.54 ± 3.49"
+          }
+        ],
+        "markdown": "| Variables                             | Moderate/severe (n = 351) (Range or N)   | Control/mild apnea (n = 362) (Range or N)   | p       | Statistic   | 95% CI         |\n|:--------------------------------------|:-----------------------------------------|:--------------------------------------------|:--------|:------------|:---------------|\n| PSG variables                         |                                          |                                             |         |             |                |\n| Sleep stage s1 %                      | 14.34 (0–66.6)                           | 9.62 (0–49.46)                              | 1.3e−10 | 6.53        | 3.3 ± 6.13     |\n| Sleep stage s2 %                      | 62.13 (19.52–91.94)                      | 63.27 (14.92–98.2)                          | 0.21180 | −1.25       | −2.94 ± 0.65   |\n| Sleep stage s3 %                      | 4.61 (0–25.26)                           | 6.73 (0–36.88)                              | 1.4e−06 | −4.87       | −2.98 ± −1.27  |\n| Sleep stage s4 %                      | 2.56 (0–28.85)                           | 3.7 (0–44.63)                               | 0.00994 | −2.59       | −2 ± −0.27     |\n| REM ratio %                           | 16.37 (0–37.13)                          | 16.67 (0–36.28)                             | 0.55591 | −0.59       | −1.32 ± 0.71   |\n| Sleep efficiency %                    | 77.77 (27.34–97.38)                      | 78.16 (21.91–98.1)                          | 0.68846 | −0.4        | −2.33 ± 1.54   |\n| 2% Oxygen desaturation events         | 162.89 (5–651)                           | 61.68 (0–459)                               | <2e−16  | 15.56       | 88.43 ± 113.99 |\n| 3% Oxygen desaturation events         | 76.9 (0–432)                             | 21.13 (0–239)                               | <2e−16  | 13.32       | 47.54 ± 64.01  |\n| Mean SaO2 %                           | 95.39 (16.2–99.4)                        | 96.3 (0–100.2)                              | 0.03624 | −2.1        | −1.75 ± −0.06  |\n| Low SaO2 %                            | 87.53 (32–98.3)                          | 92.3 (76.7–98.9)                            | <2e−16  | −11.59      | −5.58 ± −3.96  |\n| Baseline SaO2 % awake                 | 97.4 (92.38–100)                         | 97.94 (92.68–100.08)                        | 9.2e−06 | −4.47       | −0.77 ± −0.3   |\n| Demographic variables                 |                                          |                                             |         |             |                |\n| Age (years)                           | 48.87 (18.9–90.5)                        | 42.49 (13–77.9)                             | 2.0e−10 | 6.45        | 4.44 ± 8.32    |\n| BMI                                   | 28.44 (9.77–73.52)                       | 25.89 (15.08–78.66)                         | 1.3e−07 | 5.34        | 1.61 ± 3.49    |\n| Height (m)                            | 1.74 (1.01–2.27)                         | 1.72 (1.22–1.98)                            | 0.02436 | 2.26        | 0 ± 0.03       |\n| Weight (kg)                           | 85.79 (39.7–170.1)                       | 76.61 (43.5–227.32)                         | 4.0e−10 | 6.35        | 6.34 ± 12.02   |\n| Gender, male %                        | 67.5% (237)                              | 52.4% (184)                                 | 6.7e−06 | 0.5         | 0.36 ± 0.68    |\n| Systolic BP (mm/Hg)                   | 129.22 (90–181)                          | 124.6 (84–184)                              | 0.00049 | 3.5         | 2.03 ± 7.2     |\n| Diastolic BP (mm/Hg)                  | 80.67 (40–112)                           | 77.89 (33–116)                              | 0.00164 | 3.16        | 1.05 ± 4.5     |\n| Comorbidities                         |                                          |                                             |         |             |                |\n| Hypertension                          | 42.7% (150)                              | 30.5% (107)                                 | 0.00032 | 0.56        | 0.41 ± 0.78    |\n| Depression                            | 15.1% (53)                               | 19.7% (69)                                  | 0.16526 | 1.32        | 0.88 ± 2       |\n| Asthma                                | 3.4% (12)                                | 4.8% (17)                                   | 0.45045 | 1.39        | 0.62 ± 3.25    |\n| Thyroid disorders                     | 5.7% (20)                                | 2.6% (9)                                    | 0.03637 | 0.42        | 0.17 ± 0.99    |\n| Type 2 diabetes                       | 1.4% (5)                                 | 1.4% (5)                                    | 1.00000 | 0.97        | 0.22 ± 4.25    |\n| Gastroesophageal reflux disease       | 6% (21)                                  | 4.3% (15)                                   | 0.30604 | 0.68        | 0.32 ± 1.41    |\n| Hypercholesterolemia                  | 26.2% (92)                               | 16.8% (59)                                  | 0.00132 | 0.55        | 0.37 ± 0.8     |\n| Blood variables                       |                                          |                                             |         |             |                |\n| Glucose (mg/dL)                       | 91.32 (46–174)                           | 88.34 (4–205)                               | 0.01594 | 2.42        | 0.56 ± 5.4     |\n| Triglycerides (mg/dL)                 | 141.35 (25–741)                          | 121.85 (28–508)                             | 0.00223 | 3.07        | 7.03 ± 31.97   |\n| Low density lipoproteins (mg/dL)      | 129.69 (52–251)                          | 123.09 (19–331)                             | 0.01370 | 2.47        | 1.36 ± 11.85   |\n| High density lipoproteins (mg/dL)     | 47.85 (6–106)                            | 52.46 (23–100)                              | 2.5e−05 | −4.24       | −6.74 ± −2.47  |\n| Total cholesterol (mg/dL)             | 197.47 (105–345)                         | 193.01 (87–339)                             | 0.13147 | 1.51        | −1.34 ± 10.26  |\n| Very low density lipoproteins (mg/dL) | 8.17 (2–66)                              | 7.7 (2–32)                                  | 0.75662 | 0.31        | −2.54 ± 3.49   |"
+      },
+      {
+        "table_index": 2,
+        "page": 5,
+        "caption": "Table 2. 65 proteins were differentially expressed and associated with Moderate to severe apnea (Apnea index >= 15) post 5% FDR adjustment.",
+        "row_count": 65,
+        "column_count": 6,
+        "columns": [
+          "Protein Variables",
+          "t",
+          "P.Value",
+          "logFC",
+          "B (log odds)",
+          "Adj.P.Value"
+        ],
+        "rows": [
+          {
+            "Protein Variables": "Laminin",
+            "t": "4.851424",
+            "P.Value": "1.51E–06",
+            "logFC": "0.003258",
+            "B (log odds)": "2.075003",
+            "Adj.P.Value": "0.000980002"
+          },
+          {
+            "Protein Variables": "tPA",
+            "t": "4.893682",
+            "P.Value": "1.23E–06",
+            "logFC": "0.003815",
+            "B (log odds)": "2.274444",
+            "Adj.P.Value": "0.000980002"
+          },
+          {
+            "Protein Variables": "IGFBP-1",
+            "t": "–4.58588",
+            "P.Value": "5.35E–06",
+            "logFC": "–0.00972",
+            "B (log odds)": "0.858886",
+            "Adj.P.Value": "0.002314424"
+          },
+          {
+            "Protein Variables": "Aminoacylase-1",
+            "t": "4.22325",
+            "P.Value": "2.73E–05",
+            "logFC": "0.006367",
+            "B (log odds)": "–0.69741",
+            "Adj.P.Value": "0.006852415"
+          },
+          {
+            "Protein Variables": "Carbonic anhydrase I",
+            "t": "–4.26599",
+            "P.Value": "2.26E–05",
+            "logFC": "–0.01055",
+            "B (log odds)": "–0.5203",
+            "Adj.P.Value": "0.006852415"
+          },
+          {
+            "Protein Variables": "Growth hormone receptor",
+            "t": "4.18514",
+            "P.Value": "3.21E–05",
+            "logFC": "0.003941",
+            "B (log odds)": "–0.85391",
+            "Adj.P.Value": "0.006852415"
+          },
+          {
+            "Protein Variables": "IL-18 Ra",
+            "t": "4.152204",
+            "P.Value": "3.7E–05",
+            "logFC": "0.0019",
+            "B (log odds)": "–0.98808",
+            "Adj.P.Value": "0.006852415"
+          },
+          {
+            "Protein Variables": "LG3BP",
+            "t": "4.079381",
+            "P.Value": "5.03E–05",
+            "logFC": "0.004581",
+            "B (log odds)": "–1.28114",
+            "Adj.P.Value": "0.008160917"
+          },
+          {
+            "Protein Variables": "UNC5H4",
+            "t": "–4.02498",
+            "P.Value": "6.32E–05",
+            "logFC": "–0.00321",
+            "B (log odds)": "–1.49685",
+            "Adj.P.Value": "0.00910507"
+          },
+          {
+            "Protein Variables": "TFPI",
+            "t": "3.97311",
+            "P.Value": "7.83E–05",
+            "logFC": "0.002999",
+            "B (log odds)": "–1.69992",
+            "Adj.P.Value": "0.010152077"
+          },
+          {
+            "Protein Variables": "Factor H",
+            "t": "3.89366",
+            "P.Value": "0.000108",
+            "logFC": "0.001877",
+            "B (log odds)": "–2.0061",
+            "Adj.P.Value": "0.012500848"
+          },
+          {
+            "Protein Variables": "NRX1B",
+            "t": "–3.87705",
+            "P.Value": "0.000116",
+            "logFC": "–0.00343",
+            "B (log odds)": "–2.06937",
+            "Adj.P.Value": "0.012500848"
+          },
+          {
+            "Protein Variables": "MBD4",
+            "t": "–3.83584",
+            "P.Value": "0.000136",
+            "logFC": "–0.00243",
+            "B (log odds)": "–2.22522",
+            "Adj.P.Value": "0.013609224"
+          },
+          {
+            "Protein Variables": "Coagulation Factor IXab",
+            "t": "3.799048",
+            "P.Value": "0.000158",
+            "logFC": "0.002919",
+            "B (log odds)": "–2.36299",
+            "Adj.P.Value": "0.014262141"
+          },
+          {
+            "Protein Variables": "DHH",
+            "t": "–3.75605",
+            "P.Value": "0.000187",
+            "logFC": "–0.00364",
+            "B (log odds)": "–2.52238",
+            "Adj.P.Value": "0.014262141"
+          },
+          {
+            "Protein Variables": "Factor I",
+            "t": "3.784641",
+            "P.Value": "0.000167",
+            "logFC": "0.001665",
+            "B (log odds)": "–2.41659",
+            "Adj.P.Value": "0.014262141"
+          },
+          {
+            "Protein Variables": "PDE11",
+            "t": "3.768198",
+            "P.Value": "0.000178",
+            "logFC": "0.002108",
+            "B (log odds)": "–2.47753",
+            "Adj.P.Value": "0.014262141"
+          },
+          {
+            "Protein Variables": "Integrin a1b1",
+            "t": "3.739266",
+            "P.Value": "0.0002",
+            "logFC": "0.003899",
+            "B (log odds)": "–2.58415",
+            "Adj.P.Value": "0.014382903"
+          },
+          {
+            "Protein Variables": "Coagulation Factor IX",
+            "t": "3.697546",
+            "P.Value": "0.000235",
+            "logFC": "0.002423",
+            "B (log odds)": "–2.73649",
+            "Adj.P.Value": "0.015106209"
+          },
+          {
+            "Protein Variables": "Endothelin-converting enzyme",
+            "t": "1 3.670881",
+            "P.Value": "0.00026",
+            "logFC": "0.00183",
+            "B (log odds)": "–2.83299",
+            "Adj.P.Value": "0.015106209"
+          },
+          {
+            "Protein Variables": "GDF2",
+            "t": "–3.67736",
+            "P.Value": "0.000254",
+            "logFC": "–0.00423",
+            "B (log odds)": "–2.8096",
+            "Adj.P.Value": "0.015106209"
+          },
+          {
+            "Protein Variables": "LYVE1",
+            "t": "–3.70172",
+            "P.Value": "0.000231",
+            "logFC": "–0.00312",
+            "B (log odds)": "–2.72133",
+            "Adj.P.Value": "0.015106209"
+          },
+          {
+            "Protein Variables": "S100A4",
+            "t": "–3.65204",
+            "P.Value": "0.00028",
+            "logFC": "–0.00527",
+            "B (log odds)": "–2.90078",
+            "Adj.P.Value": "0.015106209"
+          },
+          {
+            "Protein Variables": "suPAR",
+            "t": "3.662345",
+            "P.Value": "0.000269",
+            "logFC": "0.001941",
+            "B (log odds)": "–2.86375",
+            "Adj.P.Value": "0.015106209"
+          },
+          {
+            "Protein Variables": "SAP",
+            "t": "3.601961",
+            "P.Value": "0.000338",
+            "logFC": "0.002407",
+            "B (log odds)": "–3.07932",
+            "Adj.P.Value": "0.017541381"
+          },
+          {
+            "Protein Variables": "CD70",
+            "t": "3.55832",
+            "P.Value": "0.000398",
+            "logFC": "0.003407",
+            "B (log odds)": "–3.23296",
+            "Adj.P.Value": "0.018453038"
+          },
+          {
+            "Protein Variables": "IFN-lambda 1",
+            "t": "–3.57117",
+            "P.Value": "0.00038",
+            "logFC": "–0.0023",
+            "B (log odds)": "–3.18792",
+            "Adj.P.Value": "0.018453038"
+          },
+          {
+            "Protein Variables": "MCP-4",
+            "t": "–3.56662",
+            "P.Value": "0.000386",
+            "logFC": "–0.00346",
+            "B (log odds)": "–3.20389",
+            "Adj.P.Value": "0.018453038"
+          },
+          {
+            "Protein Variables": "PLPP",
+            "t": "–3.52351",
+            "P.Value": "0.000453",
+            "logFC": "–0.00455",
+            "B (log odds)": "–3.35423",
+            "Adj.P.Value": "0.020282104"
+          },
+          {
+            "Protein Variables": "Calcineurin",
+            "t": "3.455373",
+            "P.Value": "0.000583",
+            "logFC": "0.002789",
+            "B (log odds)": "–3.58825",
+            "Adj.P.Value": "0.023488989"
+          },
+          {
+            "Protein Variables": "Coagulation Factor Xa",
+            "t": "3.444959",
+            "P.Value": "0.000605",
+            "logFC": "0.002159",
+            "B (log odds)": "–3.62363",
+            "Adj.P.Value": "0.023488989"
+          },
+          {
+            "Protein Variables": "NACA",
+            "t": "–3.45357",
+            "P.Value": "0.000586",
+            "logFC": "–0.00528",
+            "B (log odds)": "–3.5944",
+            "Adj.P.Value": "0.023488989"
+          },
+          {
+            "Protein Variables": "NOTC2",
+            "t": "3.440176",
+            "P.Value": "0.000616",
+            "logFC": "0.004877",
+            "B (log odds)": "–3.63984",
+            "Adj.P.Value": "0.023488989"
+          },
+          {
+            "Protein Variables": "Peroxiredoxin-6",
+            "t": "–3.47393",
+            "P.Value": "0.000544",
+            "logFC": "–0.00683",
+            "B (log odds)": "–3.52497",
+            "Adj.P.Value": "0.023488989"
+          },
+          {
+            "Protein Variables": "a-Synuclein",
+            "t": "–3.42896",
+            "P.Value": "0.000641",
+            "logFC": "–0.00688",
+            "B (log odds)": "–3.67778",
+            "Adj.P.Value": "0.023765541"
+          },
+          {
+            "Protein Variables": "C5b, 6 Complex",
+            "t": "3.404628",
+            "P.Value": "0.0007",
+            "logFC": "0.001938",
+            "B (log odds)": "–3.75967",
+            "Adj.P.Value": "0.024456845"
+          },
+          {
+            "Protein Variables": "CD39",
+            "t": "3.398232",
+            "P.Value": "0.000717",
+            "logFC": "0.001537",
+            "B (log odds)": "–3.7811",
+            "Adj.P.Value": "0.024456845"
+          },
+          {
+            "Protein Variables": "IL-13 Ra1",
+            "t": "3.412849",
+            "P.Value": "0.00068",
+            "logFC": "0.001627",
+            "B (log odds)": "–3.73207",
+            "Adj.P.Value": "0.024456845"
+          },
+          {
+            "Protein Variables": "CK2-A1:B",
+            "t": "–3.3751",
+            "P.Value": "0.000779",
+            "logFC": "–0.00558",
+            "B (log odds)": "–3.85828",
+            "Adj.P.Value": "0.025890244"
+          },
+          {
+            "Protein Variables": "IFN10",
+            "t": "3.366182",
+            "P.Value": "0.000804",
+            "logFC": "0.004",
+            "B (log odds)": "–3.88791",
+            "Adj.P.Value": "0.026060153"
+          },
+          {
+            "Protein Variables": "41",
+            "t": "–3.34035",
+            "P.Value": "0.000881",
+            "logFC": "–0.00779",
+            "B (log odds)": "–3.97328",
+            "Adj.P.Value": "0.027206702"
+          },
+          {
+            "Protein Variables": "Myokinase, human",
+            "t": "–3.3412",
+            "P.Value": "0.000878",
+            "logFC": "–0.00762",
+            "B (log odds)": "–3.97049",
+            "Adj.P.Value": "0.027206702"
+          },
+          {
+            "Protein Variables": "NADPH-P450 Oxidoreductase",
+            "t": "3.325114",
+            "P.Value": "0.00093",
+            "logFC": "0.004275",
+            "B (log odds)": "–4.02334",
+            "Adj.P.Value": "0.028045661"
+          },
+          {
+            "Protein Variables": "PAFAH beta subunit",
+            "t": "–3.3062",
+            "P.Value": "0.000994",
+            "logFC": "–0.00353",
+            "B (log odds)": "–4.08515",
+            "Adj.P.Value": "0.029295837"
+          },
+          {
+            "Protein Variables": "Heparin cofactor II",
+            "t": "3.288655",
+            "P.Value": "0.001057",
+            "logFC": "0.002256",
+            "B (log odds)": "–4.14221",
+            "Adj.P.Value": "0.030462655"
+          },
+          {
+            "Protein Variables": "HINT1",
+            "t": "–3.27913",
+            "P.Value": "0.001093",
+            "logFC": "–0.00356",
+            "B (log odds)": "–4.17307",
+            "Adj.P.Value": "0.030809107"
+          },
+          {
+            "Protein Variables": "TRAIL R1",
+            "t": "–3.24074",
+            "P.Value": "0.001248",
+            "logFC": "–0.00412",
+            "B (log odds)": "–4.29651",
+            "Adj.P.Value": "0.034453273"
+          },
+          {
+            "Protein Variables": "KIF23",
+            "t": "–3.22738",
+            "P.Value": "0.001307",
+            "logFC": "–0.0038",
+            "B (log odds)": "–4.33914",
+            "Adj.P.Value": "0.035326551"
+          },
+          {
+            "Protein Variables": "FCN1",
+            "t": "3.218203",
+            "P.Value": "0.001349",
+            "logFC": "0.002605",
+            "B (log odds)": "–4.36833",
+            "Adj.P.Value": "0.035715451"
+          },
+          {
+            "Protein Variables": "IL-34",
+            "t": "3.196302",
+            "P.Value": "0.001454",
+            "logFC": "0.002649",
+            "B (log odds)": "–4.43765",
+            "Adj.P.Value": "0.036988268"
+          },
+          {
+            "Protein Variables": "eIF-5",
+            "t": "–3.19667",
+            "P.Value": "0.001453",
+            "logFC": "–0.00314",
+            "B (log odds)": "–4.43649",
+            "Adj.P.Value": "0.036988268"
+          },
+          {
+            "Protein Variables": "AN32B",
+            "t": "3.179707",
+            "P.Value": "0.001539",
+            "logFC": "0.003421",
+            "B (log odds)": "–4.48987",
+            "Adj.P.Value": "0.038388116"
+          },
+          {
+            "Protein Variables": "B7",
+            "t": "3.157561",
+            "P.Value": "0.001659",
+            "logFC": "0.001316",
+            "B (log odds)": "–4.55915",
+            "Adj.P.Value": "0.039716532"
+          },
+          {
+            "Protein Variables": "Lymphotactin",
+            "t": "–3.16014",
+            "P.Value": "0.001645",
+            "logFC": "–0.00222",
+            "B (log odds)": "–4.5511",
+            "Adj.P.Value": "0.039716532"
+          },
+          {
+            "Protein Variables": "cGMP-stimulated PDE",
+            "t": "–3.15312",
+            "P.Value": "0.001684",
+            "logFC": "–0.00643",
+            "B (log odds)": "–4.57298",
+            "Adj.P.Value": "0.039716532"
+          },
+          {
+            "Protein Variables": "BMP-1",
+            "t": "3.115117",
+            "P.Value": "0.001914",
+            "logFC": "0.002888",
+            "B (log odds)": "–4.69061",
+            "Adj.P.Value": "0.043107853"
+          },
+          {
+            "Protein Variables": "MED-1",
+            "t": "3.11292",
+            "P.Value": "0.001928",
+            "logFC": "0.00177",
+            "B (log odds)": "–4.69736",
+            "Adj.P.Value": "0.043107853"
+          },
+          {
+            "Protein Variables": "Myoglobin",
+            "t": "3.116206",
+            "P.Value": "0.001907",
+            "logFC": "0.002545",
+            "B (log odds)": "–4.68725",
+            "Adj.P.Value": "0.043107853"
+          },
+          {
+            "Protein Variables": "CRTAM",
+            "t": "–3.10069",
+            "P.Value": "0.002008",
+            "logFC": "–0.00323",
+            "B (log odds)": "–4.7349",
+            "Adj.P.Value": "0.04414232"
+          },
+          {
+            "Protein Variables": "Peroxiredoxin-1",
+            "t": "–3.08962",
+            "P.Value": "0.002083",
+            "logFC": "–0.00347",
+            "B (log odds)": "–4.76873",
+            "Adj.P.Value": "0.045033515"
+          },
+          {
+            "Protein Variables": "BAD",
+            "t": "–3.0679",
+            "P.Value": "0.002239",
+            "logFC": "–0.00435",
+            "B (log odds)": "–4.83481",
+            "Adj.P.Value": "0.047598649"
+          },
+          {
+            "Protein Variables": "IL-16",
+            "t": "3.062787",
+            "P.Value": "0.002277",
+            "logFC": "0.00101",
+            "B (log odds)": "–4.8503",
+            "Adj.P.Value": "0.047627679"
+          },
+          {
+            "Protein Variables": "IMB1",
+            "t": "–3.04796",
+            "P.Value": "0.002391",
+            "logFC": "–0.00555",
+            "B (log odds)": "–4.89507",
+            "Adj.P.Value": "0.047929178"
+          },
+          {
+            "Protein Variables": "Myostatin",
+            "t": "–3.05082",
+            "P.Value": "0.002368",
+            "logFC": "–0.0062",
+            "B (log odds)": "–4.88646",
+            "Adj.P.Value": "0.047929178"
+          },
+          {
+            "Protein Variables": "PSA6",
+            "t": "–3.0465",
+            "P.Value": "0.002402",
+            "logFC": "–0.00213",
+            "B (log odds)": "–4.89945",
+            "Adj.P.Value": "0.047929178"
+          }
+        ],
+        "markdown": "| Protein Variables            | t          | P.Value   | logFC    | B (log odds)   |   Adj.P.Value |\n|:-----------------------------|:-----------|:----------|:---------|:---------------|--------------:|\n| Laminin                      | 4.851424   | 1.51E–06  | 0.003258 | 2.075003       |   0.000980002 |\n| tPA                          | 4.893682   | 1.23E–06  | 0.003815 | 2.274444       |   0.000980002 |\n| IGFBP-1                      | –4.58588   | 5.35E–06  | –0.00972 | 0.858886       |   0.00231442  |\n| Aminoacylase-1               | 4.22325    | 2.73E–05  | 0.006367 | –0.69741       |   0.00685241  |\n| Carbonic anhydrase I         | –4.26599   | 2.26E–05  | –0.01055 | –0.5203        |   0.00685241  |\n| Growth hormone receptor      | 4.18514    | 3.21E–05  | 0.003941 | –0.85391       |   0.00685241  |\n| IL-18 Ra                     | 4.152204   | 3.7E–05   | 0.0019   | –0.98808       |   0.00685241  |\n| LG3BP                        | 4.079381   | 5.03E–05  | 0.004581 | –1.28114       |   0.00816092  |\n| UNC5H4                       | –4.02498   | 6.32E–05  | –0.00321 | –1.49685       |   0.00910507  |\n| TFPI                         | 3.97311    | 7.83E–05  | 0.002999 | –1.69992       |   0.0101521   |\n| Factor H                     | 3.89366    | 0.000108  | 0.001877 | –2.0061        |   0.0125008   |\n| NRX1B                        | –3.87705   | 0.000116  | –0.00343 | –2.06937       |   0.0125008   |\n| MBD4                         | –3.83584   | 0.000136  | –0.00243 | –2.22522       |   0.0136092   |\n| Coagulation Factor IXab      | 3.799048   | 0.000158  | 0.002919 | –2.36299       |   0.0142621   |\n| DHH                          | –3.75605   | 0.000187  | –0.00364 | –2.52238       |   0.0142621   |\n| Factor I                     | 3.784641   | 0.000167  | 0.001665 | –2.41659       |   0.0142621   |\n| PDE11                        | 3.768198   | 0.000178  | 0.002108 | –2.47753       |   0.0142621   |\n| Integrin a1b1                | 3.739266   | 0.0002    | 0.003899 | –2.58415       |   0.0143829   |\n| Coagulation Factor IX        | 3.697546   | 0.000235  | 0.002423 | –2.73649       |   0.0151062   |\n| Endothelin-converting enzyme | 1 3.670881 | 0.00026   | 0.00183  | –2.83299       |   0.0151062   |\n| GDF2                         | –3.67736   | 0.000254  | –0.00423 | –2.8096        |   0.0151062   |\n| LYVE1                        | –3.70172   | 0.000231  | –0.00312 | –2.72133       |   0.0151062   |\n| S100A4                       | –3.65204   | 0.00028   | –0.00527 | –2.90078       |   0.0151062   |\n| suPAR                        | 3.662345   | 0.000269  | 0.001941 | –2.86375       |   0.0151062   |\n| SAP                          | 3.601961   | 0.000338  | 0.002407 | –3.07932       |   0.0175414   |\n| CD70                         | 3.55832    | 0.000398  | 0.003407 | –3.23296       |   0.018453    |\n| IFN-lambda 1                 | –3.57117   | 0.00038   | –0.0023  | –3.18792       |   0.018453    |\n| MCP-4                        | –3.56662   | 0.000386  | –0.00346 | –3.20389       |   0.018453    |\n| PLPP                         | –3.52351   | 0.000453  | –0.00455 | –3.35423       |   0.0202821   |\n| Calcineurin                  | 3.455373   | 0.000583  | 0.002789 | –3.58825       |   0.023489    |\n| Coagulation Factor Xa        | 3.444959   | 0.000605  | 0.002159 | –3.62363       |   0.023489    |\n| NACA                         | –3.45357   | 0.000586  | –0.00528 | –3.5944        |   0.023489    |\n| NOTC2                        | 3.440176   | 0.000616  | 0.004877 | –3.63984       |   0.023489    |\n| Peroxiredoxin-6              | –3.47393   | 0.000544  | –0.00683 | –3.52497       |   0.023489    |\n| a-Synuclein                  | –3.42896   | 0.000641  | –0.00688 | –3.67778       |   0.0237655   |\n| C5b, 6 Complex               | 3.404628   | 0.0007    | 0.001938 | –3.75967       |   0.0244568   |\n| CD39                         | 3.398232   | 0.000717  | 0.001537 | –3.7811        |   0.0244568   |\n| IL-13 Ra1                    | 3.412849   | 0.00068   | 0.001627 | –3.73207       |   0.0244568   |\n| CK2-A1:B                     | –3.3751    | 0.000779  | –0.00558 | –3.85828       |   0.0258902   |\n| IFN10                        | 3.366182   | 0.000804  | 0.004    | –3.88791       |   0.0260602   |\n| 41                           | –3.34035   | 0.000881  | –0.00779 | –3.97328       |   0.0272067   |\n| Myokinase, human             | –3.3412    | 0.000878  | –0.00762 | –3.97049       |   0.0272067   |\n| NADPH-P450 Oxidoreductase    | 3.325114   | 0.00093   | 0.004275 | –4.02334       |   0.0280457   |\n| PAFAH beta subunit           | –3.3062    | 0.000994  | –0.00353 | –4.08515       |   0.0292958   |\n| Heparin cofactor II          | 3.288655   | 0.001057  | 0.002256 | –4.14221       |   0.0304627   |\n| HINT1                        | –3.27913   | 0.001093  | –0.00356 | –4.17307       |   0.0308091   |\n| TRAIL R1                     | –3.24074   | 0.001248  | –0.00412 | –4.29651       |   0.0344533   |\n| KIF23                        | –3.22738   | 0.001307  | –0.0038  | –4.33914       |   0.0353266   |\n| FCN1                         | 3.218203   | 0.001349  | 0.002605 | –4.36833       |   0.0357155   |\n| IL-34                        | 3.196302   | 0.001454  | 0.002649 | –4.43765       |   0.0369883   |\n| eIF-5                        | –3.19667   | 0.001453  | –0.00314 | –4.43649       |   0.0369883   |\n| AN32B                        | 3.179707   | 0.001539  | 0.003421 | –4.48987       |   0.0383881   |\n| B7                           | 3.157561   | 0.001659  | 0.001316 | –4.55915       |   0.0397165   |\n| Lymphotactin                 | –3.16014   | 0.001645  | –0.00222 | –4.5511        |   0.0397165   |\n| cGMP-stimulated PDE          | –3.15312   | 0.001684  | –0.00643 | –4.57298       |   0.0397165   |\n| BMP-1                        | 3.115117   | 0.001914  | 0.002888 | –4.69061       |   0.0431079   |\n| MED-1                        | 3.11292    | 0.001928  | 0.00177  | –4.69736       |   0.0431079   |\n| Myoglobin                    | 3.116206   | 0.001907  | 0.002545 | –4.68725       |   0.0431079   |\n| CRTAM                        | –3.10069   | 0.002008  | –0.00323 | –4.7349        |   0.0441423   |\n| Peroxiredoxin-1              | –3.08962   | 0.002083  | –0.00347 | –4.76873       |   0.0450335   |\n| BAD                          | –3.0679    | 0.002239  | –0.00435 | –4.83481       |   0.0475986   |\n| IL-16                        | 3.062787   | 0.002277  | 0.00101  | –4.8503        |   0.0476277   |\n| IMB1                         | –3.04796   | 0.002391  | –0.00555 | –4.89507       |   0.0479292   |\n| Myostatin                    | –3.05082   | 0.002368  | –0.0062  | –4.88646       |   0.0479292   |\n| PSA6                         | –3.0465    | 0.002402  | –0.00213 | –4.89945       |   0.0479292   |"
+      },
+      {
+        "table_index": 3,
+        "page": 7,
+        "caption": "Table 3. Differentially Expressed Proteins Associated With Central Apnea Index (CAI), 2% Oxygen Desaturation Events, Low Oxygen Saturation Levels (Low SaO 2 ), and Mean Oxygen Saturation Levels (Mean SaO 2 )",
+        "row_count": 8,
+        "column_count": 7,
+        "columns": [
+          "Protein variables",
+          "Variable",
+          "t",
+          "p",
+          "LogFC",
+          "B (log odds)",
+          "Adjusted p"
+        ],
+        "rows": [
+          {
+            "Protein variables": "CYTF",
+            "Variable": "Central apnea",
+            "t": "4.965793",
+            "p": "8.61e−07",
+            "LogFC": "0.071963",
+            "B (log odds)": "4.894893",
+            "Adjusted p": "0.000558"
+          },
+          {
+            "Protein variables": "ROBO3",
+            "Variable": "Central apnea",
+            "t": "6.93464",
+            "p": "9.29e−12",
+            "LogFC": "0.052575",
+            "B (log odds)": "15.97869",
+            "Adjusted p": "1.2E−08"
+          },
+          {
+            "Protein variables": "Laminin",
+            "Variable": "2% Oxygen desaturation events",
+            "t": "4.258327",
+            "p": "2.38e−05",
+            "LogFC": "0.004826",
+            "B (log odds)": "−0.03975",
+            "Adjusted p": "0.023049"
+          },
+          {
+            "Protein variables": "UNC5H4",
+            "Variable": "2% Oxygen desaturation events",
+            "t": "−4.11609",
+            "p": "4.38e−05",
+            "LogFC": "−0.00554",
+            "B (log odds)": "−0.6197",
+            "Adjusted p": "0.023049"
+          },
+          {
+            "Protein variables": "tPA",
+            "Variable": "2% Oxygen desaturation events",
+            "t": "4.069173",
+            "p": "5.33e−05",
+            "LogFC": "0.005345",
+            "B (log odds)": "−0.80692",
+            "Adjusted p": "0.023049"
+          },
+          {
+            "Protein variables": "UNC5H4",
+            "Variable": "Low SaO2",
+            "t": "4.941248",
+            "p": "9.72e−07",
+            "LogFC": "1.222975",
+            "B (log odds)": "4.817064",
+            "Adjusted p": "0.001261"
+          },
+          {
+            "Protein variables": "NovH",
+            "Variable": "Mean SaO2",
+            "t": "−4.44758",
+            "p": "1.01e−05",
+            "LogFC": "−2.50109",
+            "B (log odds)": "3.027134",
+            "Adjusted p": "0.013093"
+          },
+          {
+            "Protein variables": "UNC5H4",
+            "Variable": "Mean SaO2",
+            "t": "4.267287",
+            "p": "2.25e−05",
+            "LogFC": "3.88582",
+            "B (log odds)": "2.340392",
+            "Adjusted p": "0.014594"
+          }
+        ],
+        "markdown": "| Protein variables   | Variable                      | t        | p        | LogFC    | B (log odds)   | Adjusted p   |\n|:--------------------|:------------------------------|:---------|:---------|:---------|:---------------|:-------------|\n| CYTF                | Central apnea                 | 4.965793 | 8.61e−07 | 0.071963 | 4.894893       | 0.000558     |\n| ROBO3               | Central apnea                 | 6.93464  | 9.29e−12 | 0.052575 | 15.97869       | 1.2E−08      |\n| Laminin             | 2% Oxygen desaturation events | 4.258327 | 2.38e−05 | 0.004826 | −0.03975       | 0.023049     |\n| UNC5H4              | 2% Oxygen desaturation events | −4.11609 | 4.38e−05 | −0.00554 | −0.6197        | 0.023049     |\n| tPA                 | 2% Oxygen desaturation events | 4.069173 | 5.33e−05 | 0.005345 | −0.80692       | 0.023049     |\n| UNC5H4              | Low SaO2                      | 4.941248 | 9.72e−07 | 1.222975 | 4.817064       | 0.001261     |\n| NovH                | Mean SaO2                     | −4.44758 | 1.01e−05 | −2.50109 | 3.027134       | 0.013093     |\n| UNC5H4              | Mean SaO2                     | 4.267287 | 2.25e−05 | 3.88582  | 2.340392       | 0.014594     |"
+      },
+      {
+        "table_index": 4,
+        "page": 8,
+        "caption": "Table 4. Performance Metrics of a Machine Learning OAHI Classifiers (OAHI ≥15), the Model Was Trained on 549 Individuals and Validated in 164 Individuals (total individuals = 713)",
+        "row_count": 3,
+        "column_count": 8,
+        "columns": [
+          "Model name",
+          "F1 score",
+          "Accuracy",
+          "Sensitivity",
+          "Specificity",
+          "PPV",
+          "NPV",
+          "AUC"
+        ],
+        "rows": [
+          {
+            "Model name": "Model 1 includes SomaScan proteins, age, gender, and BMI",
+            "F1 score": "0.77",
+            "Accuracy": "0.775",
+            "Sensitivity": "0.738",
+            "Specificity": "0.812",
+            "PPV": "0.805",
+            "NPV": "0.747",
+            "AUC": "0.84"
+          },
+          {
+            "Model name": "Model 2 includes only SomaScan proteins",
+            "F1 score": "0.761",
+            "Accuracy": "0.764",
+            "Sensitivity": "0.721",
+            "Specificity": "0.808",
+            "PPV": "0.805",
+            "NPV": "0.724",
+            "AUC": "0.815"
+          },
+          {
+            "Model name": "Model 3 includes only age, gender, and BMI",
+            "F1 score": "0.675",
+            "Accuracy": "0.683",
+            "Sensitivity": "0.651",
+            "Specificity": "0.716",
+            "PPV": "0.701",
+            "NPV": "0.667",
+            "AUC": "0.72"
+          }
+        ],
+        "markdown": "| Model name                                               |   F1 score |   Accuracy |   Sensitivity |   Specificity |   PPV |   NPV |   AUC |\n|:---------------------------------------------------------|-----------:|-----------:|--------------:|--------------:|------:|------:|------:|\n| Model 1 includes SomaScan proteins, age, gender, and BMI |      0.77  |      0.775 |         0.738 |         0.812 | 0.805 | 0.747 | 0.84  |\n| Model 2 includes only SomaScan proteins                  |      0.761 |      0.764 |         0.721 |         0.808 | 0.805 | 0.724 | 0.815 |\n| Model 3 includes only age, gender, and BMI               |      0.675 |      0.683 |         0.651 |         0.716 | 0.701 | 0.667 | 0.72  |"
+      }
+    ]
+  }
+}

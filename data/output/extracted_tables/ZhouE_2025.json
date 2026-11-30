@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "paper_id": "ZhouE_2025",
+    "title": "OPEN Identifying and validating immunological biomarkers in obstructive sleep apnea through bioinformatics analysis",
+    "authors": "En-hui Zhou, Tian-jiao Zhou, Xiao-ting Wang, Jing-yu Zhang, Jian Guan, Shan-kai Yin, Wei-jun Huang, Hong-liang Yi, Jian-yin Zou",
+    "year": 2025,
+    "doi": "10.1038/s41598-025-93915-4",
+    "page_count": 12
+  },
+  "extraction": {
+    "paper_id": "ZhouE_2025",
+    "source_file": "ZhouE_2025.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1. Subject characteristics at baseline. Continuous variables are are shown as mean ± SD. OSA, obstructive sleep apnea; BMI, body mass index; AHI, apnea hyponea index; LSaO2, lowest oxygen saturation.",
+        "row_count": 10,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "OSA (n = 4)",
+          "Control (n = 4)",
+          "P value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Male, n(%)",
+            "OSA (n = 4)": "2 (50)",
+            "Control (n = 4)": "2 (50)",
+            "P value": "1.000"
+          },
+          {
+            "Column_1": "Age, years",
+            "OSA (n = 4)": "33.00 ± 8.10",
+            "Control (n = 4)": "25.74 ± 4.18",
+            "P value": "0.437"
+          },
+          {
+            "Column_1": "BMI, kg/m2",
+            "OSA (n = 4)": "25.74 ± 4.18",
+            "Control (n = 4)": "23.87 ± 1.65",
+            "P value": "0.292"
+          },
+          {
+            "Column_1": "AHI, events/h",
+            "OSA (n = 4)": "36.03 ± 13.45",
+            "Control (n = 4)": "2.18 ± 1.10",
+            "P value": "0.015"
+          },
+          {
+            "Column_1": "LSaO2, %",
+            "OSA (n = 4)": "79.50 ± 4.65",
+            "Control (n = 4)": "93.75 ± 1.26",
+            "P value": "0.001"
+          },
+          {
+            "Column_1": "Comorbidities",
+            "OSA (n = 4)": "",
+            "Control (n = 4)": "",
+            "P value": ""
+          },
+          {
+            "Column_1": "Hypertension, n(%)",
+            "OSA (n = 4)": "1 (25)",
+            "Control (n = 4)": "1 (25)",
+            "P value": "1.000"
+          },
+          {
+            "Column_1": "Diabetes, n(%)",
+            "OSA (n = 4)": "0 (0)",
+            "Control (n = 4)": "0 (0)",
+            "P value": "/"
+          },
+          {
+            "Column_1": "Heart disease, n(%)",
+            "OSA (n = 4)": "0 (0)",
+            "Control (n = 4)": "0 (0)",
+            "P value": "/"
+          },
+          {
+            "Column_1": "Smoking, n(%)",
+            "OSA (n = 4)": "1 (25)",
+            "Control (n = 4)": "2 (50)",
+            "P value": "0.465"
+          }
+        ],
+        "markdown": "| Column_1            | OSA (n = 4)   | Control (n = 4)   | P value   |\n|:--------------------|:--------------|:------------------|:----------|\n| Male, n(%)          | 2 (50)        | 2 (50)            | 1.000     |\n| Age, years          | 33.00 ± 8.10  | 25.74 ± 4.18      | 0.437     |\n| BMI, kg/m2          | 25.74 ± 4.18  | 23.87 ± 1.65      | 0.292     |\n| AHI, events/h       | 36.03 ± 13.45 | 2.18 ± 1.10       | 0.015     |\n| LSaO2, %            | 79.50 ± 4.65  | 93.75 ± 1.26      | 0.001     |\n| Comorbidities       |               |                   |           |\n| Hypertension, n(%)  | 1 (25)        | 1 (25)            | 1.000     |\n| Diabetes, n(%)      | 0 (0)         | 0 (0)             | /         |\n| Heart disease, n(%) | 0 (0)         | 0 (0)             | /         |\n| Smoking, n(%)       | 1 (25)        | 2 (50)            | 0.465     |"
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2. The primer sets for RT-qPCR.",
+        "row_count": 10,
+        "column_count": 4,
+        "columns": [
+          "Human",
+          "Forward Primer (5’-3’)",
+          "Reverse Primer (5’-3’)",
+          "Fragment length (bp)"
+        ],
+        "rows": [
+          {
+            "Human": "IL10RB",
+            "Forward Primer (5’-3’)": "​A​T​G​A​G​C​A​T​T​C​A​G​A​C​T​G​G​G​T​A​A​A​C",
+            "Reverse Primer (5’-3’)": "​T​T​T​T​A​G​G​G​G​C​T​A​A​G​A​A​A​C​G​C​A​T",
+            "Fragment length (bp)": "123"
+          },
+          {
+            "Human": "SLC40A1",
+            "Forward Primer (5’-3’)": "​C​T​A​C​T​T​G​G​G​G​A​G​A​T​C​G​G​A​T​G​T",
+            "Reverse Primer (5’-3’)": "​C​T​G​G​G​C​C​A​C​T​T​T​A​A​G​T​C​T​A​G​C",
+            "Fragment length (bp)": "176"
+          },
+          {
+            "Human": "FCER1G",
+            "Forward Primer (5’-3’)": "​A​G​C​A​G​T​G​G​T​C​T​T​G​C​T​C​T​T​A​C​T",
+            "Reverse Primer (5’-3’)": "​T​G​C​C​T​T​T​C​G​C​A​C​T​T​G​G​A​T​C​T​T",
+            "Fragment length (bp)": "151"
+          },
+          {
+            "Human": "IFNA16",
+            "Forward Primer (5’-3’)": "​G​A​T​A​T​G​A​T​T​T​C​G​G​A​T​T​C​C​C​C​C​A​G",
+            "Reverse Primer (5’-3’)": "​T​A​G​G​A​G​G​G​T​C​T​C​A​T​C​C​C​A​A​G​C",
+            "Fragment length (bp)": "149"
+          },
+          {
+            "Human": "SEM1",
+            "Forward Primer (5’-3’)": "​G​A​A​A​A​A​G​C​A​G​C​C​G​G​T​A​G​A​C​T​T",
+            "Reverse Primer (5’-3’)": "​A​T​C​C​C​A​A​T​T​A​T​C​C​T​C​C​C​A​G​A​C​A",
+            "Fragment length (bp)": "124"
+          },
+          {
+            "Human": "EIF2AK2",
+            "Forward Primer (5’-3’)": "​T​G​G​A​A​A​G​C​G​A​A​C​A​A​G​G​A​G​T​A​A​G",
+            "Reverse Primer (5’-3’)": "​C​C​A​A​A​G​C​G​T​A​G​A​G​G​T​C​C​A​C​T​T",
+            "Fragment length (bp)": "98"
+          },
+          {
+            "Human": "IL33",
+            "Forward Primer (5’-3’)": "​G​T​G​A​C​G​G​T​G​T​T​G​A​T​G​G​T​A​A​G​A​T",
+            "Reverse Primer (5’-3’)": "​A​G​C​T​C​C​A​C​A​G​A​G​T​G​T​T​C​C​T​T​G",
+            "Fragment length (bp)": "94"
+          },
+          {
+            "Human": "ANGPTL1",
+            "Forward Primer (5’-3’)": "​A​G​A​A​A​G​G​A​A​A​G​C​C​G​T​A​A​C​A​T​G​A​A",
+            "Reverse Primer (5’-3’)": "​T​C​C​C​T​G​T​A​T​C​T​T​G​T​T​G​C​C​A​T​C​T",
+            "Fragment length (bp)": "164"
+          },
+          {
+            "Human": "TNFRSF17",
+            "Forward Primer (5’-3’)": "​G​A​A​C​G​A​A​T​G​C​G​A​T​T​C​T​C​T​G​G​A",
+            "Reverse Primer (5’-3’)": "​T​C​A​T​C​A​C​C​A​G​T​C​C​T​G​C​T​C​T​T​T",
+            "Fragment length (bp)": "184"
+          },
+          {
+            "Human": "PPIA",
+            "Forward Primer (5’-3’)": "​A​T​C​C​T​A​G​A​G​G​T​G​G​C​G​G​A​T​T​T",
+            "Reverse Primer (5’-3’)": "​C​A​C​T​C​A​G​G​T​C​T​G​A​G​C​C​A​C​A​A",
+            "Fragment length (bp)": "184"
+          }
+        ],
+        "markdown": "| Human    | Forward Primer (5’-3’)                         | Reverse Primer (5’-3’)                       |   Fragment length (bp) |\n|:---------|:-----------------------------------------------|:---------------------------------------------|-----------------------:|\n| IL10RB   | ​A​T​G​A​G​C​A​T​T​C​A​G​A​C​T​G​G​G​T​A​A​A​C | ​T​T​T​T​A​G​G​G​G​C​T​A​A​G​A​A​A​C​G​C​A​T |                    123 |\n| SLC40A1  | ​C​T​A​C​T​T​G​G​G​G​A​G​A​T​C​G​G​A​T​G​T     | ​C​T​G​G​G​C​C​A​C​T​T​T​A​A​G​T​C​T​A​G​C   |                    176 |\n| FCER1G   | ​A​G​C​A​G​T​G​G​T​C​T​T​G​C​T​C​T​T​A​C​T     | ​T​G​C​C​T​T​T​C​G​C​A​C​T​T​G​G​A​T​C​T​T   |                    151 |\n| IFNA16   | ​G​A​T​A​T​G​A​T​T​T​C​G​G​A​T​T​C​C​C​C​C​A​G | ​T​A​G​G​A​G​G​G​T​C​T​C​A​T​C​C​C​A​A​G​C   |                    149 |\n| SEM1     | ​G​A​A​A​A​A​G​C​A​G​C​C​G​G​T​A​G​A​C​T​T     | ​A​T​C​C​C​A​A​T​T​A​T​C​C​T​C​C​C​A​G​A​C​A |                    124 |\n| EIF2AK2  | ​T​G​G​A​A​A​G​C​G​A​A​C​A​A​G​G​A​G​T​A​A​G   | ​C​C​A​A​A​G​C​G​T​A​G​A​G​G​T​C​C​A​C​T​T   |                     98 |\n| IL33     | ​G​T​G​A​C​G​G​T​G​T​T​G​A​T​G​G​T​A​A​G​A​T   | ​A​G​C​T​C​C​A​C​A​G​A​G​T​G​T​T​C​C​T​T​G   |                     94 |\n| ANGPTL1  | ​A​G​A​A​A​G​G​A​A​A​G​C​C​G​T​A​A​C​A​T​G​A​A | ​T​C​C​C​T​G​T​A​T​C​T​T​G​T​T​G​C​C​A​T​C​T |                    164 |\n| TNFRSF17 | ​G​A​A​C​G​A​A​T​G​C​G​A​T​T​C​T​C​T​G​G​A     | ​T​C​A​T​C​A​C​C​A​G​T​C​C​T​G​C​T​C​T​T​T   |                    184 |\n| PPIA     | ​A​T​C​C​T​A​G​A​G​G​T​G​G​C​G​G​A​T​T​T       | ​C​A​C​T​C​A​G​G​T​C​T​G​A​G​C​C​A​C​A​A     |                    184 |"
+      }
+    ]
+  }
+}

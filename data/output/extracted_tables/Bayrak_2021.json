@@ -1,0 +1,1006 @@
+{
+  "metadata": {
+    "paper_id": "Bayrak_2021",
+    "title": "Computer-aided diagnosis of sleep apnea using gene expression",
+    "authors": "Tuncay Bayrak, Hasan Ogul",
+    "year": 2021,
+    "doi": "10.1007/s12553-021-00557-3",
+    "page_count": 12
+  },
+  "extraction": {
+    "paper_id": "Bayrak_2021",
+    "source_file": "Bayrak_2021.pdf",
+    "table_count": 7,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "Table 1 Naïve Bayes classification results for GSE38792",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Feature selection",
+          "Number of features",
+          "Spec",
+          "Sens",
+          "Acc",
+          "MCC"
+        ],
+        "rows": [
+          {
+            "Feature selection": "None",
+            "Number of features": "10000",
+            "Spec": "0,833",
+            "Sens": "0,750",
+            "Acc": "0,778",
+            "MCC": "0,553"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1500",
+            "Spec": "0,833",
+            "Sens": "0,750",
+            "Acc": "0,778",
+            "MCC": "0,553"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1000",
+            "Spec": "0,857",
+            "Sens": "0,818",
+            "Acc": "0,833",
+            "MCC": "0,663"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "500",
+            "Spec": "0,889",
+            "Sens": "1,000",
+            "Acc": "0,944",
+            "MCC": "0,894"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "250",
+            "Spec": "0,889",
+            "Sens": "1,000",
+            "Acc": "0,944",
+            "MCC": "0,894"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "100",
+            "Spec": "0,889",
+            "Sens": "1,000",
+            "Acc": "0,944",
+            "MCC": "0,894"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "50",
+            "Spec": "0,889",
+            "Sens": "1,000",
+            "Acc": "0,944",
+            "MCC": "0,894"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "20",
+            "Spec": "0,889",
+            "Sens": "1,000",
+            "Acc": "0,944",
+            "MCC": "0,894"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "10",
+            "Spec": "0,875",
+            "Sens": "0,900",
+            "Acc": "0,889",
+            "MCC": "0,775"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1500",
+            "Spec": "0,833",
+            "Sens": "0,750",
+            "Acc": "0,778",
+            "MCC": "0,553"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1000",
+            "Spec": "0,833",
+            "Sens": "0,750",
+            "Acc": "0,778",
+            "MCC": "0,553"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "500",
+            "Spec": "0,625",
+            "Sens": "0,700",
+            "Acc": "0,667",
+            "MCC": "0,325"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "250",
+            "Spec": "0,625",
+            "Sens": "0,700",
+            "Acc": "0,667",
+            "MCC": "0,325"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "100",
+            "Spec": "0,600",
+            "Sens": "0,615",
+            "Acc": "0,611",
+            "MCC": "0,194"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "50",
+            "Spec": "0,600",
+            "Sens": "0,615",
+            "Acc": "0,611",
+            "MCC": "0,194"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "20",
+            "Spec": "0,600",
+            "Sens": "0,615",
+            "Acc": "0,611",
+            "MCC": "0,194"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "10",
+            "Spec": "0,600",
+            "Sens": "0,615",
+            "Acc": "0,611",
+            "MCC": "0,194"
+          }
+        ],
+        "markdown": "| Feature selection   |   Number of features |   Spec |   Sens |   Acc |   MCC |\n|:--------------------|---------------------:|-------:|-------:|------:|------:|\n| None                |                10000 |  0,833 |  0,750 | 0,778 | 0,553 |\n| ReliefF             |                 1500 |  0,833 |  0,750 | 0,778 | 0,553 |\n| ReliefF             |                 1000 |  0,857 |  0,818 | 0,833 | 0,663 |\n| ReliefF             |                  500 |  0,889 |  1,000 | 0,944 | 0,894 |\n| ReliefF             |                  250 |  0,889 |  1,000 | 0,944 | 0,894 |\n| ReliefF             |                  100 |  0,889 |  1,000 | 0,944 | 0,894 |\n| ReliefF             |                   50 |  0,889 |  1,000 | 0,944 | 0,894 |\n| ReliefF             |                   20 |  0,889 |  1,000 | 0,944 | 0,894 |\n| ReliefF             |                   10 |  0,875 |  0,900 | 0,889 | 0,775 |\n| Chi-Square          |                 1500 |  0,833 |  0,750 | 0,778 | 0,553 |\n| Chi-Square          |                 1000 |  0,833 |  0,750 | 0,778 | 0,553 |\n| Chi-Square          |                  500 |  0,625 |  0,700 | 0,667 | 0,325 |\n| Chi-Square          |                  250 |  0,625 |  0,700 | 0,667 | 0,325 |\n| Chi-Square          |                  100 |  0,600 |  0,615 | 0,611 | 0,194 |\n| Chi-Square          |                   50 |  0,600 |  0,615 | 0,611 | 0,194 |\n| Chi-Square          |                   20 |  0,600 |  0,615 | 0,611 | 0,194 |\n| Chi-Square          |                   10 |  0,600 |  0,615 | 0,611 | 0,194 |"
+      },
+      {
+        "table_index": 2,
+        "page": 5,
+        "caption": "Table 2 SVM classification results for GSE38792",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Feature selection",
+          "Number of feature",
+          "Spec",
+          "Sens",
+          "Acc",
+          "MCC"
+        ],
+        "rows": [
+          {
+            "Feature selection": "None",
+            "Number of feature": "10000",
+            "Spec": "0,333",
+            "Sens": "0,500",
+            "Acc": "0,444",
+            "MCC": "-0,158"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "1500",
+            "Spec": "0,750",
+            "Sens": "0,643",
+            "Acc": "0,667",
+            "MCC": "0,329"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "1000",
+            "Spec": "0,833",
+            "Sens": "0,750",
+            "Acc": "0,778",
+            "MCC": "0,553"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "500",
+            "Spec": "0,857",
+            "Sens": "0,818",
+            "Acc": "0,833",
+            "MCC": "0,663"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "250",
+            "Spec": "0,857",
+            "Sens": "0,818",
+            "Acc": "0,833",
+            "MCC": "0,663"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "100",
+            "Spec": "0,857",
+            "Sens": "0,818",
+            "Acc": "0,833",
+            "MCC": "0,663"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "50",
+            "Spec": "0,857",
+            "Sens": "0,818",
+            "Acc": "0,833",
+            "MCC": "0,663"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "20",
+            "Spec": "0,833",
+            "Sens": "0,750",
+            "Acc": "0,778",
+            "MCC": "0,553"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of feature": "10",
+            "Spec": "0,857",
+            "Sens": "0,818",
+            "Acc": "0,833",
+            "MCC": "0,663"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "1500",
+            "Spec": "0,750",
+            "Sens": "0,643",
+            "Acc": "0,667",
+            "MCC": "0,329"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "1000",
+            "Spec": "0,600",
+            "Sens": "0,615",
+            "Acc": "0,611",
+            "MCC": "0,194"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "500",
+            "Spec": "0,800",
+            "Sens": "0,692",
+            "Acc": "0,722",
+            "MCC": "0,444"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "250",
+            "Spec": "0,667",
+            "Sens": "0,667",
+            "Acc": "0,667",
+            "MCC": "0,316"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "100",
+            "Spec": "0,556",
+            "Sens": "0,667",
+            "Acc": "0,611",
+            "MCC": "0,224"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "50",
+            "Spec": "0,571",
+            "Sens": "0,636",
+            "Acc": "0,611",
+            "MCC": "0,204"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "20",
+            "Spec": "0,429",
+            "Sens": "0,545",
+            "Acc": "0,500",
+            "MCC": "-0,025"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of feature": "10",
+            "Spec": "0,375",
+            "Sens": "0,500",
+            "Acc": "0,444",
+            "MCC": "-0,125"
+          }
+        ],
+        "markdown": "| Feature selection   |   Number of feature |   Spec |   Sens |   Acc |    MCC |\n|:--------------------|--------------------:|-------:|-------:|------:|-------:|\n| None                |               10000 |  0,333 |  0,500 | 0,444 | -0,158 |\n| ReliefF             |                1500 |  0,750 |  0,643 | 0,667 |  0,329 |\n| ReliefF             |                1000 |  0,833 |  0,750 | 0,778 |  0,553 |\n| ReliefF             |                 500 |  0,857 |  0,818 | 0,833 |  0,663 |\n| ReliefF             |                 250 |  0,857 |  0,818 | 0,833 |  0,663 |\n| ReliefF             |                 100 |  0,857 |  0,818 | 0,833 |  0,663 |\n| ReliefF             |                  50 |  0,857 |  0,818 | 0,833 |  0,663 |\n| ReliefF             |                  20 |  0,833 |  0,750 | 0,778 |  0,553 |\n| ReliefF             |                  10 |  0,857 |  0,818 | 0,833 |  0,663 |\n| Chi-Square          |                1500 |  0,750 |  0,643 | 0,667 |  0,329 |\n| Chi-Square          |                1000 |  0,600 |  0,615 | 0,611 |  0,194 |\n| Chi-Square          |                 500 |  0,800 |  0,692 | 0,722 |  0,444 |\n| Chi-Square          |                 250 |  0,667 |  0,667 | 0,667 |  0,316 |\n| Chi-Square          |                 100 |  0,556 |  0,667 | 0,611 |  0,224 |\n| Chi-Square          |                  50 |  0,571 |  0,636 | 0,611 |  0,204 |\n| Chi-Square          |                  20 |  0,429 |  0,545 | 0,500 | -0,025 |\n| Chi-Square          |                  10 |  0,375 |  0,500 | 0,444 | -0,125 |"
+      },
+      {
+        "table_index": 3,
+        "page": 6,
+        "caption": "Table 3 Naïve Bayes classification results for GSE61463",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Feature selection",
+          "Number of features",
+          "Spec",
+          "Sen",
+          "Acc",
+          "MCC"
+        ],
+        "rows": [
+          {
+            "Feature selection": "None",
+            "Number of features": "10000",
+            "Spec": "0,000",
+            "Sen": "0,750",
+            "Acc": "0,714",
+            "MCC": "-0,125"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1500",
+            "Spec": "1,000",
+            "Sen": "0,842",
+            "Acc": "0,857",
+            "MCC": "0,580"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1000",
+            "Spec": "1,000",
+            "Sen": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "500",
+            "Spec": "1,000",
+            "Sen": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "250",
+            "Spec": "1,000",
+            "Sen": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "100",
+            "Spec": "1,000",
+            "Sen": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "50",
+            "Spec": "1,000",
+            "Sen": "0,941",
+            "Acc": "0,952",
+            "MCC": "0,868"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "20",
+            "Spec": "1,000",
+            "Sen": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "10",
+            "Spec": "1,000",
+            "Sen": "0,941",
+            "Acc": "0,952",
+            "MCC": "0,868"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1500",
+            "Spec": "0,000",
+            "Sen": "0,750",
+            "Acc": "0,714",
+            "MCC": "-0,125"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1000",
+            "Spec": "0,000",
+            "Sen": "0,750",
+            "Acc": "0,714",
+            "MCC": "-0,125"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "500",
+            "Spec": "0,000",
+            "Sen": "0,750",
+            "Acc": "0,714",
+            "MCC": "-0,125"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "250",
+            "Spec": "N/A",
+            "Sen": "0,762",
+            "Acc": "0,762",
+            "MCC": "N/A"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "100",
+            "Spec": "0,000",
+            "Sen": "0,750",
+            "Acc": "0,714",
+            "MCC": "-0,125"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "50",
+            "Spec": "0,000",
+            "Sen": "0,688",
+            "Acc": "0,524",
+            "MCC": "-0,313"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "20",
+            "Spec": "0,000",
+            "Sen": "0,706",
+            "Acc": "0,571",
+            "MCC": "-0,271"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "10",
+            "Spec": "0,000",
+            "Sen": "0,706",
+            "Acc": "0,571",
+            "MCC": "-0,271"
+          }
+        ],
+        "markdown": "| Feature selection   |   Number of features | Spec   |   Sen |   Acc | MCC    |\n|:--------------------|---------------------:|:-------|------:|------:|:-------|\n| None                |                10000 | 0,000  | 0,750 | 0,714 | -0,125 |\n| ReliefF             |                 1500 | 1,000  | 0,842 | 0,857 | 0,580  |\n| ReliefF             |                 1000 | 1,000  | 1,000 | 1,000 | 1,000  |\n| ReliefF             |                  500 | 1,000  | 1,000 | 1,000 | 1,000  |\n| ReliefF             |                  250 | 1,000  | 1,000 | 1,000 | 1,000  |\n| ReliefF             |                  100 | 1,000  | 1,000 | 1,000 | 1,000  |\n| ReliefF             |                   50 | 1,000  | 0,941 | 0,952 | 0,868  |\n| ReliefF             |                   20 | 1,000  | 1,000 | 1,000 | 1,000  |\n| ReliefF             |                   10 | 1,000  | 0,941 | 0,952 | 0,868  |\n| Chi-Square          |                 1500 | 0,000  | 0,750 | 0,714 | -0,125 |\n| Chi-Square          |                 1000 | 0,000  | 0,750 | 0,714 | -0,125 |\n| Chi-Square          |                  500 | 0,000  | 0,750 | 0,714 | -0,125 |\n| Chi-Square          |                  250 | N/A    | 0,762 | 0,762 | N/A    |\n| Chi-Square          |                  100 | 0,000  | 0,750 | 0,714 | -0,125 |\n| Chi-Square          |                   50 | 0,000  | 0,688 | 0,524 | -0,313 |\n| Chi-Square          |                   20 | 0,000  | 0,706 | 0,571 | -0,271 |\n| Chi-Square          |                   10 | 0,000  | 0,706 | 0,571 | -0,271 |"
+      },
+      {
+        "table_index": 4,
+        "page": 6,
+        "caption": "Table 4 SVM classification results for GSE61463",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Feature selection",
+          "Number of features",
+          "Spec",
+          "Sens",
+          "Acc",
+          "MCC"
+        ],
+        "rows": [
+          {
+            "Feature selection": "None",
+            "Number of features": "10000",
+            "Spec": "0,400",
+            "Sens": "0,813",
+            "Acc": "0,714",
+            "MCC": "0,213"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1500",
+            "Spec": "1,000",
+            "Sens": "0,889",
+            "Acc": "0,905",
+            "MCC": "0,730"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1000",
+            "Spec": "1,000",
+            "Sens": "0,889",
+            "Acc": "0,905",
+            "MCC": "0,730"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "500",
+            "Spec": "1,000",
+            "Sens": "0,941",
+            "Acc": "0,952",
+            "MCC": "0,868"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "250",
+            "Spec": "1,000",
+            "Sens": "0,941",
+            "Acc": "0,952",
+            "MCC": "0,868"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "100",
+            "Spec": "1,000",
+            "Sens": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "50",
+            "Spec": "1,000",
+            "Sens": "1,000",
+            "Acc": "1,000",
+            "MCC": "1,000"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "20",
+            "Spec": "1,000",
+            "Sens": "0,941",
+            "Acc": "0,952",
+            "MCC": "0,868"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "10",
+            "Spec": "1,000",
+            "Sens": "0,941",
+            "Acc": "0,952",
+            "MCC": "0,868"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1500",
+            "Spec": "0,500",
+            "Sens": "0,789",
+            "Acc": "0,762",
+            "MCC": "0,200"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1000",
+            "Spec": "1,000",
+            "Sens": "0,800",
+            "Acc": "0,810",
+            "MCC": "0,400"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "500",
+            "Spec": "1,000",
+            "Sens": "0,800",
+            "Acc": "0,810",
+            "MCC": "0,400"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "250",
+            "Spec": "N/A",
+            "Sens": "0,762",
+            "Acc": "0,762",
+            "MCC": "N/A"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "100",
+            "Spec": "0,000",
+            "Sens": "0,750",
+            "Acc": "0,714",
+            "MCC": "-0,125"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "50",
+            "Spec": "0,500",
+            "Sens": "0,789",
+            "Acc": "0,762",
+            "MCC": "0,200"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "20",
+            "Spec": "0,000",
+            "Sens": "0,688",
+            "Acc": "0,550",
+            "MCC": "-0,289"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "10",
+            "Spec": "0,250",
+            "Sens": "0,765",
+            "Acc": "0,667",
+            "MCC": "0,014"
+          }
+        ],
+        "markdown": "| Feature selection   |   Number of features | Spec   |   Sens |   Acc | MCC    |\n|:--------------------|---------------------:|:-------|-------:|------:|:-------|\n| None                |                10000 | 0,400  |  0,813 | 0,714 | 0,213  |\n| ReliefF             |                 1500 | 1,000  |  0,889 | 0,905 | 0,730  |\n| ReliefF             |                 1000 | 1,000  |  0,889 | 0,905 | 0,730  |\n| ReliefF             |                  500 | 1,000  |  0,941 | 0,952 | 0,868  |\n| ReliefF             |                  250 | 1,000  |  0,941 | 0,952 | 0,868  |\n| ReliefF             |                  100 | 1,000  |  1,000 | 1,000 | 1,000  |\n| ReliefF             |                   50 | 1,000  |  1,000 | 1,000 | 1,000  |\n| ReliefF             |                   20 | 1,000  |  0,941 | 0,952 | 0,868  |\n| ReliefF             |                   10 | 1,000  |  0,941 | 0,952 | 0,868  |\n| Chi-Square          |                 1500 | 0,500  |  0,789 | 0,762 | 0,200  |\n| Chi-Square          |                 1000 | 1,000  |  0,800 | 0,810 | 0,400  |\n| Chi-Square          |                  500 | 1,000  |  0,800 | 0,810 | 0,400  |\n| Chi-Square          |                  250 | N/A    |  0,762 | 0,762 | N/A    |\n| Chi-Square          |                  100 | 0,000  |  0,750 | 0,714 | -0,125 |\n| Chi-Square          |                   50 | 0,500  |  0,789 | 0,762 | 0,200  |\n| Chi-Square          |                   20 | 0,000  |  0,688 | 0,550 | -0,289 |\n| Chi-Square          |                   10 | 0,250  |  0,765 | 0,667 | 0,014  |"
+      },
+      {
+        "table_index": 5,
+        "page": 7,
+        "caption": "Table 5 Naïve Bayes classification results for GSE75097",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Feature selection",
+          "Number of features",
+          "Spec",
+          "Sens",
+          "Acc",
+          "MCC"
+        ],
+        "rows": [
+          {
+            "Feature selection": "None",
+            "Number of features": "10000",
+            "Spec": "0,692",
+            "Sens": "0,345",
+            "Acc": "0,452",
+            "MCC": "0,036"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1500",
+            "Spec": "0,929",
+            "Sens": "0,857",
+            "Acc": "0,905",
+            "MCC": "0,786"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1000",
+            "Spec": "0,963",
+            "Sens": "0,867",
+            "Acc": "0,929",
+            "MCC": "0,843"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "500",
+            "Spec": "0,963",
+            "Sens": "0,867",
+            "Acc": "0,929",
+            "MCC": "0,843"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "250",
+            "Spec": "0,963",
+            "Sens": "0,867",
+            "Acc": "0,929",
+            "MCC": "0,843"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "100",
+            "Spec": "1,000",
+            "Sens": "0,875",
+            "Acc": "0,952",
+            "MCC": "0,901"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "50",
+            "Spec": "1,000",
+            "Sens": "0,933",
+            "Acc": "0,976",
+            "MCC": "0,949"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "20",
+            "Spec": "0,964",
+            "Sens": "0,929",
+            "Acc": "0,952",
+            "MCC": "0,893"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "10",
+            "Spec": "0,897",
+            "Sens": "0,846",
+            "Acc": "0,881",
+            "MCC": "0,728"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1500",
+            "Spec": "0,571",
+            "Sens": "0,314",
+            "Acc": "0,357",
+            "MCC": "-0,090"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1000",
+            "Spec": "0,500",
+            "Sens": "0,306",
+            "Acc": "0,333",
+            "MCC": "-0,144"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "500",
+            "Spec": "0,500",
+            "Sens": "0,306",
+            "Acc": "0,333",
+            "MCC": "-0,144"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "250",
+            "Spec": "0,600",
+            "Sens": "0,324",
+            "Acc": "0,357",
+            "MCC": "-0,052"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "100",
+            "Spec": "0,750",
+            "Sens": "0,342",
+            "Acc": "0,381",
+            "MCC": "0,057"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "50",
+            "Spec": "1,000",
+            "Sens": "0,368",
+            "Acc": "0,429",
+            "MCC": "0,229"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "20",
+            "Spec": "1,000",
+            "Sens": "0,359",
+            "Acc": "0,405",
+            "MCC": "0,196"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "10",
+            "Spec": "1,000",
+            "Sens": "0,359",
+            "Acc": "0,405",
+            "MCC": "0,196"
+          }
+        ],
+        "markdown": "| Feature selection   |   Number of features |   Spec |   Sens |   Acc |    MCC |\n|:--------------------|---------------------:|-------:|-------:|------:|-------:|\n| None                |                10000 |  0,692 |  0,345 | 0,452 |  0,036 |\n| ReliefF             |                 1500 |  0,929 |  0,857 | 0,905 |  0,786 |\n| ReliefF             |                 1000 |  0,963 |  0,867 | 0,929 |  0,843 |\n| ReliefF             |                  500 |  0,963 |  0,867 | 0,929 |  0,843 |\n| ReliefF             |                  250 |  0,963 |  0,867 | 0,929 |  0,843 |\n| ReliefF             |                  100 |  1,000 |  0,875 | 0,952 |  0,901 |\n| ReliefF             |                   50 |  1,000 |  0,933 | 0,976 |  0,949 |\n| ReliefF             |                   20 |  0,964 |  0,929 | 0,952 |  0,893 |\n| ReliefF             |                   10 |  0,897 |  0,846 | 0,881 |  0,728 |\n| Chi-Square          |                 1500 |  0,571 |  0,314 | 0,357 | -0,090 |\n| Chi-Square          |                 1000 |  0,500 |  0,306 | 0,333 | -0,144 |\n| Chi-Square          |                  500 |  0,500 |  0,306 | 0,333 | -0,144 |\n| Chi-Square          |                  250 |  0,600 |  0,324 | 0,357 | -0,052 |\n| Chi-Square          |                  100 |  0,750 |  0,342 | 0,381 |  0,057 |\n| Chi-Square          |                   50 |  1,000 |  0,368 | 0,429 |  0,229 |\n| Chi-Square          |                   20 |  1,000 |  0,359 | 0,405 |  0,196 |\n| Chi-Square          |                   10 |  1,000 |  0,359 | 0,405 |  0,196 |"
+      },
+      {
+        "table_index": 6,
+        "page": 7,
+        "caption": "Table 6 SVM classification results for GSE75097",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Feature selection",
+          "Number of features",
+          "Spec",
+          "Sens",
+          "Acc",
+          "MCC"
+        ],
+        "rows": [
+          {
+            "Feature selection": "None",
+            "Number of features": "10000",
+            "Spec": "0,679",
+            "Sens": "0,357",
+            "Acc": "0,571",
+            "MCC": "0,036"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1500",
+            "Spec": "0,767",
+            "Sens": "0,583",
+            "Acc": "0,714",
+            "MCC": "0,335"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "1000",
+            "Spec": "0,767",
+            "Sens": "0,583",
+            "Acc": "0,714",
+            "MCC": "0,335"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "500",
+            "Spec": "0,793",
+            "Sens": "0,615",
+            "Acc": "0,738",
+            "MCC": "0,401"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "250",
+            "Spec": "0,800",
+            "Sens": "0,667",
+            "Acc": "0,762",
+            "MCC": "0,447"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "100",
+            "Spec": "0,900",
+            "Sens": "0,917",
+            "Acc": "0,905",
+            "MCC": "0,783"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "50",
+            "Spec": "0,931",
+            "Sens": "0,923",
+            "Acc": "0,929",
+            "MCC": "0,838"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "20",
+            "Spec": "0,821",
+            "Sens": "0,643",
+            "Acc": "0,762",
+            "MCC": "0,464"
+          },
+          {
+            "Feature selection": "ReliefF",
+            "Number of features": "10",
+            "Spec": "0,697",
+            "Sens": "0,444",
+            "Acc": "0,643",
+            "MCC": "0,123"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1500",
+            "Spec": "0,633",
+            "Sens": "0,250",
+            "Acc": "0,524",
+            "MCC": "-0,112"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "1000",
+            "Spec": "0,655",
+            "Sens": "0,308",
+            "Acc": "0,548",
+            "MCC": "-0,036"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "500",
+            "Spec": "0,690",
+            "Sens": "0,385",
+            "Acc": "0,595",
+            "MCC": "0,073"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "250",
+            "Spec": "0,944",
+            "Sens": "0,267",
+            "Acc": "0,636",
+            "MCC": "0,293"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "100",
+            "Spec": "0,947",
+            "Sens": "0,231",
+            "Acc": "0,656",
+            "MCC": "0,265"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "50",
+            "Spec": "0,731",
+            "Sens": "0,438",
+            "Acc": "0,619",
+            "MCC": "0,173"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "20",
+            "Spec": "0,708",
+            "Sens": "0,389",
+            "Acc": "0,571",
+            "MCC": "0,102"
+          },
+          {
+            "Feature selection": "Chi-Square",
+            "Number of features": "10",
+            "Spec": "0,625",
+            "Sens": "0,308",
+            "Acc": "0,429",
+            "MCC": "-0,069"
+          }
+        ],
+        "markdown": "| Feature selection   |   Number of features |   Spec |   Sens |   Acc |    MCC |\n|:--------------------|---------------------:|-------:|-------:|------:|-------:|\n| None                |                10000 |  0,679 |  0,357 | 0,571 |  0,036 |\n| ReliefF             |                 1500 |  0,767 |  0,583 | 0,714 |  0,335 |\n| ReliefF             |                 1000 |  0,767 |  0,583 | 0,714 |  0,335 |\n| ReliefF             |                  500 |  0,793 |  0,615 | 0,738 |  0,401 |\n| ReliefF             |                  250 |  0,800 |  0,667 | 0,762 |  0,447 |\n| ReliefF             |                  100 |  0,900 |  0,917 | 0,905 |  0,783 |\n| ReliefF             |                   50 |  0,931 |  0,923 | 0,929 |  0,838 |\n| ReliefF             |                   20 |  0,821 |  0,643 | 0,762 |  0,464 |\n| ReliefF             |                   10 |  0,697 |  0,444 | 0,643 |  0,123 |\n| Chi-Square          |                 1500 |  0,633 |  0,250 | 0,524 | -0,112 |\n| Chi-Square          |                 1000 |  0,655 |  0,308 | 0,548 | -0,036 |\n| Chi-Square          |                  500 |  0,690 |  0,385 | 0,595 |  0,073 |\n| Chi-Square          |                  250 |  0,944 |  0,267 | 0,636 |  0,293 |\n| Chi-Square          |                  100 |  0,947 |  0,231 | 0,656 |  0,265 |\n| Chi-Square          |                   50 |  0,731 |  0,438 | 0,619 |  0,173 |\n| Chi-Square          |                   20 |  0,708 |  0,389 | 0,571 |  0,102 |\n| Chi-Square          |                   10 |  0,625 |  0,308 | 0,429 | -0,069 |"
+      },
+      {
+        "table_index": 7,
+        "page": 8,
+        "caption": "Table 7 Gene-disease associations",
+        "row_count": 10,
+        "column_count": 3,
+        "columns": [
+          "Gene Symbol",
+          "Inference Score",
+          "Number of source genes"
+        ],
+        "rows": [
+          {
+            "Gene Symbol": "GAL",
+            "Inference Score": "19,71",
+            "Number of source genes": "10"
+          },
+          {
+            "Gene Symbol": "SLTM",
+            "Inference Score": "9,22",
+            "Number of source genes": "42"
+          },
+          {
+            "Gene Symbol": "TMSB10",
+            "Inference Score": "7,71",
+            "Number of source genes": "15"
+          },
+          {
+            "Gene Symbol": "NNMT",
+            "Inference Score": "7,29",
+            "Number of source genes": "7"
+          },
+          {
+            "Gene Symbol": "MIR376C",
+            "Inference Score": "7,22",
+            "Number of source genes": "-"
+          },
+          {
+            "Gene Symbol": "SFN",
+            "Inference Score": "6,74",
+            "Number of source genes": "361"
+          },
+          {
+            "Gene Symbol": "ALS2CL",
+            "Inference Score": "6,26",
+            "Number of source genes": "1"
+          },
+          {
+            "Gene Symbol": "PITX1",
+            "Inference Score": "6,07",
+            "Number of source genes": "40"
+          },
+          {
+            "Gene Symbol": "CA9",
+            "Inference Score": "4,96",
+            "Number of source genes": "44"
+          },
+          {
+            "Gene Symbol": "LIMCH1",
+            "Inference Score": "4,92",
+            "Number of source genes": "53"
+          }
+        ],
+        "markdown": "| Gene Symbol   | Inference Score   | Number of source genes   |\n|:--------------|:------------------|:-------------------------|\n| GAL           | 19,71             | 10                       |\n| SLTM          | 9,22              | 42                       |\n| TMSB10        | 7,71              | 15                       |\n| NNMT          | 7,29              | 7                        |\n| MIR376C       | 7,22              | -                        |\n| SFN           | 6,74              | 361                      |\n| ALS2CL        | 6,26              | 1                        |\n| PITX1         | 6,07              | 40                       |\n| CA9           | 4,96              | 44                       |\n| LIMCH1        | 4,92              | 53                       |"
+      }
+    ]
+  }
+}

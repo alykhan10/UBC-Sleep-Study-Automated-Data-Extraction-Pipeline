@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "paper_id": "Zhao_2026",
+    "title": "Omics Profiling of Patients with Obstructive Sleep Apnoea Reveals Risks of Diabetes Mellitus and Cardiovascular Diseases",
+    "authors": "Zhiling Zhao, Hanyujie Kang, Xiahui Li, Yafei Wang, Xiaotao Wu, Junqing Liu, Jing Li, Ziting Liang, Lujia Guan, Zhenfang Shan, Jieqiong Li, Zhaohui Tong",
+    "year": 2026,
+    "doi": "10.1021/acs.jproteome.5c00919",
+    "page_count": 16
+  },
+  "extraction": {
+    "paper_id": "Zhao_2026",
+    "source_file": "Zhao_2026.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "(D) Participant laboratory data at baseline. Data are presented as mean ± standard deviation, median (25th centile, 75th centile), or n (%). Groups were compared by *Kruskal−Wallis test for non-normally distributed data, †Chi-squared test for binary variables, and ‡one-way analysis of variance for normally distributed data. Journal of Proteome Research pubs.acs.org/jpr Article https://doi.org/10.1021/acs.jproteome.5c00919 J. Proteome Res. 2026, 25, 4419−4434 4421 Downloaded from pubs.​acs.​org/​jprobs/​article-pdf/​25/​9/​4419/​66443439/​acs.​jproteome.​5c00919.​pdf by UNIV OF BRITISH COLUMBIA user on 29 November 2026",
+        "row_count": 15,
+        "column_count": 5,
+        "columns": [
+          "Clinical indexes",
+          "CON",
+          "OSA :: M-OSA",
+          "OSA :: S-OSA",
+          "P value"
+        ],
+        "rows": [
+          {
+            "Clinical indexes": "Anthropometric data",
+            "CON": "",
+            "OSA :: M-OSA": "",
+            "OSA :: S-OSA": "",
+            "P value": ""
+          },
+          {
+            "Clinical indexes": "Age (years) *",
+            "CON": "41 [36, 51]",
+            "OSA :: M-OSA": "34 [40, 53]",
+            "OSA :: S-OSA": "47 [40, 55]",
+            "P value": "0.108"
+          },
+          {
+            "Clinical indexes": "Gender: male N (%) †",
+            "CON": "32 (64.0%)",
+            "OSA :: M-OSA": "24 (53.3%)",
+            "OSA :: S-OSA": "37 (78.7%)",
+            "P value": "0.034"
+          },
+          {
+            "Clinical indexes": "BMI (kg/m2) *",
+            "CON": "23.47 [21.83, 25.38]",
+            "OSA :: M-OSA": "24.85 [22.61, 27.90]",
+            "OSA :: S-OSA": "29.41 [26.12, 32.60]",
+            "P value": "<0.001"
+          },
+          {
+            "Clinical indexes": "Hypertension N (%) †",
+            "CON": "5 (10.0%)",
+            "OSA :: M-OSA": "13 (28.9%)",
+            "OSA :: S-OSA": "31 (66.0%)",
+            "P value": "<0.001"
+          },
+          {
+            "Clinical indexes": "Hyperlipidemia N (%) †",
+            "CON": "24 (48.0%)",
+            "OSA :: M-OSA": "18 (40.0%)",
+            "OSA :: S-OSA": "25 (53.2%)",
+            "P value": "0.445"
+          },
+          {
+            "Clinical indexes": "Glucose -related index",
+            "CON": "",
+            "OSA :: M-OSA": "",
+            "OSA :: S-OSA": "",
+            "P value": ""
+          },
+          {
+            "Clinical indexes": "FBG (mmol/L) *",
+            "CON": "4.48 [4.36, 4.74]",
+            "OSA :: M-OSA": "4.58 [4.29, 5.14]",
+            "OSA :: S-OSA": "4.78 [4.37, 5.46]",
+            "P value": "0.178"
+          },
+          {
+            "Clinical indexes": "HbA1c (%) *",
+            "CON": "5.40 [5.25, 5.70]",
+            "OSA :: M-OSA": "5.80 [5.30, 6.30]",
+            "OSA :: S-OSA": "6.20 [5.80, 7.00]",
+            "P value": "<0.001"
+          },
+          {
+            "Clinical indexes": "Lipid-related index",
+            "CON": "",
+            "OSA :: M-OSA": "",
+            "OSA :: S-OSA": "",
+            "P value": ""
+          },
+          {
+            "Clinical indexes": "CHOL (mmol/L) *",
+            "CON": "4.73 [4.21, 5.33]",
+            "OSA :: M-OSA": "4.62 [4.19, 5.37]",
+            "OSA :: S-OSA": "4.43 [3.67, 5.06]",
+            "P value": "0.250"
+          },
+          {
+            "Clinical indexes": "HDL (mmol/L) *",
+            "CON": "1.18 [1.01, 1.45]",
+            "OSA :: M-OSA": "1.09 [1.02, 1.34]",
+            "OSA :: S-OSA": "1.02 [0.93, 1.21] ‡",
+            "P value": "0.020"
+          },
+          {
+            "Clinical indexes": "LDL (mmol/L) *",
+            "CON": "3.05 [2.47, 3.61]",
+            "OSA :: M-OSA": "2.84 [2.23, 3.55] ‡",
+            "OSA :: S-OSA": "2.69 [1.96, 3.40] ‡",
+            "P value": "0.314"
+          },
+          {
+            "Clinical indexes": "Triglyceride (mmol/L) *",
+            "CON": "1.16 [0.87, 1.97]",
+            "OSA :: M-OSA": "2.03 [1.04, 2.90]",
+            "OSA :: S-OSA": "2.23 [1.45, 3.00]",
+            "P value": "<0.001"
+          },
+          {
+            "Clinical indexes": "Lipoprotein (mg/dl) *",
+            "CON": "12.10 [5.60, 51.20]",
+            "OSA :: M-OSA": "10.10 [5.60, 29.40]",
+            "OSA :: S-OSA": "8.40 [6.00, 18.30]",
+            "P value": "0.534"
+          }
+        ],
+        "markdown": "| Clinical indexes        | CON                  | OSA :: M-OSA         | OSA :: S-OSA         | P value   |\n|:------------------------|:---------------------|:---------------------|:---------------------|:----------|\n| Anthropometric data     |                      |                      |                      |           |\n| Age (years) *           | 41 [36, 51]          | 34 [40, 53]          | 47 [40, 55]          | 0.108     |\n| Gender: male N (%) †    | 32 (64.0%)           | 24 (53.3%)           | 37 (78.7%)           | 0.034     |\n| BMI (kg/m2) *           | 23.47 [21.83, 25.38] | 24.85 [22.61, 27.90] | 29.41 [26.12, 32.60] | <0.001    |\n| Hypertension N (%) †    | 5 (10.0%)            | 13 (28.9%)           | 31 (66.0%)           | <0.001    |\n| Hyperlipidemia N (%) †  | 24 (48.0%)           | 18 (40.0%)           | 25 (53.2%)           | 0.445     |\n| Glucose -related index  |                      |                      |                      |           |\n| FBG (mmol/L) *          | 4.48 [4.36, 4.74]    | 4.58 [4.29, 5.14]    | 4.78 [4.37, 5.46]    | 0.178     |\n| HbA1c (%) *             | 5.40 [5.25, 5.70]    | 5.80 [5.30, 6.30]    | 6.20 [5.80, 7.00]    | <0.001    |\n| Lipid-related index     |                      |                      |                      |           |\n| CHOL (mmol/L) *         | 4.73 [4.21, 5.33]    | 4.62 [4.19, 5.37]    | 4.43 [3.67, 5.06]    | 0.250     |\n| HDL (mmol/L) *          | 1.18 [1.01, 1.45]    | 1.09 [1.02, 1.34]    | 1.02 [0.93, 1.21] ‡  | 0.020     |\n| LDL (mmol/L) *          | 3.05 [2.47, 3.61]    | 2.84 [2.23, 3.55] ‡  | 2.69 [1.96, 3.40] ‡  | 0.314     |\n| Triglyceride (mmol/L) * | 1.16 [0.87, 1.97]    | 2.03 [1.04, 2.90]    | 2.23 [1.45, 3.00]    | <0.001    |\n| Lipoprotein (mg/dl) *   | 12.10 [5.60, 51.20]  | 10.10 [5.60, 29.40]  | 8.40 [6.00, 18.30]   | 0.534     |"
+      }
+    ]
+  }
+}

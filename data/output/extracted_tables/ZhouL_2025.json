@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "paper_id": "ZhouL_2025",
+    "title": "Exploring the potential biomarkers between stroke and obstructive sleep apnea by WGCNA and machine learning",
+    "authors": "Lin Zhou · Pengfan Ye · Yiming Wang",
+    "year": 2025,
+    "doi": "10.1007/s11325-025-03369-1",
+    "page_count": 12
+  },
+  "extraction": {
+    "paper_id": "ZhouL_2025",
+    "source_file": "ZhouL_2025.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1 Brief description of IS and OSA source dataset",
+        "row_count": 4,
+        "column_count": 8,
+        "columns": [
+          "Data sets (GEO ID)",
+          "Data Case",
+          "Control",
+          "Sample type",
+          "References",
+          "Category",
+          "Phenotype",
+          "GPL"
+        ],
+        "rows": [
+          {
+            "Data sets (GEO ID)": "GSE58294",
+            "Data Case": "69",
+            "Control": "23",
+            "Sample type": "peripheral blood",
+            "References": "(Stamova et al., 2014)",
+            "Category": "Discovery",
+            "Phenotype": "IS",
+            "GPL": "GPL570"
+          },
+          {
+            "Data sets (GEO ID)": "GSE22255",
+            "Data Case": "20",
+            "Control": "20",
+            "Sample type": "peripheral blood",
+            "References": "O’Connell et al. 2017",
+            "Category": "Discovery",
+            "Phenotype": "IS",
+            "GPL": "GPL570"
+          },
+          {
+            "Data sets (GEO ID)": "GSE135917",
+            "Data Case": "24",
+            "Control": "8",
+            "Sample type": "subcutaneous adipose tissue",
+            "References": "Gharib et al. 2020",
+            "Category": "Validation",
+            "Phenotype": "OSA",
+            "GPL": "GPL6244"
+          },
+          {
+            "Data sets (GEO ID)": "GSE38792",
+            "Data Case": "10",
+            "Control": "8",
+            "Sample type": "Visceral fat biopsies",
+            "References": "Gharib et al. 2013",
+            "Category": "Validation",
+            "Phenotype": "OSA",
+            "GPL": "GPL6244"
+          }
+        ],
+        "markdown": "| Data sets (GEO ID)   |   Data Case |   Control | Sample type                 | References             | Category   | Phenotype   | GPL     |\n|:---------------------|------------:|----------:|:----------------------------|:-----------------------|:-----------|:------------|:--------|\n| GSE58294             |          69 |        23 | peripheral blood            | (Stamova et al., 2014) | Discovery  | IS          | GPL570  |\n| GSE22255             |          20 |        20 | peripheral blood            | O’Connell et al. 2017  | Discovery  | IS          | GPL570  |\n| GSE135917            |          24 |         8 | subcutaneous adipose tissue | Gharib et al. 2020     | Validation | OSA         | GPL6244 |\n| GSE38792             |          10 |         8 | Visceral fat biopsies       | Gharib et al. 2013     | Validation | OSA         | GPL6244 |"
+      }
+    ]
+  }
+}
