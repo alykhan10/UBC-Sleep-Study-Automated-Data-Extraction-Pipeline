@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "paper_id": "Gong_2024",
+    "title": "Identification and Mendelian randomization validation of pathogenic gene biomarkers in obstructive sleep apnea",
+    "authors": "Nianjin Gong, Yu Tuo, Peijun Liu",
+    "year": 2024,
+    "doi": "10.3389/fneur.2024.1442835",
+    "page_count": 10
+  },
+  "extraction": {
+    "paper_id": "Gong_2024",
+    "source_file": "Gong_2024.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 7,
+        "caption": "TABLE 1 Heterogeneity and horizontal pleiotropy analyses between CETN3, GTF2A2, and OSA.",
+        "row_count": 2,
+        "column_count": 6,
+        "columns": [
+          "Exposure",
+          "Outcome",
+          "Egger intercept",
+          "p-intercept",
+          "Cochran’s Q",
+          "p-value"
+        ],
+        "rows": [
+          {
+            "Exposure": "CETN3",
+            "Outcome": "OSA",
+            "Egger intercept": "0.0121",
+            "p-intercept": "0.199",
+            "Cochran’s Q": "24.027",
+            "p-value": "0.728"
+          },
+          {
+            "Exposure": "GTF2A2",
+            "Outcome": "OSA",
+            "Egger intercept": "0.0053",
+            "p-intercept": "0.460",
+            "Cochran’s Q": "52.804",
+            "p-value": "0.156"
+          }
+        ],
+        "markdown": "| Exposure   | Outcome   |   Egger intercept |   p-intercept |   Cochran’s Q |   p-value |\n|:-----------|:----------|------------------:|--------------:|--------------:|----------:|\n| CETN3      | OSA       |            0.0121 |         0.199 |        24.027 |     0.728 |\n| GTF2A2     | OSA       |            0.0053 |         0.46  |        52.804 |     0.156 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          7
+        ]
+      }
+    ]
+  }
+}

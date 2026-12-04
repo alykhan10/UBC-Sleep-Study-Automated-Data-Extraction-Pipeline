@@ -1,0 +1,335 @@
+{
+  "metadata": {
+    "paper_id": "O'Rourke_2026",
+    "title": "Urinary Metabolomic Profiling in Obstructive Sleep Apnoea Hypopnoea Syndrome",
+    "authors": "Scott O'Rourke, Tina Kramaric, Andrine Vangberg, Manfred Beckmann, Luis A. J. Mur, Keir E. Lewis",
+    "year": 2026,
+    "doi": "10.1111/jsr.70271",
+    "page_count": 11
+  },
+  "extraction": {
+    "paper_id": "O'Rourke_2026",
+    "source_file": "O'Rourke_2026.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "TABLE 1 | Clinical and HSAT characteristics of the study population.",
+        "row_count": 13,
+        "column_count": 4,
+        "columns": [
+          "",
+          "non-­ :: OSAHS (n = 29)",
+          "non-­ :: OSAHS (n = 41)",
+          "non-­ p"
+        ],
+        "rows": [
+          {
+            "variables :: Age (years) :: non-­ :: OSAHS (n = 29)": "50.3 [13.2]",
+            "variables :: Age (years) :: non-­ :: OSAHS (n = 41)": "51.5 [10.2]",
+            "variables :: Age (years) :: non-­ p": "0.86"
+          },
+          {
+            "variables :: Sex, male :: non-­ :: OSAHS (n = 29)": "18 (62.1%)",
+            "variables :: Sex, male :: non-­ :: OSAHS (n = 41)": "29 (70.7%)",
+            "variables :: Sex, male :: non-­ p": "0.45"
+          },
+          {
+            "variables :: BMI (kg/m2) :: non-­ :: OSAHS (n = 29)": "33.7 [8.2]",
+            "variables :: BMI (kg/m2) :: non-­ :: OSAHS (n = 41)": "38.9 [8.2]",
+            "variables :: BMI (kg/m2) :: non-­ p": "0.01"
+          },
+          {
+            "variables :: Current smoker (years) :: non-­ :: OSAHS (n = 29)": "4 (13.8%)",
+            "variables :: Current smoker (years) :: non-­ :: OSAHS (n = 41)": "4 (9.8%)",
+            "variables :: Current smoker (years) :: non-­ p": "0.49"
+          },
+          {
+            "variables :: ESS :: non-­ :: OSAHS (n = 29)": "11.9 [6.3]",
+            "variables :: ESS :: non-­ :: OSAHS (n = 41)": "14.5 [5.0]",
+            "variables :: ESS :: non-­ p": "0.09"
+          },
+          {
+            "HSAT parameters :: AHI (events/h) :: non-­ :: OSAHS (n = 29)": "5.6 [3.9]",
+            "HSAT parameters :: AHI (events/h) :: non-­ :: OSAHS (n = 41)": "51.3 [24.7]",
+            "HSAT parameters :: AHI (events/h) :: non-­ p": "< 0.001"
+          },
+          {
+            "HSAT parameters :: TSat90 :: non-­ :: OSAHS (n = 29)": "7.7 [16.0]",
+            "HSAT parameters :: TSat90 :: non-­ :: OSAHS (n = 41)": "37.7 [23.2]",
+            "HSAT parameters :: TSat90 :: non-­ p": "< 0.001"
+          },
+          {
+            "HSAT parameters :: Mean oxygen saturations (%) :: non-­ :: OSAHS (n = 29)": "93.3 [1.4]",
+            "HSAT parameters :: Mean oxygen saturations (%) :: non-­ :: OSAHS (n = 41)": "90.1 [3.3]",
+            "HSAT parameters :: Mean oxygen saturations (%) :: non-­ p": "< 0.001"
+          },
+          {
+            "HSAT parameters :: Minimum oxygen saturations (%) Known co-­morbidities :: non-­ :: OSAHS (n = 29)": "83.5 [4.9]",
+            "HSAT parameters :: Minimum oxygen saturations (%) Known co-­morbidities :: non-­ :: OSAHS (n = 41)": "70.0 [11.3]",
+            "HSAT parameters :: Minimum oxygen saturations (%) Known co-­morbidities :: non-­ p": "< 0.001"
+          },
+          {
+            "HSAT parameters :: HTN :: non-­ :: OSAHS (n = 29)": "15 (51.7%)",
+            "HSAT parameters :: HTN :: non-­ :: OSAHS (n = 41)": "18 (43.9%)",
+            "HSAT parameters :: HTN :: non-­ p": "0.52"
+          },
+          {
+            "HSAT parameters :: DM :: non-­ :: OSAHS (n = 29)": "3 (10.3%)",
+            "HSAT parameters :: DM :: non-­ :: OSAHS (n = 41)": "7 (17.1%)",
+            "HSAT parameters :: DM :: non-­ p": "0.43"
+          },
+          {
+            "HSAT parameters :: COPD :: non-­ :: OSAHS (n = 29)": "2 (6.9%)",
+            "HSAT parameters :: COPD :: non-­ :: OSAHS (n = 41)": "2 (4.9%)",
+            "HSAT parameters :: COPD :: non-­ p": "0.72"
+          },
+          {
+            "HSAT parameters :: IHD :: non-­ :: OSAHS (n = 29)": "0 (0.0%)",
+            "HSAT parameters :: IHD :: non-­ :: OSAHS (n = 41)": "2 (4.9%)",
+            "HSAT parameters :: IHD :: non-­ p": "0.23"
+          }
+        ],
+        "markdown": "| variables :: Age (years) :: non-­ :: OSAHS (n = 29)   | variables :: Age (years) :: non-­ :: OSAHS (n = 41)   |   variables :: Age (years) :: non-­ p | variables :: Sex, male :: non-­ :: OSAHS (n = 29)   | variables :: Sex, male :: non-­ :: OSAHS (n = 41)   |   variables :: Sex, male :: non-­ p | variables :: BMI (kg/m2) :: non-­ :: OSAHS (n = 29)   | variables :: BMI (kg/m2) :: non-­ :: OSAHS (n = 41)   |   variables :: BMI (kg/m2) :: non-­ p | variables :: Current smoker (years) :: non-­ :: OSAHS (n = 29)   | variables :: Current smoker (years) :: non-­ :: OSAHS (n = 41)   |   variables :: Current smoker (years) :: non-­ p | variables :: ESS :: non-­ :: OSAHS (n = 29)   | variables :: ESS :: non-­ :: OSAHS (n = 41)   |   variables :: ESS :: non-­ p | HSAT parameters :: AHI (events/h) :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: AHI (events/h) :: non-­ :: OSAHS (n = 41)   | HSAT parameters :: AHI (events/h) :: non-­ p   | HSAT parameters :: TSat90 :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: TSat90 :: non-­ :: OSAHS (n = 41)   | HSAT parameters :: TSat90 :: non-­ p   | HSAT parameters :: Mean oxygen saturations (%) :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: Mean oxygen saturations (%) :: non-­ :: OSAHS (n = 41)   | HSAT parameters :: Mean oxygen saturations (%) :: non-­ p   | HSAT parameters :: Minimum oxygen saturations (%) Known co-­morbidities :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: Minimum oxygen saturations (%) Known co-­morbidities :: non-­ :: OSAHS (n = 41)   | HSAT parameters :: Minimum oxygen saturations (%) Known co-­morbidities :: non-­ p   | HSAT parameters :: HTN :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: HTN :: non-­ :: OSAHS (n = 41)   |   HSAT parameters :: HTN :: non-­ p | HSAT parameters :: DM :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: DM :: non-­ :: OSAHS (n = 41)   |   HSAT parameters :: DM :: non-­ p | HSAT parameters :: COPD :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: COPD :: non-­ :: OSAHS (n = 41)   |   HSAT parameters :: COPD :: non-­ p | HSAT parameters :: IHD :: non-­ :: OSAHS (n = 29)   | HSAT parameters :: IHD :: non-­ :: OSAHS (n = 41)   |   HSAT parameters :: IHD :: non-­ p |\n|:------------------------------------------------------|:------------------------------------------------------|--------------------------------------:|:----------------------------------------------------|:----------------------------------------------------|------------------------------------:|:------------------------------------------------------|:------------------------------------------------------|--------------------------------------:|:-----------------------------------------------------------------|:-----------------------------------------------------------------|-------------------------------------------------:|:----------------------------------------------|:----------------------------------------------|------------------------------:|:---------------------------------------------------------------|:---------------------------------------------------------------|:-----------------------------------------------|:-------------------------------------------------------|:-------------------------------------------------------|:---------------------------------------|:----------------------------------------------------------------------------|:----------------------------------------------------------------------------|:------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|:----------------------------------------------------|:----------------------------------------------------|------------------------------------:|:---------------------------------------------------|:---------------------------------------------------|-----------------------------------:|:-----------------------------------------------------|:-----------------------------------------------------|-------------------------------------:|:----------------------------------------------------|:----------------------------------------------------|------------------------------------:|\n| 50.3 [13.2]                                           | 51.5 [10.2]                                           |                                  0.86 | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | 18 (62.1%)                                          | 29 (70.7%)                                          |                                0.45 | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | 33.7 [8.2]                                            | 38.9 [8.2]                                            |                                  0.01 | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | 4 (13.8%)                                                        | 4 (9.8%)                                                         |                                             0.49 | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | 11.9 [6.3]                                    | 14.5 [5.0]                                    |                          0.09 | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | 5.6 [3.9]                                                      | 51.3 [24.7]                                                    | < 0.001                                        | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | 7.7 [16.0]                                             | 37.7 [23.2]                                            | < 0.001                                | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | 93.3 [1.4]                                                                  | 90.1 [3.3]                                                                  | < 0.001                                                     | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | 83.5 [4.9]                                                                                           | 70.0 [11.3]                                                                                          | < 0.001                                                                              | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | 15 (51.7%)                                          | 18 (43.9%)                                          |                                0.52 | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | 3 (10.3%)                                          | 7 (17.1%)                                          |                               0.43 | nan                                                  | nan                                                  |                               nan    | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | 2 (6.9%)                                             | 2 (4.9%)                                             |                                 0.72 | nan                                                 | nan                                                 |                              nan    |\n| nan                                                   | nan                                                   |                                nan    | nan                                                 | nan                                                 |                              nan    | nan                                                   | nan                                                   |                                nan    | nan                                                              | nan                                                              |                                           nan    | nan                                           | nan                                           |                        nan    | nan                                                            | nan                                                            | nan                                            | nan                                                    | nan                                                    | nan                                    | nan                                                                         | nan                                                                         | nan                                                         | nan                                                                                                  | nan                                                                                                  | nan                                                                                  | nan                                                 | nan                                                 |                              nan    | nan                                                | nan                                                |                             nan    | nan                                                  | nan                                                  |                               nan    | 0 (0.0%)                                            | 2 (4.9%)                                            |                                0.23 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Note: Data are presented as the mean [SD] for quantitative variables and n (%) for qualitative variables. Abbreviations: AHI = Apnoea Hypopnoea Index; COPD = chronic obstructive pulmonary disease; DM = diabetes mellitus; ESS = Epworth sleepiness score; HTN = hypertension; IHD = ischaemic heart disease; TSat90 = time with SaO2 below 90%; y = yes."
+      },
+      {
+        "table_index": 2,
+        "page": 5,
+        "caption": "TABLE 2 | Major sources of variation targeted by fold changes (log2FC) (OSAHS/non-­OSAHS) and area under the curve values (AUC).",
+        "row_count": 20,
+        "column_count": 5,
+        "columns": [
+          "Name",
+          "AUC",
+          "T-­tests",
+          "Log2 FC",
+          "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)"
+        ],
+        "rows": [
+          {
+            "Name": "Octadecanamide",
+            "AUC": "0.85509",
+            "T-­tests": "1.0029E−8",
+            "Log2 FC": "1.6859",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "Prolyl-­glutamine",
+            "AUC": "0.83703",
+            "T-­tests": "8.055E−9",
+            "Log2 FC": "1.8846",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "A diacylglycerol (40:7)",
+            "AUC": "0.79803",
+            "T-­tests": "1.1251E−7",
+            "Log2 FC": "1.3306",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "beta-­D-­Xylopyranosyl-­(1–> 5)-­alpha-­L-­ arabinofuranosyl-­(1–> 5)-­L-­arabinose",
+            "AUC": "0.77545",
+            "T-­tests": "4.1554E−4",
+            "Log2 FC": "2.016",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "12-­Hydroxy-­12-­octadecanoylcarnitine",
+            "AUC": "0.77011",
+            "T-­tests": "3.2457E−4",
+            "Log2 FC": "1.1726",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "1-­Heneicosanoyl-­glycero-­3-­phosphate",
+            "AUC": "0.76437",
+            "T-­tests": "2.741E−4",
+            "Log2 FC": "1.4656",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "13′-­Hydroxy-­alpha-­tocopherol",
+            "AUC": "0.74589",
+            "T-­tests": "3.2569E−4",
+            "Log2 FC": "1.2451",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "DL-­Arabinose",
+            "AUC": "0.74302",
+            "T-­tests": "0.0019656",
+            "Log2 FC": "−0.51556",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Down"
+          },
+          {
+            "Name": "Methyl 25-­acetoxy-­3beta-­hydroxy-­cholest-­5-­en-­19-­oate",
+            "AUC": "0.7381",
+            "T-­tests": "0.011155",
+            "Log2 FC": "4.2907",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "1-­hexadecanoyl-­2-­(5-­hydroxy-­7-­carboxy-­6E-­ heptenoyl)-­sn-­glycero-­3-­phosphate",
+            "AUC": "0.73194",
+            "T-­tests": "3.5665E−4",
+            "Log2 FC": "1.3351",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "457.24551 m/z",
+            "AUC": "0.73153",
+            "T-­tests": "0.0012752",
+            "Log2 FC": "0.50263",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "350.14709 m/z",
+            "AUC": "0.72332",
+            "T-­tests": "0.0013151",
+            "Log2 FC": "1.1738",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "490.87686 m/z",
+            "AUC": "0.71757",
+            "T-­tests": "3.1984E−4",
+            "Log2 FC": "0.53674",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "531.28271 m/z",
+            "AUC": "0.71757",
+            "T-­tests": "0.0021005",
+            "Log2 FC": "0.45485",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "3-­Hydroxy-­octadecenoylcarnitine",
+            "AUC": "0.71141",
+            "T-­tests": "5.9956E−4",
+            "Log2 FC": "1.1394",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "2-­Hydroxy-­22-­methyltetracosanoic acid",
+            "AUC": "0.70731",
+            "T-­tests": "0.0015348",
+            "Log2 FC": "1.15",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "508.68359 m/z",
+            "AUC": "0.7069",
+            "T-­tests": "9.7448E−4",
+            "Log2 FC": "0.88729",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "11-­HDoHE",
+            "AUC": "0.70567",
+            "T-­tests": "0.0027358",
+            "Log2 FC": "1.8033",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "5b-­Cholestane-­3a,7a,12a,24,25-­pentol",
+            "AUC": "0.69745",
+            "T-­tests": "0.0045743",
+            "Log2 FC": "3.9469",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          },
+          {
+            "Name": "2-­hydroxy-­6-­oxohepta-­2,4-­dienoic acid",
+            "AUC": "0.69704",
+            "T-­tests": "0.0021326",
+            "Log2 FC": "−0.71632",
+            "Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)": "Up"
+          }
+        ],
+        "markdown": "| Name                                                                                    |     AUC | T-­tests   | Log2 FC   | Pattern of dysregulation :: (OSAHS vs. non-­OSAHS)   |\n|:----------------------------------------------------------------------------------------|--------:|:-----------|:----------|:-----------------------------------------------------|\n| Octadecanamide                                                                          | 0.85509 | 1.0029E−8  | 1.6859    | Up                                                   |\n| Prolyl-­glutamine                                                                       | 0.83703 | 8.055E−9   | 1.8846    | Up                                                   |\n| A diacylglycerol (40:7)                                                                 | 0.79803 | 1.1251E−7  | 1.3306    | Up                                                   |\n| beta-­D-­Xylopyranosyl-­(1–> 5)-­alpha-­L-­ arabinofuranosyl-­(1–> 5)-­L-­arabinose     | 0.77545 | 4.1554E−4  | 2.016     | Up                                                   |\n| 12-­Hydroxy-­12-­octadecanoylcarnitine                                                  | 0.77011 | 3.2457E−4  | 1.1726    | Up                                                   |\n| 1-­Heneicosanoyl-­glycero-­3-­phosphate                                                 | 0.76437 | 2.741E−4   | 1.4656    | Up                                                   |\n| 13′-­Hydroxy-­alpha-­tocopherol                                                         | 0.74589 | 3.2569E−4  | 1.2451    | Up                                                   |\n| DL-­Arabinose                                                                           | 0.74302 | 0.0019656  | −0.51556  | Down                                                 |\n| Methyl 25-­acetoxy-­3beta-­hydroxy-­cholest-­5-­en-­19-­oate                            | 0.7381  | 0.011155   | 4.2907    | Up                                                   |\n| 1-­hexadecanoyl-­2-­(5-­hydroxy-­7-­carboxy-­6E-­ heptenoyl)-­sn-­glycero-­3-­phosphate | 0.73194 | 3.5665E−4  | 1.3351    | Up                                                   |\n| 457.24551 m/z                                                                           | 0.73153 | 0.0012752  | 0.50263   | Up                                                   |\n| 350.14709 m/z                                                                           | 0.72332 | 0.0013151  | 1.1738    | Up                                                   |\n| 490.87686 m/z                                                                           | 0.71757 | 3.1984E−4  | 0.53674   | Up                                                   |\n| 531.28271 m/z                                                                           | 0.71757 | 0.0021005  | 0.45485   | Up                                                   |\n| 3-­Hydroxy-­octadecenoylcarnitine                                                       | 0.71141 | 5.9956E−4  | 1.1394    | Up                                                   |\n| 2-­Hydroxy-­22-­methyltetracosanoic acid                                                | 0.70731 | 0.0015348  | 1.15      | Up                                                   |\n| 508.68359 m/z                                                                           | 0.7069  | 9.7448E−4  | 0.88729   | Up                                                   |\n| 11-­HDoHE                                                                               | 0.70567 | 0.0027358  | 1.8033    | Up                                                   |\n| 5b-­Cholestane-­3a,7a,12a,24,25-­pentol                                                 | 0.69745 | 0.0045743  | 3.9469    | Up                                                   |\n| 2-­hydroxy-­6-­oxohepta-­2,4-­dienoic acid                                              | 0.69704 | 0.0021326  | −0.71632  | Up                                                   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "­ ­"
+      },
+      {
+        "table_index": 3,
+        "page": 6,
+        "caption": "TABLE 3 | Suggested biochemical pathways based on metabolites which differentiate between OSA and non-­OSAHS groups in urine, based on VIP scores and t-­tests.",
+        "row_count": 7,
+        "column_count": 6,
+        "columns": [
+          "Pathway name",
+          "Total",
+          "Hits (all)",
+          "Hits (sig.)",
+          "Expected",
+          "p (FDR)"
+        ],
+        "rows": [
+          {
+            "Pathway name": "Vitamin E metabolism",
+            "Total": "54",
+            "Hits (all)": "38",
+            "Hits (sig.)": "15",
+            "Expected": "5.0563",
+            "p (FDR)": "0.025523"
+          },
+          {
+            "Pathway name": "Carnitine shuttle",
+            "Total": "72",
+            "Hits (all)": "25",
+            "Hits (sig.)": "10",
+            "Expected": "6.7418",
+            "p (FDR)": "0.028334"
+          },
+          {
+            "Pathway name": "Bile acid biosynthesis",
+            "Total": "82",
+            "Hits (all)": "51",
+            "Hits (sig.)": "17",
+            "Expected": "7.6781",
+            "p (FDR)": "0.029459"
+          },
+          {
+            "Pathway name": "De novo fatty acid biosynthesis",
+            "Total": "106",
+            "Hits (all)": "17",
+            "Hits (sig.)": "6",
+            "Expected": "9.9254",
+            "p (FDR)": "0.042666"
+          },
+          {
+            "Pathway name": "Electron transport chain",
+            "Total": "7",
+            "Hits (all)": "2",
+            "Hits (sig.)": "2",
+            "Expected": "0.65545",
+            "p (FDR)": "0.043986"
+          },
+          {
+            "Pathway name": "Fatty acid metabolism",
+            "Total": "63",
+            "Hits (all)": "10",
+            "Hits (sig.)": "4",
+            "Expected": "5.899",
+            "p (FDR)": "0.046405"
+          },
+          {
+            "Pathway name": "Vitamin D3 (cholecalciferol) metabolism",
+            "Total": "16",
+            "Hits (all)": "14",
+            "Hits (sig.)": "5",
+            "Expected": "1.4982",
+            "p (FDR)": "0.046613"
+          }
+        ],
+        "markdown": "| Pathway name                            |   Total |   Hits (all) |   Hits (sig.) |   Expected |   p (FDR) |\n|:----------------------------------------|--------:|-------------:|--------------:|-----------:|----------:|\n| Vitamin E metabolism                    |      54 |           38 |            15 |    5.0563  |  0.025523 |\n| Carnitine shuttle                       |      72 |           25 |            10 |    6.7418  |  0.028334 |\n| Bile acid biosynthesis                  |      82 |           51 |            17 |    7.6781  |  0.029459 |\n| De novo fatty acid biosynthesis         |     106 |           17 |             6 |    9.9254  |  0.042666 |\n| Electron transport chain                |       7 |            2 |             2 |    0.65545 |  0.043986 |\n| Fatty acid metabolism                   |      63 |           10 |             4 |    5.899   |  0.046405 |\n| Vitamin D3 (cholecalciferol) metabolism |      16 |           14 |             5 |    1.4982  |  0.046613 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "6 of 11 Journal of Sleep Research, 2026"
+      }
+    ]
+  }
+}

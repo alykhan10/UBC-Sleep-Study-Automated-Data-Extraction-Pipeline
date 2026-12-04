@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "paper_id": "Gui_2025",
+    "title": "A Study of Volatile Organic Compounds in Patients with Obstructive Sleep Apnea",
+    "authors": "Chuan Hao Gui, Zhunan Jia, Zihao Xing, Fuchang Zhang, Fang Du, Alex Chengyao Tham, Ming Yann Lim, Yaw Khian Chong, Agnes Si Qi Chew, Khai Beng Chong",
+    "year": 2025,
+    "doi": "10.3390/metabo15010042",
+    "page_count": 14
+  },
+  "extraction": {
+    "paper_id": "Gui_2025",
+    "source_file": "Gui_2025.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1. Technical specifications of PTR-MS.",
+        "row_count": 6,
+        "column_count": 2,
+        "columns": [
+          "",
+          ""
+        ],
+        "rows": [
+          {
+            "Mass resolution": ">1500 m/∆m (FWHM) for m/z > 79"
+          },
+          {
+            "Response time": "<100 ms"
+          },
+          {
+            "Sensitivity": ">200 cps/ppbv for m/z 181"
+          },
+          {
+            "Detection limits": "<10 pptv for m/z 181 (averaged over 1 min)"
+          },
+          {
+            "Linearity range": "10 pptv–1 ppmv"
+          },
+          {
+            "Adjustable flow": "50–800 sccm"
+          }
+        ],
+        "markdown": "| Mass resolution   | >1500 m/∆m (FWHM) for m/z > 79             |\n|:------------------|:-------------------------------------------|\n| Response time     | <100 ms                                    |\n| Sensitivity       | >200 cps/ppbv for m/z 181                  |\n| Detection limits  | <10 pptv for m/z 181 (averaged over 1 min) |\n| Linearity range   | 10 pptv–1 ppmv                             |\n| Adjustable flow   | 50–800 sccm                                |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "N/A",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 5,
+        "caption": "Table 2. Study population.",
+        "row_count": 4,
+        "column_count": 3,
+        "columns": [
+          "Column_1",
+          "OSA",
+          "Control"
+        ],
+        "rows": [
+          {
+            "Column_1": "Number",
+            "OSA": "49",
+            "Control": "40"
+          },
+          {
+            "Column_1": "Age (mean ± SD)",
+            "OSA": "52.61 ± 11.36",
+            "Control": "43.38 ± 12.70"
+          },
+          {
+            "Column_1": "Gender M/F (%)",
+            "OSA": "33/16 (67.3%/32.7%)",
+            "Control": "24/16 (60.0%/40.0%)"
+          },
+          {
+            "Column_1": "AHI (mean ± SD)",
+            "OSA": "50.98 ± 26.05",
+            "Control": "6.68 ± 3.96"
+          }
+        ],
+        "markdown": "| Column_1        | OSA                 | Control             |\n|:----------------|:--------------------|:--------------------|\n| Number          | 49                  | 40                  |\n| Age (mean ± SD) | 52.61 ± 11.36       | 43.38 ± 12.70       |\n| Gender M/F (%)  | 33/16 (67.3%/32.7%) | 24/16 (60.0%/40.0%) |\n| AHI (mean ± SD) | 50.98 ± 26.05       | 6.68 ± 3.96         |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "N/A",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 5,
+        "caption": "Table 3. Biomarkers identified for OSA with their corresponding p-values.",
+        "row_count": 12,
+        "column_count": 3,
+        "columns": [
+          "Biomarker (m/z)",
+          "p-Value",
+          "Compound"
+        ],
+        "rows": [
+          {
+            "Biomarker (m/z)": "m063",
+            "p-Value": "0.042",
+            "Compound": "Ammonium formate"
+          },
+          {
+            "Biomarker (m/z)": "m095",
+            "p-Value": "0.001",
+            "Compound": "Trifluoro acetonitrile"
+          },
+          {
+            "Biomarker (m/z)": "m096",
+            "p-Value": "0.041",
+            "Compound": "dichloroethylene"
+          },
+          {
+            "Biomarker (m/z)": "m097",
+            "p-Value": "0.011",
+            "Compound": "2,4-hexadienal, 1,3-dimethylpyrazole, or cycloheptene"
+          },
+          {
+            "Biomarker (m/z)": "m224",
+            "p-Value": "0.045",
+            "Compound": "-"
+          },
+          {
+            "Biomarker (m/z)": "m225",
+            "p-Value": "0.047",
+            "Compound": "N-hexadecane"
+          },
+          {
+            "Biomarker (m/z)": "m355",
+            "p-Value": "0.025",
+            "Compound": "-"
+          },
+          {
+            "Biomarker (m/z)": "m356",
+            "p-Value": "0.028",
+            "Compound": "-"
+          },
+          {
+            "Biomarker (m/z)": "m357",
+            "p-Value": "0.028",
+            "Compound": "-"
+          },
+          {
+            "Biomarker (m/z)": "m371",
+            "p-Value": "0.048",
+            "Compound": "-"
+          },
+          {
+            "Biomarker (m/z)": "m372",
+            "p-Value": "0.047",
+            "Compound": "-"
+          },
+          {
+            "Biomarker (m/z)": "m375",
+            "p-Value": "0.048",
+            "Compound": "-"
+          }
+        ],
+        "markdown": "| Biomarker (m/z)   |   p-Value | Compound                                              |\n|:------------------|----------:|:------------------------------------------------------|\n| m063              |     0.042 | Ammonium formate                                      |\n| m095              |     0.001 | Trifluoro acetonitrile                                |\n| m096              |     0.041 | dichloroethylene                                      |\n| m097              |     0.011 | 2,4-hexadienal, 1,3-dimethylpyrazole, or cycloheptene |\n| m224              |     0.045 | -                                                     |\n| m225              |     0.047 | N-hexadecane                                          |\n| m355              |     0.025 | -                                                     |\n| m356              |     0.028 | -                                                     |\n| m357              |     0.028 | -                                                     |\n| m371              |     0.048 | -                                                     |\n| m372              |     0.047 | -                                                     |\n| m375              |     0.048 | -                                                     |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "N/A",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  }
+}

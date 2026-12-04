@@ -1,0 +1,370 @@
+{
+  "metadata": {
+    "paper_id": "Hou_2019",
+    "title": "MicroRNA expression profile is altered in the upper airway skeletal muscle tissue of patients with obstructive sleep apnea-hypopnea syndrome",
+    "authors": "Jin Hou, Lei Zhao, Jing Yan, Xiaoyong Ren, Kang Zhu, Tianxi Gao, Xiaoying Du, Huanan Luo, Zhihui Li, Min Xu",
+    "year": 2019,
+    "doi": "10.1177/0300060519858900",
+    "page_count": 20
+  },
+  "extraction": {
+    "paper_id": "Hou_2019",
+    "source_file": "Hou_2019.pdf",
+    "table_count": 4,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1. Baseline characteristics of patients with OSAHS and controls.",
+        "row_count": 11,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "OSAHS group (n=22)",
+          "Control group (n=17)",
+          "p-value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age (years)",
+            "OSAHS group (n=22)": "34.86  1.43",
+            "Control group (n=17)": "35.24  2.12",
+            "p-value": "0.881"
+          },
+          {
+            "Column_1": "Male [no. (%)]",
+            "OSAHS group (n=22)": "17 (77)",
+            "Control group (n=17)": "12 (65)",
+            "p-value": "0.400"
+          },
+          {
+            "Column_1": "BMI (kg/m2)",
+            "OSAHS group (n=22)": "29.64  0.95",
+            "Control group (n=17)": "26.13  0.81",
+            "p-value": "0.620"
+          },
+          {
+            "Column_1": "TG (mmol/L)",
+            "OSAHS group (n=22)": "2.97  0.47",
+            "Control group (n=17)": "1.27  0.26",
+            "p-value": "0.006**"
+          },
+          {
+            "Column_1": "Fasting blood glucose (mmol/L)",
+            "OSAHS group (n=22)": "5.18  0.24",
+            "Control group (n=17)": "4.54  0.18",
+            "p-value": "0.051"
+          },
+          {
+            "Column_1": "AHI (events/hour)",
+            "OSAHS group (n=22)": "69.20  4.12",
+            "Control group (n=17)": "1.99  0.24",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "Minimum oxygen saturation (%)",
+            "OSAHS group (n=22)": "59.73  2.41",
+            "Control group (n=17)": "92.12  0.47",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "Average oxygen saturation (%)",
+            "OSAHS group (n=22)": "88.39  1.00",
+            "Control group (n=17)": "97.28  0.27",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "WBC (106/L)",
+            "OSAHS group (n=22)": "7.28  0.28",
+            "Control group (n=17)": "6.36  0.45",
+            "p-value": "0.078"
+          },
+          {
+            "Column_1": "Smoking history [no. (%)]",
+            "OSAHS group (n=22)": "5 (22.7)",
+            "Control group (n=17)": "4 (23.5)",
+            "p-value": "0.521"
+          },
+          {
+            "Column_1": "Drinking history [no. (%)]",
+            "OSAHS group (n=22)": "8 (36.4)",
+            "Control group (n=17)": "6 (35.2)",
+            "p-value": "483"
+          }
+        ],
+        "markdown": "| Column_1                       | OSAHS group (n=22)   | Control group (n=17)   | p-value   |\n|:-------------------------------|:---------------------|:-----------------------|:----------|\n| Age (years)                    | 34.86  1.43          | 35.24  2.12            | 0.881     |\n| Male [no. (%)]                 | 17 (77)              | 12 (65)                | 0.400     |\n| BMI (kg/m2)                    | 29.64  0.95          | 26.13  0.81            | 0.620     |\n| TG (mmol/L)                    | 2.97  0.47           | 1.27  0.26             | 0.006**   |\n| Fasting blood glucose (mmol/L) | 5.18  0.24           | 4.54  0.18             | 0.051     |\n| AHI (events/hour)              | 69.20  4.12          | 1.99  0.24             | 0.001**   |\n| Minimum oxygen saturation (%)  | 59.73  2.41          | 92.12  0.47            | 0.001**   |\n| Average oxygen saturation (%)  | 88.39  1.00          | 97.28  0.27            | 0.001**   |\n| WBC (106/L)                    | 7.28  0.28           | 6.36  0.45             | 0.078     |\n| Smoking history [no. (%)]      | 5 (22.7)             | 4 (23.5)               | 0.521     |\n| Drinking history [no. (%)]     | 8 (36.4)             | 6 (35.2)               | 483       |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSAHS 1⁄4 obstructive sleep apnea-hypopnea syndrome, BMI 1⁄4 body mass index, TG 1⁄4 triglyceride, AHI 1⁄4 apnea–hypo-pnea index, WBC 1⁄4 white blood cell. Data represent the mean standard error (SEM) or percentage of each group. **p < 0.01: difference between the two groups by Mann–Whitney test or chi-squared test.",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2. Baseline characteristics of OSAHS patients and controls in qRT-PCR validation of the microarray results.",
+        "row_count": 11,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "OSAHS group (n=10)",
+          "Control group (n=10)",
+          "p-value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age (years)",
+            "OSAHS group (n=10)": "35.21  1.86",
+            "Control group (n=10)": "36.83  1.97",
+            "p-value": "0.362"
+          },
+          {
+            "Column_1": "Male [no. (%)]",
+            "OSAHS group (n=10)": "7 (70.0)",
+            "Control group (n=10)": "5 (50.0)",
+            "p-value": "0.055"
+          },
+          {
+            "Column_1": "BMI (kg/m2)",
+            "OSAHS group (n=10)": "30.14  1.05",
+            "Control group (n=10)": "27.56  1.33",
+            "p-value": "0.063"
+          },
+          {
+            "Column_1": "TG (mmol/L)",
+            "OSAHS group (n=10)": "3.25  0.63",
+            "Control group (n=10)": "1.59  0.22",
+            "p-value": "0.008**"
+          },
+          {
+            "Column_1": "Fasting blood glucose (mmol/L)",
+            "OSAHS group (n=10)": "5.39  0.32",
+            "Control group (n=10)": "4.93  0.26",
+            "p-value": "0.062"
+          },
+          {
+            "Column_1": "AHI (events/hour)",
+            "OSAHS group (n=10)": "72.35  5.06",
+            "Control group (n=10)": "2.03  1.25",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "Minimum oxygen saturation (%)",
+            "OSAHS group (n=10)": "50.11  4.67",
+            "Control group (n=10)": "94.42  0.69",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "Average oxygen saturation (%)",
+            "OSAHS group (n=10)": "86.75  1.62",
+            "Control group (n=10)": "97.58  0.56",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "WBC (106/L)",
+            "OSAHS group (n=10)": "7.85  0.43",
+            "Control group (n=10)": "7.03  0.73",
+            "p-value": "0.125"
+          },
+          {
+            "Column_1": "Smoking history [no. (%)]",
+            "OSAHS group (n=10)": "3 (30.0)",
+            "Control group (n=10)": "2 (20.0)",
+            "p-value": "0.052"
+          },
+          {
+            "Column_1": "Drinking history [no. (%)]",
+            "OSAHS group (n=10)": "5 (50.0)",
+            "Control group (n=10)": "4 (40.0)",
+            "p-value": "0.077"
+          }
+        ],
+        "markdown": "| Column_1                       | OSAHS group (n=10)   | Control group (n=10)   | p-value   |\n|:-------------------------------|:---------------------|:-----------------------|:----------|\n| Age (years)                    | 35.21  1.86          | 36.83  1.97            | 0.362     |\n| Male [no. (%)]                 | 7 (70.0)             | 5 (50.0)               | 0.055     |\n| BMI (kg/m2)                    | 30.14  1.05          | 27.56  1.33            | 0.063     |\n| TG (mmol/L)                    | 3.25  0.63           | 1.59  0.22             | 0.008**   |\n| Fasting blood glucose (mmol/L) | 5.39  0.32           | 4.93  0.26             | 0.062     |\n| AHI (events/hour)              | 72.35  5.06          | 2.03  1.25             | 0.001**   |\n| Minimum oxygen saturation (%)  | 50.11  4.67          | 94.42  0.69            | 0.001**   |\n| Average oxygen saturation (%)  | 86.75  1.62          | 97.58  0.56            | 0.001**   |\n| WBC (106/L)                    | 7.85  0.43           | 7.03  0.73             | 0.125     |\n| Smoking history [no. (%)]      | 3 (30.0)             | 2 (20.0)               | 0.052     |\n| Drinking history [no. (%)]     | 5 (50.0)             | 4 (40.0)               | 0.077     |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSAHS 1⁄4 obstructive sleep apnea-hypopnea syndrome, BMI 1⁄4 body mass index, TG 1⁄4 triglyceride, AHI 1⁄4 apnea–hypo-pnea index, WBC 1⁄4 white blood cell. Data represent the mean standard error (SEM) or percentage of each group. **p < 0.01: difference between the two groups by Mann–Whitney test or chi-squared test.",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 5,
+        "caption": "Table 3. Baseline characteristics of OSAHS patients and controls in qRT-PCR for IL-6 and Lin28A expression levels.",
+        "row_count": 11,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "OSAHS group (n=12)",
+          "Control group (n=7)",
+          "p-value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age (years)",
+            "OSAHS group (n=12)": "33.96  1.61",
+            "Control group (n=7)": "34.29  1.92",
+            "p-value": "0.903"
+          },
+          {
+            "Column_1": "Male [no. (%)]",
+            "OSAHS group (n=12)": "10 (45.5)",
+            "Control group (n=7)": "7 (41.2)",
+            "p-value": "0.821"
+          },
+          {
+            "Column_1": "BMI (kg/m2)",
+            "OSAHS group (n=12)": "28.24 1.13",
+            "Control group (n=7)": "25.82  0.79",
+            "p-value": "0.315"
+          },
+          {
+            "Column_1": "TG (mmol/L)",
+            "OSAHS group (n=12)": "2.08 1.28",
+            "Control group (n=7)": "1.03  0.64",
+            "p-value": "0.009**"
+          },
+          {
+            "Column_1": "Fasting blood glucose (mmol/L)",
+            "OSAHS group (n=12)": "4.62  0.43",
+            "Control group (n=7)": "4.27  0.24",
+            "p-value": "0.005"
+          },
+          {
+            "Column_1": "AHI (events/hour)",
+            "OSAHS group (n=12)": "66.34  5.87",
+            "Control group (n=7)": "1.20  0.34",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "Minimum oxygen saturation (%)",
+            "OSAHS group (n=12)": "63.16  3.62",
+            "Control group (n=7)": "91.02  1.85",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "Average oxygen saturation (%)",
+            "OSAHS group (n=12)": "90.42  1.21",
+            "Control group (n=7)": "96.28  0.72",
+            "p-value": "0.001**"
+          },
+          {
+            "Column_1": "WBC (106/L)",
+            "OSAHS group (n=12)": "6.82  0.34",
+            "Control group (n=7)": "6.21  0.56",
+            "p-value": "0.740"
+          },
+          {
+            "Column_1": "Smoking history [no. (%)]",
+            "OSAHS group (n=12)": "2 (16.7)",
+            "Control group (n=7)": "2 (28.6)",
+            "p-value": "0.061"
+          },
+          {
+            "Column_1": "Drinking history [no. (%)]",
+            "OSAHS group (n=12)": "3 (25.0)",
+            "Control group (n=7)": "2 (28.6)",
+            "p-value": "0.483"
+          }
+        ],
+        "markdown": "| Column_1                       | OSAHS group (n=12)   | Control group (n=7)   | p-value   |\n|:-------------------------------|:---------------------|:----------------------|:----------|\n| Age (years)                    | 33.96  1.61          | 34.29  1.92           | 0.903     |\n| Male [no. (%)]                 | 10 (45.5)            | 7 (41.2)              | 0.821     |\n| BMI (kg/m2)                    | 28.24 1.13           | 25.82  0.79           | 0.315     |\n| TG (mmol/L)                    | 2.08 1.28            | 1.03  0.64            | 0.009**   |\n| Fasting blood glucose (mmol/L) | 4.62  0.43           | 4.27  0.24            | 0.005     |\n| AHI (events/hour)              | 66.34  5.87          | 1.20  0.34            | 0.001**   |\n| Minimum oxygen saturation (%)  | 63.16  3.62          | 91.02  1.85           | 0.001**   |\n| Average oxygen saturation (%)  | 90.42  1.21          | 96.28  0.72           | 0.001**   |\n| WBC (106/L)                    | 6.82  0.34           | 6.21  0.56            | 0.740     |\n| Smoking history [no. (%)]      | 2 (16.7)             | 2 (28.6)              | 0.061     |\n| Drinking history [no. (%)]     | 3 (25.0)             | 2 (28.6)              | 0.483     |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSAHS 1⁄4 obstructive sleep apnea-hypopnea syndrome, BMI 1⁄4 body mass index, TG 1⁄4 triglyceride, AHI 1⁄4 apnea–hypo-pnea index, WBC 1⁄4 white blood cell. Data represent the mean standard error (SEM) or percentage of each group. **p < 0.01: difference between the two groups by Mann–Whitney test or chi-squared test.",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "table_index": 4,
+        "page": 10,
+        "caption": "Table 4. qRT-PCR validation of 10 selected differentially expressed miRNAs.",
+        "row_count": 10,
+        "column_count": 5,
+        "columns": [
+          "ID",
+          "miRNA",
+          "Fold change on array (OSAHS vs. control)",
+          "Fold change by qRT-PCR (OSAHS vs. control)",
+          "p-value (qRT-PCR)"
+        ],
+        "rows": [
+          {
+            "ID": "42812",
+            "miRNA": "hsa-miR-508-5p",
+            "Fold change on array (OSAHS vs. control)": "16.806",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "1.230",
+            "p-value (qRT-PCR)": "0.2179"
+          },
+          {
+            "ID": "42700",
+            "miRNA": "hsa-miR-631",
+            "Fold change on array (OSAHS vs. control)": "12.920",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "1.041",
+            "p-value (qRT-PCR)": "0.7055"
+          },
+          {
+            "ID": "42964",
+            "miRNA": "hsa-miR-7-2-3p",
+            "Fold change on array (OSAHS vs. control)": "9.434",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.803",
+            "p-value (qRT-PCR)": "0.1528"
+          },
+          {
+            "ID": "42661",
+            "miRNA": "hsa-miR-492",
+            "Fold change on array (OSAHS vs. control)": "2.271",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.908",
+            "p-value (qRT-PCR)": "0.4650"
+          },
+          {
+            "ID": "9938",
+            "miRNA": "hsa-let-7i-5p",
+            "Fold change on array (OSAHS vs. control)": "0.471",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.561",
+            "p-value (qRT-PCR)": "0.0008***"
+          },
+          {
+            "ID": "168586",
+            "miRNA": "hsa-miR-34a-5p",
+            "Fold change on array (OSAHS vs. control)": "0.467",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.536",
+            "p-value (qRT-PCR)": "0.0017**"
+          },
+          {
+            "ID": "147165",
+            "miRNA": "hsa-let-7b-5p",
+            "Fold change on array (OSAHS vs. control)": "0.417",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.548",
+            "p-value (qRT-PCR)": "0.0005***"
+          },
+          {
+            "ID": "46438",
+            "miRNA": "hsa-let-7g-5p",
+            "Fold change on array (OSAHS vs. control)": "0.355",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.501",
+            "p-value (qRT-PCR)": "0.0001***"
+          },
+          {
+            "ID": "145693",
+            "miRNA": "hsa-miR-92a-3p",
+            "Fold change on array (OSAHS vs. control)": "0.343",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.359",
+            "p-value (qRT-PCR)": "0.0001***"
+          },
+          {
+            "ID": "31026",
+            "miRNA": "hsa-miR-101-3p",
+            "Fold change on array (OSAHS vs. control)": "0.285",
+            "Fold change by qRT-PCR (OSAHS vs. control)": "0.405",
+            "p-value (qRT-PCR)": "0.0001***"
+          }
+        ],
+        "markdown": "|     ID | miRNA          |   Fold change on array (OSAHS vs. control) |   Fold change by qRT-PCR (OSAHS vs. control) | p-value (qRT-PCR)   |\n|-------:|:---------------|-------------------------------------------:|---------------------------------------------:|:--------------------|\n|  42812 | hsa-miR-508-5p |                                     16.806 |                                        1.23  | 0.2179              |\n|  42700 | hsa-miR-631    |                                     12.92  |                                        1.041 | 0.7055              |\n|  42964 | hsa-miR-7-2-3p |                                      9.434 |                                        0.803 | 0.1528              |\n|  42661 | hsa-miR-492    |                                      2.271 |                                        0.908 | 0.4650              |\n|   9938 | hsa-let-7i-5p  |                                      0.471 |                                        0.561 | 0.0008***           |\n| 168586 | hsa-miR-34a-5p |                                      0.467 |                                        0.536 | 0.0017**            |\n| 147165 | hsa-let-7b-5p  |                                      0.417 |                                        0.548 | 0.0005***           |\n|  46438 | hsa-let-7g-5p  |                                      0.355 |                                        0.501 | 0.0001***           |\n| 145693 | hsa-miR-92a-3p |                                      0.343 |                                        0.359 | 0.0001***           |\n|  31026 | hsa-miR-101-3p |                                      0.285 |                                        0.405 | 0.0001***           |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "**p < 0.01, ***p < 0.001: means of the OSAHS group and controls were compared by t-test.",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  }
+}

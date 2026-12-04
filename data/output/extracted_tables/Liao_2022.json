@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "paper_id": "Liao_2022",
+    "title": "Evaluation of obstructive sleep apnea: an analysis based on aberrant genes",
+    "authors": "Jianhong Liao, Xiang Gao, Yunhan Shi, Yanru Li, Demin Han",
+    "year": 2022,
+    "doi": "10.1007/s11325-022-02749-1",
+    "page_count": 13
+  },
+  "extraction": {
+    "paper_id": "Liao_2022",
+    "source_file": "Liao_2022.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 2,
+        "caption": "Table 1 Basic traits of 4 microarray datasets from GEO",
+        "row_count": 4,
+        "column_count": 5,
+        "columns": [
+          "Dataset",
+          "OSA/IH",
+          "CPAP",
+          "PS/NOR-MAL",
+          "Omics type"
+        ],
+        "rows": [
+          {
+            "Dataset :: GSE61463 :: OSA/IH": "16",
+            "Dataset :: GSE61463 :: CPAP": "0",
+            "Dataset :: GSE61463 :: PS/NOR-MAL": "5",
+            "Dataset :: GSE61463 :: Omics type": "Methylation"
+          },
+          {
+            "Dataset :: GSE71356 :: OSA/IH": "4",
+            "Dataset :: GSE71356 :: CPAP": "0",
+            "Dataset :: GSE71356 :: PS/NOR-MAL": "4",
+            "Dataset :: GSE71356 :: Omics type": "Expression"
+          },
+          {
+            "Dataset :: GSE75097 :: OSA/IH": "28",
+            "Dataset :: GSE75097 :: CPAP": "14",
+            "Dataset :: GSE75097 :: PS/NOR-MAL": "6",
+            "Dataset :: GSE75097 :: Omics type": "Expression"
+          },
+          {
+            "Dataset :: GSE133601 :: OSA/IH": "15",
+            "Dataset :: GSE133601 :: CPAP": "15",
+            "Dataset :: GSE133601 :: PS/NOR-MAL": "0",
+            "Dataset :: GSE133601 :: Omics type": "Expression"
+          }
+        ],
+        "markdown": "|   Dataset :: GSE61463 :: OSA/IH |   Dataset :: GSE61463 :: CPAP |   Dataset :: GSE61463 :: PS/NOR-MAL | Dataset :: GSE61463 :: Omics type   |   Dataset :: GSE71356 :: OSA/IH |   Dataset :: GSE71356 :: CPAP |   Dataset :: GSE71356 :: PS/NOR-MAL | Dataset :: GSE71356 :: Omics type   |   Dataset :: GSE75097 :: OSA/IH |   Dataset :: GSE75097 :: CPAP |   Dataset :: GSE75097 :: PS/NOR-MAL | Dataset :: GSE75097 :: Omics type   |   Dataset :: GSE133601 :: OSA/IH |   Dataset :: GSE133601 :: CPAP |   Dataset :: GSE133601 :: PS/NOR-MAL | Dataset :: GSE133601 :: Omics type   |\n|--------------------------------:|------------------------------:|------------------------------------:|:------------------------------------|--------------------------------:|------------------------------:|------------------------------------:|:------------------------------------|--------------------------------:|------------------------------:|------------------------------------:|:------------------------------------|---------------------------------:|-------------------------------:|-------------------------------------:|:-------------------------------------|\n|                              16 |                             0 |                                   5 | Methylation                         |                             nan |                           nan |                                 nan | nan                                 |                             nan |                           nan |                                 nan | nan                                 |                              nan |                            nan |                                  nan | nan                                  |\n|                             nan |                           nan |                                 nan | nan                                 |                               4 |                             0 |                                   4 | Expression                          |                             nan |                           nan |                                 nan | nan                                 |                              nan |                            nan |                                  nan | nan                                  |\n|                             nan |                           nan |                                 nan | nan                                 |                             nan |                           nan |                                 nan | nan                                 |                              28 |                            14 |                                   6 | Expression                          |                              nan |                            nan |                                  nan | nan                                  |\n|                             nan |                           nan |                                 nan | nan                                 |                             nan |                           nan |                                 nan | nan                                 |                             nan |                           nan |                                 nan | nan                                 |                               15 |                             15 |                                    0 | Expression                           |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 3,
+        "caption": "Table 3 Clinical traits of GSE75097",
+        "row_count": 10,
+        "column_count": 3,
+        "columns": [
+          "Trait",
+          "Sub group",
+          "Number"
+        ],
+        "rows": [
+          {
+            "Trait :: Group :: Sub group": "VSO",
+            "Trait :: Group :: Number": "12"
+          },
+          {
+            "Trait :: Sub group": "MSO",
+            "Trait :: Number": "16"
+          },
+          {
+            "Trait :: Sub group": "PS",
+            "Trait :: Number": "6"
+          },
+          {
+            "Trait :: Sub group": "CPAP",
+            "Trait :: Number": "14"
+          },
+          {
+            "Trait :: EDS :: Sub group": "ESS > 10",
+            "Trait :: EDS :: Number": "23"
+          },
+          {
+            "Trait :: Sub group": "ESS < 10",
+            "Trait :: Number": "25"
+          },
+          {
+            "Trait :: Hypertension :: Sub group": "BP > 140/90 mmHg",
+            "Trait :: Hypertension :: Number": "18"
+          },
+          {
+            "Trait :: Sub group": "BP < 140/90 mmHg",
+            "Trait :: Number": "30"
+          },
+          {
+            "Trait :: Sex :: Sub group": "FEMALE",
+            "Trait :: Sex :: Number": "9"
+          },
+          {
+            "Trait :: Sub group": "MALE",
+            "Trait :: Number": "39"
+          }
+        ],
+        "markdown": "| Trait :: Group :: Sub group   |   Trait :: Group :: Number | Trait :: Sub group   |   Trait :: Number | Trait :: EDS :: Sub group   |   Trait :: EDS :: Number | Trait :: Hypertension :: Sub group   |   Trait :: Hypertension :: Number | Trait :: Sex :: Sub group   |   Trait :: Sex :: Number |\n|:------------------------------|---------------------------:|:---------------------|------------------:|:----------------------------|-------------------------:|:-------------------------------------|----------------------------------:|:----------------------------|-------------------------:|\n| VSO                           |                         12 | nan                  |               nan | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | MSO                  |                16 | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | PS                   |                 6 | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | CPAP                 |                14 | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | nan                  |               nan | ESS > 10                    |                       23 | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | ESS < 10             |                25 | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | nan                  |               nan | nan                         |                      nan | BP > 140/90 mmHg                     |                                18 | nan                         |                      nan |\n| nan                           |                        nan | BP < 140/90 mmHg     |                30 | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |\n| nan                           |                        nan | nan                  |               nan | nan                         |                      nan | nan                                  |                               nan | FEMALE                      |                        9 |\n| nan                           |                        nan | MALE                 |                39 | nan                         |                      nan | nan                                  |                               nan | nan                         |                      nan |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 3,
+        "caption": "Table 2 Baseline data of GSE75097",
+        "row_count": 7,
+        "column_count": 6,
+        "columns": [
+          "Column_1",
+          "(PS) N = 6",
+          "(MSO) N = 15",
+          "(VSO) N = 12",
+          "(CPAP) N = 15",
+          "p value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age, years",
+            "(PS) N = 6": "51.0 ± 11.3",
+            "(MSO) N = 15": "46.9 ± 11.9",
+            "(VSO) N = 12": "47 ± 11.4",
+            "(CPAP) N = 15": "50.4 ± 8",
+            "p value": "0.592"
+          },
+          {
+            "Column_1": "Male sex, n (%)",
+            "(PS) N = 6": "4 (67)",
+            "(MSO) N = 15": "12 (80)",
+            "(VSO) N = 12": "9 (82)",
+            "(CPAP) N = 15": "12 (75)",
+            "p value": "0.871"
+          },
+          {
+            "Column_1": "BMI, kg/m2",
+            "(PS) N = 6": "25.1 ± 2",
+            "(MSO) N = 15": "27.2 ± 3.8",
+            "(VSO) N = 12": "28 ± 3.6",
+            "(CPAP) N = 15": "28.4 ± 4.5",
+            "p value": "0.231"
+          },
+          {
+            "Column_1": "AHI, events/h",
+            "(PS) N = 6": "4.2 ± 2.1",
+            "(MSO) N = 15": "34.1 ± 8.8",
+            "(VSO) N = 12": "67.4 ± 12.3",
+            "(CPAP) N = 15": "66.2 ± 24.3",
+            "p value": "< 0.001"
+          },
+          {
+            "Column_1": "ODI, events/h",
+            "(PS) N = 6": "2.4 ± 1.4",
+            "(MSO) N = 15": "24.9 ± 13.8",
+            "(VSO) N = 12": "62.1 ± 11.9",
+            "(CPAP) N = 15": "58.1 ± 26.4",
+            "p value": "< 0.001"
+          },
+          {
+            "Column_1": "Mean SaO2, %",
+            "(PS) N = 6": "96.8 ± 0.4",
+            "(MSO) N = 15": "95.2 ± 1.9",
+            "(VSO) N = 12": "93.3 ± 2.2",
+            "(CPAP) N = 15": "93.2 ± 3.6",
+            "p value": "< 0.001"
+          },
+          {
+            "Column_1": "Minimum SaO2, %",
+            "(PS) N = 6": "88.5 ± 1.8",
+            "(MSO) N = 15": "78.3 ± 8.5",
+            "(VSO) N = 12": "65.5 ± 12.7",
+            "(CPAP) N = 15": "72 ± 11.3",
+            "p value": "< 0.001"
+          }
+        ],
+        "markdown": "| Column_1        | (PS) N = 6   | (MSO) N = 15   | (VSO) N = 12   | (CPAP) N = 15   | p value   |\n|:----------------|:-------------|:---------------|:---------------|:----------------|:----------|\n| Age, years      | 51.0 ± 11.3  | 46.9 ± 11.9    | 47 ± 11.4      | 50.4 ± 8        | 0.592     |\n| Male sex, n (%) | 4 (67)       | 12 (80)        | 9 (82)         | 12 (75)         | 0.871     |\n| BMI, kg/m2      | 25.1 ± 2     | 27.2 ± 3.8     | 28 ± 3.6       | 28.4 ± 4.5      | 0.231     |\n| AHI, events/h   | 4.2 ± 2.1    | 34.1 ± 8.8     | 67.4 ± 12.3    | 66.2 ± 24.3     | < 0.001   |\n| ODI, events/h   | 2.4 ± 1.4    | 24.9 ± 13.8    | 62.1 ± 11.9    | 58.1 ± 26.4     | < 0.001   |\n| Mean SaO2, %    | 96.8 ± 0.4   | 95.2 ± 1.9     | 93.3 ± 2.2     | 93.2 ± 3.6      | < 0.001   |\n| Minimum SaO2, % | 88.5 ± 1.8   | 78.3 ± 8.5     | 65.5 ± 12.7    | 72 ± 11.3       | < 0.001   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "metadata": {
+    "paper_id": "Han_2025",
+    "title": "A Preliminary Integrated Metabolomics Analysis Identifies Retrograde Endocannabinoid Signaling Shift in Severe OSA Patients",
+    "authors": "Li Han, Jinjin Liu, Juan Xu, Xiaoyan Li, Rui Chen",
+    "year": 2025,
+    "doi": "10.1007/s11325-025-03425-w",
+    "page_count": 11
+  },
+  "extraction": {
+    "paper_id": "Han_2025",
+    "source_file": "Han_2025.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "Table 1 PSG and clinical Characteristics of the Participants",
+        "row_count": 29,
+        "column_count": 5,
+        "columns": [
+          "Column_1",
+          "All(n = 22)",
+          "mOSA(n = 10)",
+          "sOSA(n = 12)",
+          "p-value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age(year)",
+            "All(n = 22)": "37.73 ± 9.11",
+            "mOSA(n = 10)": "36.20 ± 7.44",
+            "sOSA(n = 12)": "39.00 ± 10.45",
+            "p-value": "0.486"
+          },
+          {
+            "Column_1": "BMI(kg/m2)",
+            "All(n = 22)": "27.68 ± 3.76",
+            "mOSA(n = 10)": "25.40 ± 1.30",
+            "sOSA(n = 12)": "29.58 ± 4.12",
+            "p-value": "0.005*"
+          },
+          {
+            "Column_1": "SBP(mmHg)",
+            "All(n = 22)": "123.82 ± 14.82",
+            "mOSA(n = 10)": "122.90 ± 17.34",
+            "sOSA(n = 12)": "124.58 ± 13.12",
+            "p-value": "0.798"
+          },
+          {
+            "Column_1": "DBP(mmHg)",
+            "All(n = 22)": "83.41 ± 9.13",
+            "mOSA(n = 10)": "80.90 ± 8.09",
+            "sOSA(n = 12)": "85.50 ± 9.75",
+            "p-value": "0.249"
+          },
+          {
+            "Column_1": "mBP(mmHg)",
+            "All(n = 22)": "96.89 ± 10.25",
+            "mOSA(n = 10)": "94.91 ± 10.58",
+            "sOSA(n = 12)": "98.53 ± 10.12",
+            "p-value": "0.422"
+          },
+          {
+            "Column_1": "AHI(/h)",
+            "All(n = 22)": "42.02 ± 29.94",
+            "mOSA(n = 10)": "16.95 ± 9.98",
+            "sOSA(n = 12)": "62.92 ± 24.13",
+            "p-value": "< 0.001*"
+          },
+          {
+            "Column_1": "ODI(/h)",
+            "All(n = 22)": "33.35 ± 27.28",
+            "mOSA(n = 10)": "12.80 ± 10.57",
+            "sOSA(n = 12)": "50.47 ± 25.02",
+            "p-value": "< 0.001*"
+          },
+          {
+            "Column_1": "T90%",
+            "All(n = 22)": "14.71 ± 19.85",
+            "mOSA(n = 10)": "3.05 ± 2.91",
+            "sOSA(n = 12)": "24.42 ± 22.78",
+            "p-value": "0.008*"
+          },
+          {
+            "Column_1": "LO2(%)",
+            "All(n = 22)": "72.86 ± 13.27",
+            "mOSA(n = 10)": "82.10 ± 5.57",
+            "sOSA(n = 12)": "65.17 ± 12.98",
+            "p-value": "0.001*"
+          },
+          {
+            "Column_1": "SL(min)",
+            "All(n = 22)": "8.91 ± 6.35",
+            "mOSA(n = 10)": "9.90 ± 7.34",
+            "sOSA(n = 12)": "8.08 ± 5.58",
+            "p-value": "0.517"
+          },
+          {
+            "Column_1": "N1%",
+            "All(n = 22)": "19.73 ± 14.39",
+            "mOSA(n = 10)": "12.07 ± 11.05",
+            "sOSA(n = 12)": "26.12 ± 14.05",
+            "p-value": "0.018*"
+          },
+          {
+            "Column_1": "N2%",
+            "All(n = 22)": "47.77 ± 10.57",
+            "mOSA(n = 10)": "49.23 ± 9.21",
+            "sOSA(n = 12)": "46.56 ± 11.86",
+            "p-value": "0.568"
+          },
+          {
+            "Column_1": "N3%",
+            "All(n = 22)": "12.38 ± 9.35",
+            "mOSA(n = 10)": "18.41 ± 8.01",
+            "sOSA(n = 12)": "7.36 ± 7.32",
+            "p-value": "0.003*"
+          },
+          {
+            "Column_1": "REM%",
+            "All(n = 22)": "20.12 ± 7.30",
+            "mOSA(n = 10)": "20.33 ± 6.05",
+            "sOSA(n = 12)": "19.94 ± 8.47",
+            "p-value": "0.905"
+          },
+          {
+            "Column_1": "nonSWS%",
+            "All(n = 22)": "67.51 ± 11.33",
+            "mOSA(n = 10)": "61.30 ± 7.89",
+            "sOSA(n = 12)": "72.68 ± 11.40",
+            "p-value": "0.015*"
+          },
+          {
+            "Column_1": "REML(min)",
+            "All(n = 22)": "134.16 ± 101.76",
+            "mOSA(n = 10)": "107.80 ± 66.60",
+            "sOSA(n = 12)": "156.13 ± 122.40",
+            "p-value": "0.278"
+          },
+          {
+            "Column_1": "RERA(/h)",
+            "All(n = 22)": "23.30 ± 24.71",
+            "mOSA(n = 10)": "5.20 ± 4.83",
+            "sOSA(n = 12)": "38.38 ± 24.51",
+            "p-value": "0.001*"
+          },
+          {
+            "Column_1": "SE(%)",
+            "All(n = 22)": "78.31 ± 15.52",
+            "mOSA(n = 10)": "80.92 ± 14.58",
+            "sOSA(n = 12)": "76.13 ± 16.56",
+            "p-value": "0.484"
+          },
+          {
+            "Column_1": "ArI(/h)",
+            "All(n = 22)": "34.98 ± 25.75",
+            "mOSA(n = 10)": "16.24 ± 10.89",
+            "sOSA(n = 12)": "50.59 ± 24.16",
+            "p-value": "< 0.001*"
+          },
+          {
+            "Column_1": "WASO(min)",
+            "All(n = 22)": "91.07 ± 76.26",
+            "mOSA(n = 10)": "70.00 ± 62.67",
+            "sOSA(n = 12)": "108.63 ± 84.56",
+            "p-value": "0.246"
+          },
+          {
+            "Column_1": "ESS",
+            "All(n = 22)": "9.18 ± 6.19",
+            "mOSA(n = 10)": "7.50 ± 5.26",
+            "sOSA(n = 12)": "10.58 ± 6.78",
+            "p-value": "0.254"
+          },
+          {
+            "Column_1": "FPG(mmol/L)",
+            "All(n = 22)": "4.82 ± 0.76",
+            "mOSA(n = 10)": "4.77 ± 0.93",
+            "sOSA(n = 12)": "4.86 ± 0.63",
+            "p-value": "0.941"
+          },
+          {
+            "Column_1": "HCY(umol/L)",
+            "All(n = 22)": "11.91 ± 4.91",
+            "mOSA(n = 10)": "11.08 ± 4.38",
+            "sOSA(n = 12)": "12.61 ± 5.39",
+            "p-value": "0.520"
+          },
+          {
+            "Column_1": "UA(umol/L)",
+            "All(n = 22)": "406.47 ± 60.93",
+            "mOSA(n = 10)": "397.14 ± 72.61",
+            "sOSA(n = 12)": "414.24 ± 51.28",
+            "p-value": "0.240"
+          },
+          {
+            "Column_1": "LDL-C(mmol/L)",
+            "All(n = 22)": "3.66 ± 0.71",
+            "mOSA(n = 10)": "3.54 ± 0.66",
+            "sOSA(n = 12)": "3.76 ± 0.76",
+            "p-value": "0.266"
+          },
+          {
+            "Column_1": "Tcho(mmol/L)",
+            "All(n = 22)": "4.68 ± 0.84",
+            "mOSA(n = 10)": "4.47 ± 0.74",
+            "sOSA(n = 12)": "4.86 ± 0.90",
+            "p-value": "0.197"
+          },
+          {
+            "Column_1": "TG(mmol/L)",
+            "All(n = 22)": "1.70 ± 1.28",
+            "mOSA(n = 10)": "1.39 ± 0.67",
+            "sOSA(n = 12)": "1.96 ± 1.61",
+            "p-value": "0.286"
+          },
+          {
+            "Column_1": "HDL-C(mmol/L)",
+            "All(n = 22)": "0.93 ± 0.25",
+            "mOSA(n = 10)": "1.01 ± 0.18",
+            "sOSA(n = 12)": "0.86 ± 0.29",
+            "p-value": "0.012*"
+          },
+          {
+            "Column_1": "ROS",
+            "All(n = 22)": "0.57 ± 0.12",
+            "mOSA(n = 10)": "0.55 ± 0.13",
+            "sOSA(n = 12)": "0.60 ± 0.11",
+            "p-value": "0.346"
+          }
+        ],
+        "markdown": "| Column_1      | All(n = 22)     | mOSA(n = 10)   | sOSA(n = 12)    | p-value   |\n|:--------------|:----------------|:---------------|:----------------|:----------|\n| Age(year)     | 37.73 ± 9.11    | 36.20 ± 7.44   | 39.00 ± 10.45   | 0.486     |\n| BMI(kg/m2)    | 27.68 ± 3.76    | 25.40 ± 1.30   | 29.58 ± 4.12    | 0.005*    |\n| SBP(mmHg)     | 123.82 ± 14.82  | 122.90 ± 17.34 | 124.58 ± 13.12  | 0.798     |\n| DBP(mmHg)     | 83.41 ± 9.13    | 80.90 ± 8.09   | 85.50 ± 9.75    | 0.249     |\n| mBP(mmHg)     | 96.89 ± 10.25   | 94.91 ± 10.58  | 98.53 ± 10.12   | 0.422     |\n| AHI(/h)       | 42.02 ± 29.94   | 16.95 ± 9.98   | 62.92 ± 24.13   | < 0.001*  |\n| ODI(/h)       | 33.35 ± 27.28   | 12.80 ± 10.57  | 50.47 ± 25.02   | < 0.001*  |\n| T90%          | 14.71 ± 19.85   | 3.05 ± 2.91    | 24.42 ± 22.78   | 0.008*    |\n| LO2(%)        | 72.86 ± 13.27   | 82.10 ± 5.57   | 65.17 ± 12.98   | 0.001*    |\n| SL(min)       | 8.91 ± 6.35     | 9.90 ± 7.34    | 8.08 ± 5.58     | 0.517     |\n| N1%           | 19.73 ± 14.39   | 12.07 ± 11.05  | 26.12 ± 14.05   | 0.018*    |\n| N2%           | 47.77 ± 10.57   | 49.23 ± 9.21   | 46.56 ± 11.86   | 0.568     |\n| N3%           | 12.38 ± 9.35    | 18.41 ± 8.01   | 7.36 ± 7.32     | 0.003*    |\n| REM%          | 20.12 ± 7.30    | 20.33 ± 6.05   | 19.94 ± 8.47    | 0.905     |\n| nonSWS%       | 67.51 ± 11.33   | 61.30 ± 7.89   | 72.68 ± 11.40   | 0.015*    |\n| REML(min)     | 134.16 ± 101.76 | 107.80 ± 66.60 | 156.13 ± 122.40 | 0.278     |\n| RERA(/h)      | 23.30 ± 24.71   | 5.20 ± 4.83    | 38.38 ± 24.51   | 0.001*    |\n| SE(%)         | 78.31 ± 15.52   | 80.92 ± 14.58  | 76.13 ± 16.56   | 0.484     |\n| ArI(/h)       | 34.98 ± 25.75   | 16.24 ± 10.89  | 50.59 ± 24.16   | < 0.001*  |\n| WASO(min)     | 91.07 ± 76.26   | 70.00 ± 62.67  | 108.63 ± 84.56  | 0.246     |\n| ESS           | 9.18 ± 6.19     | 7.50 ± 5.26    | 10.58 ± 6.78    | 0.254     |\n| FPG(mmol/L)   | 4.82 ± 0.76     | 4.77 ± 0.93    | 4.86 ± 0.63     | 0.941     |\n| HCY(umol/L)   | 11.91 ± 4.91    | 11.08 ± 4.38   | 12.61 ± 5.39    | 0.520     |\n| UA(umol/L)    | 406.47 ± 60.93  | 397.14 ± 72.61 | 414.24 ± 51.28  | 0.240     |\n| LDL-C(mmol/L) | 3.66 ± 0.71     | 3.54 ± 0.66    | 3.76 ± 0.76     | 0.266     |\n| Tcho(mmol/L)  | 4.68 ± 0.84     | 4.47 ± 0.74    | 4.86 ± 0.90     | 0.197     |\n| TG(mmol/L)    | 1.70 ± 1.28     | 1.39 ± 0.67    | 1.96 ± 1.61     | 0.286     |\n| HDL-C(mmol/L) | 0.93 ± 0.25     | 1.01 ± 0.18    | 0.86 ± 0.29     | 0.012*    |\n| ROS           | 0.57 ± 0.12     | 0.55 ± 0.13    | 0.60 ± 0.11     | 0.346     |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Abbreviations: SBP,systolic blood pressure; DBP,diastolic blood pressure; mBP,mean blood pressure; T90%, the percentage of sleep time spent with SpO2 < 90%; LO2(%), minimal saturation; SL,sleep latency; N1%, the percentage of stage N1; N2%, the percentage of stage N2; N3%, the percentage of stage N3; REM%, the percentage of stage REM; nonSWS%, the percentage of stage N1and N2; REML, REM latency; RERA, respiratory effort related arousal(/hour); SE(%),sleep effectiveness; ArI, arousal index; SL,sleep onset latency; WASO, wake after sleep onset; ESS, Epworth sleepiness scale; FPG, fast plasma glucose; HCY, homocysteine; UA, uric acid; LDL-C, low density lipoprotein cholesterol; Tcho, total cho-lesterol; TG, triglyceride; HDL-C, high density lipoprotein cholesterol",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 6,
+        "caption": "Table 2 the top DMs between groups in GC–MC",
+        "row_count": 16,
+        "column_count": 8,
+        "columns": [
+          "Column_1",
+          "Retension Time",
+          "m/z",
+          "Compounds",
+          "VIP",
+          "p-value",
+          "FC",
+          "V"
+        ],
+        "rows": [
+          {
+            "Column_1": "1",
+            "Retension Time": "16.51",
+            "m/z": "451.10",
+            "Compounds": "Pyrophosphate",
+            "VIP": "4.25",
+            "p-value": "1.43E-3",
+            "FC": "0.20",
+            "V": "↓"
+          },
+          {
+            "Column_1": "2",
+            "Retension Time": "27.34",
+            "m/z": "357.15",
+            "Compounds": "2-deoxy-d-erythro-pentofuranose 5-phosphate",
+            "VIP": "2.96",
+            "p-value": "2.30E-4",
+            "FC": "0.43",
+            "V": "↓"
+          },
+          {
+            "Column_1": "3",
+            "Retension Time": "27.34",
+            "m/z": "357.14",
+            "Compounds": "Phosphoglycolic acid",
+            "VIP": "2.81",
+            "p-value": "4.59E-4",
+            "FC": "0.45",
+            "V": "↓"
+          },
+          {
+            "Column_1": "4",
+            "Retension Time": "20.94",
+            "m/z": "299.08",
+            "Compounds": "D-fructose-1,6-bisphosphate",
+            "VIP": "2.57",
+            "p-value": "4.96E-4",
+            "FC": "0.44",
+            "V": "↓"
+          },
+          {
+            "Column_1": "5",
+            "Retension Time": "22.11",
+            "m/z": "117.03",
+            "Compounds": "Heptadecanoic acid",
+            "VIP": "2.34",
+            "p-value": "6.95E-4",
+            "FC": "2.38",
+            "V": "↑"
+          },
+          {
+            "Column_1": "6",
+            "Retension Time": "21.82",
+            "m/z": "327.25",
+            "Compounds": "Isoheptadecanoic acid",
+            "VIP": "2.23",
+            "p-value": "1.29E-3",
+            "FC": "2.27",
+            "V": "↑"
+          },
+          {
+            "Column_1": "7",
+            "Retension Time": "25.13",
+            "m/z": "397.38",
+            "Compounds": "Behenic acid",
+            "VIP": "2.01",
+            "p-value": "8.69E-3",
+            "FC": "2.55",
+            "V": "↑"
+          },
+          {
+            "Column_1": "8",
+            "Retension Time": "21.91",
+            "m/z": "174.11",
+            "Compounds": "3-aminoisobutanoic acid",
+            "VIP": "2.19",
+            "p-value": "1.57E-2",
+            "FC": "0.22",
+            "V": "↓"
+          },
+          {
+            "Column_1": "9",
+            "Retension Time": "13.69",
+            "m/z": "147.05",
+            "Compounds": "Aminomalonate",
+            "VIP": "2.14",
+            "p-value": "2.34E-2",
+            "FC": "0.23",
+            "V": "↓"
+          },
+          {
+            "Column_1": "10",
+            "Retension Time": "22.46",
+            "m/z": "174.12",
+            "Compounds": "2-aminoethyl methacrylate",
+            "VIP": "2.10",
+            "p-value": "2.68E-2",
+            "FC": "0.20",
+            "V": "↓"
+          },
+          {
+            "Column_1": "11",
+            "Retension Time": "28.70",
+            "m/z": "243.10",
+            "Compounds": "Adenosine-5'-monophosphate",
+            "VIP": "2.23",
+            "p-value": "3.61E-2",
+            "FC": "0.56",
+            "V": "↓"
+          },
+          {
+            "Column_1": "12",
+            "Retension Time": "26.14",
+            "m/z": "117.03",
+            "Compounds": "Lignoceric acid",
+            "VIP": "1.91",
+            "p-value": "7.00E-3",
+            "FC": "2.22",
+            "V": "↑"
+          },
+          {
+            "Column_1": "13",
+            "Retension Time": "12.61",
+            "m/z": "116.08",
+            "Compounds": "N-carbamoylaspartate",
+            "VIP": "1.93",
+            "p-value": "3.16E-2",
+            "FC": "0.25",
+            "V": "↓"
+          },
+          {
+            "Column_1": "14",
+            "Retension Time": "17.64",
+            "m/z": "217.11",
+            "Compounds": "Udp-glucuronic acid",
+            "VIP": "1.90",
+            "p-value": "6.16E-3",
+            "FC": "1.95",
+            "V": "↑"
+          },
+          {
+            "Column_1": "15",
+            "Retension Time": "7.24",
+            "m/z": "200.09",
+            "Compounds": "2,3-dihydro-8-methoxyfuro(2,3-b)quinoline",
+            "VIP": "1.88",
+            "p-value": "6.93E-3",
+            "FC": "0.49",
+            "V": "↓"
+          },
+          {
+            "Column_1": "16",
+            "Retension Time": "13.13",
+            "m/z": "197.02",
+            "Compounds": "Methyltetrahydrophenanthrenone",
+            "VIP": "1.82",
+            "p-value": "2.94E-3",
+            "FC": "2.17",
+            "V": "↑"
+          }
+        ],
+        "markdown": "|   Column_1 |   Retension Time |    m/z | Compounds                                   |   VIP |   p-value |   FC | V   |\n|-----------:|-----------------:|-------:|:--------------------------------------------|------:|----------:|-----:|:----|\n|          1 |            16.51 | 451.1  | Pyrophosphate                               |  4.25 |  0.00143  | 0.2  | ↓   |\n|          2 |            27.34 | 357.15 | 2-deoxy-d-erythro-pentofuranose 5-phosphate |  2.96 |  0.00023  | 0.43 | ↓   |\n|          3 |            27.34 | 357.14 | Phosphoglycolic acid                        |  2.81 |  0.000459 | 0.45 | ↓   |\n|          4 |            20.94 | 299.08 | D-fructose-1,6-bisphosphate                 |  2.57 |  0.000496 | 0.44 | ↓   |\n|          5 |            22.11 | 117.03 | Heptadecanoic acid                          |  2.34 |  0.000695 | 2.38 | ↑   |\n|          6 |            21.82 | 327.25 | Isoheptadecanoic acid                       |  2.23 |  0.00129  | 2.27 | ↑   |\n|          7 |            25.13 | 397.38 | Behenic acid                                |  2.01 |  0.00869  | 2.55 | ↑   |\n|          8 |            21.91 | 174.11 | 3-aminoisobutanoic acid                     |  2.19 |  0.0157   | 0.22 | ↓   |\n|          9 |            13.69 | 147.05 | Aminomalonate                               |  2.14 |  0.0234   | 0.23 | ↓   |\n|         10 |            22.46 | 174.12 | 2-aminoethyl methacrylate                   |  2.1  |  0.0268   | 0.2  | ↓   |\n|         11 |            28.7  | 243.1  | Adenosine-5'-monophosphate                  |  2.23 |  0.0361   | 0.56 | ↓   |\n|         12 |            26.14 | 117.03 | Lignoceric acid                             |  1.91 |  0.007    | 2.22 | ↑   |\n|         13 |            12.61 | 116.08 | N-carbamoylaspartate                        |  1.93 |  0.0316   | 0.25 | ↓   |\n|         14 |            17.64 | 217.11 | Udp-glucuronic acid                         |  1.9  |  0.00616  | 1.95 | ↑   |\n|         15 |             7.24 | 200.09 | 2,3-dihydro-8-methoxyfuro(2,3-b)quinoline   |  1.88 |  0.00693  | 0.49 | ↓   |\n|         16 |            13.13 | 197.02 | Methyltetrahydrophenanthrenone              |  1.82 |  0.00294  | 2.17 | ↑   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 7,
+        "caption": "Table 3 the top DMs between groups in LC-MC",
+        "row_count": 13,
+        "column_count": 8,
+        "columns": [
+          "Column_1",
+          "Retension Time",
+          "m/z",
+          "Compounds",
+          "VIP",
+          "p-value",
+          "FC",
+          "V"
+        ],
+        "rows": [
+          {
+            "Column_1": "1",
+            "Retension Time": "1.28",
+            "m/z": "132.10",
+            "Compounds": "L-Isoleucine",
+            "VIP": "9.377",
+            "p-value": "3.69E-2",
+            "FC": "1.12",
+            "V": "↑"
+          },
+          {
+            "Column_1": "2",
+            "Retension Time": "12.67",
+            "m/z": "828.55",
+            "Compounds": "PC(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/P-16:0)",
+            "VIP": "9.34",
+            "p-value": "1.35E-2",
+            "FC": "1.26",
+            "V": "↑"
+          },
+          {
+            "Column_1": "3",
+            "Retension Time": "10.81",
+            "m/z": "776.54",
+            "Compounds": "PE(15:0/20:1(11Z))",
+            "VIP": "5.05",
+            "p-value": "3.67E-2",
+            "FC": "0.66",
+            "V": "↓"
+          },
+          {
+            "Column_1": "4",
+            "Retension Time": "4.02",
+            "m/z": "453.25",
+            "Compounds": "1-(18-mercaptooctadecanoyl)-sn-glycerol 3-phosphate",
+            "VIP": "4.17",
+            "p-value": "4.86E-2",
+            "FC": "1.57",
+            "V": "↑"
+          },
+          {
+            "Column_1": "5",
+            "Retension Time": "12.48",
+            "m/z": "457.24",
+            "Compounds": "1-Lyso-2-arachidonoyl-phosphatidate",
+            "VIP": "3.52",
+            "p-value": "4.15E-2",
+            "FC": "1.38",
+            "V": "↑"
+          },
+          {
+            "Column_1": "6",
+            "Retension Time": "2.18",
+            "m/z": "100.08",
+            "Compounds": "δ-Valerolactam",
+            "VIP": "2.57",
+            "p-value": "5.00E-2",
+            "FC": "0.65",
+            "V": "↓"
+          },
+          {
+            "Column_1": "7",
+            "Retension Time": "1.28",
+            "m/z": "133.10",
+            "Compounds": "2-Heptanethiol",
+            "VIP": "2.48",
+            "p-value": "3.63E-2",
+            "FC": "1.12",
+            "V": "↑"
+          },
+          {
+            "Column_1": "8",
+            "Retension Time": "3.55",
+            "m/z": "227.08",
+            "Compounds": "L-arogenate",
+            "VIP": "1.84",
+            "p-value": "3.13E-2",
+            "FC": "1.13",
+            "V": "↑"
+          },
+          {
+            "Column_1": "9",
+            "Retension Time": "6.59",
+            "m/z": "292.05",
+            "Compounds": "Phenylephrine 3-O-sulfate",
+            "VIP": "1.58",
+            "p-value": "4.04E-2",
+            "FC": "0.43",
+            "V": "↓"
+          },
+          {
+            "Column_1": "10",
+            "Retension Time": "7.42",
+            "m/z": "550.25",
+            "Compounds": "Endoxifen O-glucuronide",
+            "VIP": "1.55",
+            "p-value": "1.06E-2",
+            "FC": "0.41",
+            "V": "↓"
+          },
+          {
+            "Column_1": "11",
+            "Retension Time": "6.83",
+            "m/z": "369.23",
+            "Compounds": "6-Keto-PGF1α",
+            "VIP": "1.40",
+            "p-value": "7.80E-3",
+            "FC": "2.58",
+            "V": "↑"
+          },
+          {
+            "Column_1": "12",
+            "Retension Time": "4.64",
+            "m/z": "472.24",
+            "Compounds": "Butyl (S)−3-hydroxybutyrate [arabinosyl-(1- > 6)-glucoside]",
+            "VIP": "1.32",
+            "p-value": "4.19E-2",
+            "FC": "1.68",
+            "V": "↑"
+          },
+          {
+            "Column_1": "13",
+            "Retension Time": "4.31",
+            "m/z": "245.19",
+            "Compounds": "Leucyl-Leucine",
+            "VIP": "1.24",
+            "p-value": "1.16E-2",
+            "FC": "1.53",
+            "V": "↑"
+          }
+        ],
+        "markdown": "|   Column_1 |   Retension Time |    m/z | Compounds                                                   |   VIP |   p-value |   FC | V   |\n|-----------:|-----------------:|-------:|:------------------------------------------------------------|------:|----------:|-----:|:----|\n|          1 |             1.28 | 132.1  | L-Isoleucine                                                | 9.377 |    0.0369 | 1.12 | ↑   |\n|          2 |            12.67 | 828.55 | PC(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/P-16:0)                      | 9.34  |    0.0135 | 1.26 | ↑   |\n|          3 |            10.81 | 776.54 | PE(15:0/20:1(11Z))                                          | 5.05  |    0.0367 | 0.66 | ↓   |\n|          4 |             4.02 | 453.25 | 1-(18-mercaptooctadecanoyl)-sn-glycerol 3-phosphate         | 4.17  |    0.0486 | 1.57 | ↑   |\n|          5 |            12.48 | 457.24 | 1-Lyso-2-arachidonoyl-phosphatidate                         | 3.52  |    0.0415 | 1.38 | ↑   |\n|          6 |             2.18 | 100.08 | δ-Valerolactam                                              | 2.57  |    0.05   | 0.65 | ↓   |\n|          7 |             1.28 | 133.1  | 2-Heptanethiol                                              | 2.48  |    0.0363 | 1.12 | ↑   |\n|          8 |             3.55 | 227.08 | L-arogenate                                                 | 1.84  |    0.0313 | 1.13 | ↑   |\n|          9 |             6.59 | 292.05 | Phenylephrine 3-O-sulfate                                   | 1.58  |    0.0404 | 0.43 | ↓   |\n|         10 |             7.42 | 550.25 | Endoxifen O-glucuronide                                     | 1.55  |    0.0106 | 0.41 | ↓   |\n|         11 |             6.83 | 369.23 | 6-Keto-PGF1α                                                | 1.4   |    0.0078 | 2.58 | ↑   |\n|         12 |             4.64 | 472.24 | Butyl (S)−3-hydroxybutyrate [arabinosyl-(1- > 6)-glucoside] | 1.32  |    0.0419 | 1.68 | ↑   |\n|         13 |             4.31 | 245.19 | Leucyl-Leucine                                              | 1.24  |    0.0116 | 1.53 | ↑   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          7
+        ]
+      }
+    ]
+  }
+}

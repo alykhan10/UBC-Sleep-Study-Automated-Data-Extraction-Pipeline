@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "paper_id": "Dragonieri_2015",
+    "title": "An electronic nose in the discrimination of obese patients with and \nwithout obstructive sleep apnoea",
+    "authors": "Silvano Dragonieri, Francesca Porcelli, Francesco Longobardi, Pierluigi Carratù, Maria Aliani, Valentina A Ventura, Maria Tutino, Vitaliano N Quaranta, Onofrio Resta, Gianluigi de Gennaro",
+    "year": 2015,
+    "doi": "10.1088/1752-7155/9/2/026005",
+    "page_count": 10
+  },
+  "extraction": {
+    "paper_id": "Dragonieri_2015",
+    "source_file": "Dragonieri_2015.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1. Experimental parameters for TD-GC-MS.",
+        "row_count": 13,
+        "column_count": 3,
+        "columns": [
+          "Step",
+          "Parameter",
+          "Value"
+        ],
+        "rows": [
+          {
+            "Step :: Adsorbent tube desorption :: Parameter": "Purge time",
+            "Step :: Adsorbent tube desorption :: Value": "1 min"
+          },
+          {
+            "Step :: Adsorbent tube desorption :: Parameter": "Desorption time",
+            "Step :: Adsorbent tube desorption :: Value": "10 min"
+          },
+          {
+            "Step :: Adsorbent tube desorption :: Parameter": "Desorption temperature",
+            "Step :: Adsorbent tube desorption :: Value": "300 °C"
+          },
+          {
+            "Step :: Adsorbent tube desorption :: Parameter": "Temperature of cold trap",
+            "Step :: Adsorbent tube desorption :: Value": "25 °C"
+          },
+          {
+            "Step :: Adsorbent tube desorption :: Parameter": "Desorption flow",
+            "Step :: Adsorbent tube desorption :: Value": "20 mL min"
+          },
+          {
+            "Step :: Focusing trap desorption :: Parameter": "Desorption time",
+            "Step :: Focusing trap desorption :: Value": "3 min"
+          },
+          {
+            "Step :: Focusing trap desorption :: Parameter": "Temperature of cold trap desorption",
+            "Step :: Focusing trap desorption :: Value": "300 °C"
+          },
+          {
+            "Step :: Focusing trap desorption :: Parameter": "Split flow",
+            "Step :: Focusing trap desorption :: Value": "44 mL min"
+          },
+          {
+            "Step :: Focusing trap desorption :: Parameter": "Temperature transfer line",
+            "Step :: Focusing trap desorption :: Value": "150 °C"
+          },
+          {
+            "Step :: GC analysis :: Parameter": "Gas carrier",
+            "Step :: GC analysis :: Value": "He"
+          },
+          {
+            "Step :: Gas flow :: Parameter": "1.7 mL min",
+            "Step :: Gas flow :: Value": "Analytical column"
+          },
+          {
+            "Step :: HP-5MS 95% polydimethylsiloxane, 5% polydiphenylsiloxane, 30 m × 0.25 mm ID, 0.25 μm Stationary phase thickness :: Parameter": "Oven temperature",
+            "Step :: HP-5MS 95% polydimethylsiloxane, 5% polydiphenylsiloxane, 30 m × 0.25 mm ID, 0.25 μm Stationary phase thickness :: Value": "37 °C for 1 min, 3.5 °C min to 100 °C, 15 °C min to 150 °C, 150 °C for 1 min"
+          }
+        ],
+        "markdown": "| Step                                                                        | Parameter                           | Value                                  |\n|:----------------------------------------------------------------------------|:------------------------------------|:---------------------------------------|\n| Adsorbent tube desorption                                                   | Purge time                          | 1 min                                  |\n| nan                                                                         | Desorption time                     | 10 min                                 |\n| nan                                                                         | Desorption temperature              | 300 °C                                 |\n| nan                                                                         | Temperature of cold trap            | 25 °C                                  |\n| nan                                                                         | Desorption flow                     | 20 mL min                              |\n| Focusing trap desorption                                                    | Desorption time                     | 3 min                                  |\n| nan                                                                         | Temperature of cold trap desorption | 300 °C                                 |\n| nan                                                                         | Split flow                          | 44 mL min                              |\n| nan                                                                         | Temperature transfer line           | 150 °C                                 |\n| GC analysis                                                                 | Gas carrier                         | He                                     |\n| Gas flow                                                                    | 1.7 mL min                          | Analytical column                      |\n| HP-5MS 95% polydimethylsiloxane, 5%                                         | Oven temperature                    | 37 °C for 1 min, 3.5 °C min to 100 °C, |\n| polydiphenylsiloxane, 30 m × 0.25 mm ID, 0.25 μm Stationary phase thickness | nan                                 | 15 °C min to 150 °C, 150 °C for 1 min  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2. Clinical characteristics of the study population.",
+        "row_count": 5,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "OO",
+          "ONO",
+          "HC"
+        ],
+        "rows": [
+          {
+            "Column_1": "Subjects (n.)",
+            "OO": "19",
+            "ONO": "14",
+            "HC": "20"
+          },
+          {
+            "Column_1": "M\\F (n.)",
+            "OO": "08\\11",
+            "ONO": "7\\7",
+            "HC": "09\\11"
+          },
+          {
+            "Column_1": "Age (year)a",
+            "OO": "51.2 ± 6.8",
+            "ONO": "47.5 ± 7.6",
+            "HC": "41.1 ± 12.6"
+          },
+          {
+            "Column_1": "BMI (kg m−2)b",
+            "OO": "34.3 ± 3.5",
+            "ONO": "33.5 ± 4.1",
+            "HC": "24.9 ± 3.8"
+          },
+          {
+            "Column_1": "AHI (events/h)c",
+            "OO": "27.8 ± 16.7",
+            "ONO": "2.3 ± 1.9",
+            "HC": "ND"
+          }
+        ],
+        "markdown": "| Column_1        | OO          | ONO        | HC          |\n|:----------------|:------------|:-----------|:------------|\n| Subjects (n.)   | 19          | 14         | 20          |\n| M\\F (n.)        | 08\\11       | 7\\7        | 09\\11       |\n| Age (year)a     | 51.2 ± 6.8  | 47.5 ± 7.6 | 41.1 ± 12.6 |\n| BMI (kg m−2)b   | 34.3 ± 3.5  | 33.5 ± 4.1 | 24.9 ± 3.8  |\n| AHI (events/h)c | 27.8 ± 16.7 | 2.3 ± 1.9  | ND          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "a = p < 0.01 OO versus HC; p < 0.05 ONO versus HC. β = p < 0.05 OO versus HC and ONO versus HC. c = p < 0.01 OO versus ONO.",
+        "pages": [
+          4
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "metadata": {
+    "paper_id": "Schwarz_2016",
+    "title": "Effects of CPAP therapy withdrawal on exhaled breath pattern in obstructive sleep apnoea",
+    "authors": "Esther I Schwarz, Pablo Martinez-Lozano Sinues, Lukas Bregy, Thomas Gaisl, Diego Garcia Gomez, Martin T Gaugg, Yannick Suter, Nina Stebler, Yvonne Nussbaumer-Ochsner, Konrad E Bloch, John R Stradling, Renato Zenobi, Malcolm Kohler",
+    "year": 2015,
+    "doi": "10.1136/thoraxjnl-2015-207597",
+    "page_count": 8
+  },
+  "extraction": {
+    "paper_id": "Schwarz_2016",
+    "source_file": "Schwarz_2016.pdf",
+    "table_count": 4,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1 Baseline patient characteristics",
+        "row_count": 18,
+        "column_count": 3,
+        "columns": [
+          "Column_1",
+          "Therapeutic CPAP",
+          "CPAP- withdrawal"
+        ],
+        "rows": [
+          {
+            "Column_1": "",
+            "Therapeutic CPAP": "(n=13)",
+            "CPAP- withdrawal": "(n=13)"
+          },
+          {
+            "Column_1": "Age, mean (SD), years",
+            "Therapeutic CPAP": "65.3±7.7",
+            "CPAP- withdrawal": "67.6±6.5"
+          },
+          {
+            "Column_1": "Male sex, n (%)",
+            "Therapeutic CPAP": "11 (85)",
+            "CPAP- withdrawal": "9 (69)"
+          },
+          {
+            "Column_1": "BMI, mean (SD), kg/m2",
+            "Therapeutic CPAP": "32.8±5.4",
+            "CPAP- withdrawal": "34.4±6.2"
+          },
+          {
+            "Column_1": "Neck circumference, mean (SD), cm",
+            "Therapeutic CPAP": "44.2±3.4",
+            "CPAP- withdrawal": "40.2±3.4"
+          },
+          {
+            "Column_1": "Active smoker, n (%)",
+            "Therapeutic CPAP": "1 (8)",
+            "CPAP- withdrawal": "1 (8)"
+          },
+          {
+            "Column_1": "Former smoker, n (%)",
+            "Therapeutic CPAP": "3 (23)",
+            "CPAP- withdrawal": "8 (62)"
+          },
+          {
+            "Column_1": "Antihypertensive drugs, n (%)",
+            "Therapeutic CPAP": "5 (38)",
+            "CPAP- withdrawal": "9 (69)"
+          },
+          {
+            "Column_1": "Statins, n (%)",
+            "Therapeutic CPAP": "7 (54)",
+            "CPAP- withdrawal": "4 (31)"
+          },
+          {
+            "Column_1": "AHI at diagnosis, mean (SD), events per hour",
+            "Therapeutic CPAP": "55.3±22.6",
+            "CPAP- withdrawal": "45.8±16.4"
+          },
+          {
+            "Column_1": "ODI at diagnosis, mean (SD), events per hour",
+            "Therapeutic CPAP": "53.0±20.8",
+            "CPAP- withdrawal": "42.6±17.4"
+          },
+          {
+            "Column_1": "ESS at diagnosis, mean (SD), points",
+            "Therapeutic CPAP": "13.0±2.9",
+            "CPAP- withdrawal": "12.3±4.8"
+          },
+          {
+            "Column_1": "AHI on CPAP, mean (SD), events per hour",
+            "Therapeutic CPAP": "4.1±3.0",
+            "CPAP- withdrawal": "2.1±1.5"
+          },
+          {
+            "Column_1": "ESS on CPAP, mean (SD), points",
+            "Therapeutic CPAP": "5.1±2.2",
+            "CPAP- withdrawal": "6.5±2.5"
+          },
+          {
+            "Column_1": "CPAP compliance, mean (SD), hh:mm",
+            "Therapeutic CPAP": "06:50",
+            "CPAP- withdrawal": "07:08"
+          },
+          {
+            "Column_1": "FEV1/FVC, mean (SD)",
+            "Therapeutic CPAP": "0.80 (0.04)",
+            "CPAP- withdrawal": "0.78 (0.02)"
+          },
+          {
+            "Column_1": "FVC, mean (SD), % predicted",
+            "Therapeutic CPAP": "90 (9)",
+            "CPAP- withdrawal": "95 (16)"
+          },
+          {
+            "Column_1": "FEV1, mean (SD), % predicted",
+            "Therapeutic CPAP": "89 (13)",
+            "CPAP- withdrawal": "95 (16)"
+          }
+        ],
+        "markdown": "| Column_1                                     | Therapeutic CPAP   | CPAP- withdrawal   |\n|:---------------------------------------------|:-------------------|:-------------------|\n|                                              | (n=13)             | (n=13)             |\n| Age, mean (SD), years                        | 65.3±7.7           | 67.6±6.5           |\n| Male sex, n (%)                              | 11 (85)            | 9 (69)             |\n| BMI, mean (SD), kg/m2                        | 32.8±5.4           | 34.4±6.2           |\n| Neck circumference, mean (SD), cm            | 44.2±3.4           | 40.2±3.4           |\n| Active smoker, n (%)                         | 1 (8)              | 1 (8)              |\n| Former smoker, n (%)                         | 3 (23)             | 8 (62)             |\n| Antihypertensive drugs, n (%)                | 5 (38)             | 9 (69)             |\n| Statins, n (%)                               | 7 (54)             | 4 (31)             |\n| AHI at diagnosis, mean (SD), events per hour | 55.3±22.6          | 45.8±16.4          |\n| ODI at diagnosis, mean (SD), events per hour | 53.0±20.8          | 42.6±17.4          |\n| ESS at diagnosis, mean (SD), points          | 13.0±2.9           | 12.3±4.8           |\n| AHI on CPAP, mean (SD), events per hour      | 4.1±3.0            | 2.1±1.5            |\n| ESS on CPAP, mean (SD), points               | 5.1±2.2            | 6.5±2.5            |\n| CPAP compliance, mean (SD), hh:mm            | 06:50              | 07:08              |\n| FEV1/FVC, mean (SD)                          | 0.80 (0.04)        | 0.78 (0.02)        |\n| FVC, mean (SD), % predicted                  | 90 (9)             | 95 (16)            |\n| FEV1, mean (SD), % predicted                 | 89 (13)            | 95 (16)            |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "AHI, apnoea–hypopnoea-index; BMI, body mass index; ESS, Epworth Sleepiness Scale; ODI, oxygen desaturation-index."
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2 Outcomes from sleep studies",
+        "row_count": 1,
+        "column_count": 8,
+        "columns": [
+          "Column_1",
+          "Therapeutic CPAP (n=13) :: Baseline",
+          "Therapeutic CPAP (n=13) :: follow-up",
+          "Subtherapeutic CPAP (n=13) :: Baseline",
+          "Subtherapeutic CPAP (n=13) :: Follow-up",
+          "Treatment effect :: Difference in change",
+          "Treatment effect :: 95% CI",
+          "p Value"
+        ],
+        "rows": [
+          {
+            "Column_1": "ODI",
+            "Therapeutic CPAP (n=13) :: Baseline": "4.3 (3.2)",
+            "Therapeutic CPAP (n=13) :: follow-up": "4.2 (1.7)",
+            "Subtherapeutic CPAP (n=13) :: Baseline": "3.9 (3.5)",
+            "Subtherapeutic CPAP (n=13) :: Follow-up": "34.0 (16.3)",
+            "Treatment effect :: Difference in change": "+30.3",
+            "Treatment effect :: 95% CI": "+19.8 to +40.7",
+            "p Value": "<0.001"
+          }
+        ],
+        "markdown": "| Column_1   | Therapeutic CPAP (n=13) :: Baseline   | Therapeutic CPAP (n=13) :: follow-up   | Subtherapeutic CPAP (n=13) :: Baseline   | Subtherapeutic CPAP (n=13) :: Follow-up   |   Treatment effect :: Difference in change | Treatment effect :: 95% CI   | p Value   |\n|:-----------|:--------------------------------------|:---------------------------------------|:-----------------------------------------|:------------------------------------------|-------------------------------------------:|:-----------------------------|:----------|\n| ODI        | 4.3 (3.2)                             | 4.2 (1.7)                              | 3.9 (3.5)                                | 34.0 (16.3)                               |                                       30.3 | +19.8 to +40.7               | <0.001    |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Data are presented as means (SD). ODI, oxygen desaturation index (4% dips)."
+      },
+      {
+        "table_index": 3,
+        "page": 4,
+        "caption": "Table 3 Diagnostic accuracy of exhaled breath analysis in OSA",
+        "row_count": 3,
+        "column_count": 4,
+        "columns": [
+          "",
+          "Predicted :: OSA",
+          "Predicted :: No OSA",
+          "Total"
+        ],
+        "rows": [
+          {
+            "Condition :: OSA :: Predicted :: OSA": "13",
+            "Condition :: OSA :: Predicted :: No OSA": "1",
+            "Condition :: OSA :: Total": "14"
+          },
+          {
+            "Condition :: No OSA :: Predicted :: OSA": "2",
+            "Condition :: No OSA :: Predicted :: No OSA": "11",
+            "Condition :: No OSA :: Total": "13"
+          },
+          {
+            "Condition :: Total :: Predicted :: OSA": "15",
+            "Condition :: Total :: Predicted :: No OSA": "12",
+            "Condition :: Total :: Total": "27"
+          }
+        ],
+        "markdown": "|   Condition :: OSA :: Predicted :: OSA |   Condition :: OSA :: Predicted :: No OSA |   Condition :: OSA :: Total |   Condition :: No OSA :: Predicted :: OSA |   Condition :: No OSA :: Predicted :: No OSA |   Condition :: No OSA :: Total |   Condition :: Total :: Predicted :: OSA |   Condition :: Total :: Predicted :: No OSA |   Condition :: Total :: Total |\n|---------------------------------------:|------------------------------------------:|----------------------------:|------------------------------------------:|---------------------------------------------:|-------------------------------:|-----------------------------------------:|--------------------------------------------:|------------------------------:|\n|                                     13 |                                         1 |                          14 |                                       nan |                                          nan |                            nan |                                      nan |                                         nan |                           nan |\n|                                    nan |                                       nan |                         nan |                                         2 |                                           11 |                             13 |                                      nan |                                         nan |                           nan |\n|                                    nan |                                       nan |                         nan |                                       nan |                                          nan |                            nan |                                       15 |                                          12 |                            27 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Confusion matrix of leave-one-out-cross-validation. Summary of leave-one-out-cross-validation performance: correct prediction rate 88.9%; sensitivity 92.9%; specificity 84.6%; positive predictive value 86.7%; negative predictive value 91.7%; positive likelihood 6.036 and negative likelihood 0.084. OSA, obstructive sleep apnoea defined by oxygen desaturation index ≥15/h."
+      },
+      {
+        "table_index": 4,
+        "page": 6,
+        "caption": "Table 4 Identified exhaled metabolites changing in response to recurrence of OSA",
+        "row_count": 16,
+        "column_count": 5,
+        "columns": [
+          "Breath signal features :: m/z",
+          "Breath signal features :: ID",
+          "Between-group changes (n=26) :: p Value",
+          "Between-group changes (n=26) :: q Value",
+          "Between-group changes (n=26) :: 95% CI"
+        ],
+        "rows": [
+          {
+            "Breath signal features :: m/z": "69.0681",
+            "Breath signal features :: ID": "Isoprene",
+            "Between-group changes (n=26) :: p Value": "0.020",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.15 to 2.23"
+          },
+          {
+            "Breath signal features :: m/z": "97.0622",
+            "Breath signal features :: ID": "2-ethylfuran",
+            "Between-group changes (n=26) :: p Value": "0.022",
+            "Between-group changes (n=26) :: q Value": "0.16",
+            "Between-group changes (n=26) :: 95% CI": "0.12 to 2.14"
+          },
+          {
+            "Breath signal features :: m/z": "102.0888",
+            "Breath signal features :: ID": "2-pentenal",
+            "Between-group changes (n=26) :: p Value": "0.002",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.55 to 2.55"
+          },
+          {
+            "Breath signal features :: m/z": "109.0743",
+            "Breath signal features :: ID": "Methylphenol",
+            "Between-group changes (n=26) :: p Value": "0.002",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.58 to 2.57"
+          },
+          {
+            "Breath signal features :: m/z": "111.0782",
+            "Breath signal features :: ID": "2-propylfuran",
+            "Between-group changes (n=26) :: p Value": "0.003",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.47 to 2.40"
+          },
+          {
+            "Breath signal features :: m/z": "118.0288",
+            "Breath signal features :: ID": "Homocysteine thiolactone",
+            "Between-group changes (n=26) :: p Value": "0.019",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.14 to 2.08"
+          },
+          {
+            "Breath signal features :: m/z": "123.0891",
+            "Breath signal features :: ID": "Ethylphenol",
+            "Between-group changes (n=26) :: p Value": "0.002",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.52 to 2.53"
+          },
+          {
+            "Breath signal features :: m/z": "125.0930",
+            "Breath signal features :: ID": "2-Butylfuran",
+            "Between-group changes (n=26) :: p Value": "0.009",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.29 to 2.31"
+          },
+          {
+            "Breath signal features :: m/z": "129.0885",
+            "Breath signal features :: ID": "4-hydroxy-2-heptenal",
+            "Between-group changes (n=26) :: p Value": "0.016",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.20 to 2.35"
+          },
+          {
+            "Breath signal features :: m/z": "136.0193",
+            "Breath signal features :: ID": "Benzothiazole",
+            "Between-group changes (n=26) :: p Value": "0.026",
+            "Between-group changes (n=26) :: q Value": "0.17",
+            "Between-group changes (n=26) :: 95% CI": "0.08 to 2.01"
+          },
+          {
+            "Breath signal features :: m/z": "139.1090",
+            "Breath signal features :: ID": "2-pentylfuran",
+            "Between-group changes (n=26) :: p Value": "0.004",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.44 to 2.51"
+          },
+          {
+            "Breath signal features :: m/z": "155.1522",
+            "Breath signal features :: ID": "2-decenal",
+            "Between-group changes (n=26) :: p Value": "0.016",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.15 to 1.79"
+          },
+          {
+            "Breath signal features :: m/z": "160.1298",
+            "Breath signal features :: ID": "4-hydroxy-2-octenal",
+            "Between-group changes (n=26) :: p Value": "0.019",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.17 to 2.38"
+          },
+          {
+            "Breath signal features :: m/z": "166.0965",
+            "Breath signal features :: ID": "Mevalonic acid",
+            "Between-group changes (n=26) :: p Value": "0.032",
+            "Between-group changes (n=26) :: q Value": "0.17",
+            "Between-group changes (n=26) :: 95% CI": "0.04 to 1.70"
+          },
+          {
+            "Breath signal features :: m/z": "182.0068",
+            "Breath signal features :: ID": "2-(methylthio)benzothiazole",
+            "Between-group changes (n=26) :: p Value": "0.020",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.13 to 1.99"
+          },
+          {
+            "Breath signal features :: m/z": "196.1102",
+            "Breath signal features :: ID": "Digitalose",
+            "Between-group changes (n=26) :: p Value": "0.007",
+            "Between-group changes (n=26) :: q Value": "0.15",
+            "Between-group changes (n=26) :: 95% CI": "0.32 to 2.34"
+          }
+        ],
+        "markdown": "|   Breath signal features :: m/z | Breath signal features :: ID   |   Between-group changes (n=26) :: p Value |   Between-group changes (n=26) :: q Value | Between-group changes (n=26) :: 95% CI   |\n|--------------------------------:|:-------------------------------|------------------------------------------:|------------------------------------------:|:-----------------------------------------|\n|                         69.0681 | Isoprene                       |                                     0.02  |                                      0.15 | 0.15 to 2.23                             |\n|                         97.0622 | 2-ethylfuran                   |                                     0.022 |                                      0.16 | 0.12 to 2.14                             |\n|                        102.089  | 2-pentenal                     |                                     0.002 |                                      0.15 | 0.55 to 2.55                             |\n|                        109.074  | Methylphenol                   |                                     0.002 |                                      0.15 | 0.58 to 2.57                             |\n|                        111.078  | 2-propylfuran                  |                                     0.003 |                                      0.15 | 0.47 to 2.40                             |\n|                        118.029  | Homocysteine thiolactone       |                                     0.019 |                                      0.15 | 0.14 to 2.08                             |\n|                        123.089  | Ethylphenol                    |                                     0.002 |                                      0.15 | 0.52 to 2.53                             |\n|                        125.093  | 2-Butylfuran                   |                                     0.009 |                                      0.15 | 0.29 to 2.31                             |\n|                        129.089  | 4-hydroxy-2-heptenal           |                                     0.016 |                                      0.15 | 0.20 to 2.35                             |\n|                        136.019  | Benzothiazole                  |                                     0.026 |                                      0.17 | 0.08 to 2.01                             |\n|                        139.109  | 2-pentylfuran                  |                                     0.004 |                                      0.15 | 0.44 to 2.51                             |\n|                        155.152  | 2-decenal                      |                                     0.016 |                                      0.15 | 0.15 to 1.79                             |\n|                        160.13   | 4-hydroxy-2-octenal            |                                     0.019 |                                      0.15 | 0.17 to 2.38                             |\n|                        166.096  | Mevalonic acid                 |                                     0.032 |                                      0.17 | 0.04 to 1.70                             |\n|                        182.007  | 2-(methylthio)benzothiazole    |                                     0.02  |                                      0.15 | 0.13 to 1.99                             |\n|                        196.11   | Digitalose                     |                                     0.007 |                                      0.15 | 0.32 to 2.34                             |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Of the 62 statistically significantly changing molecules, 16 were chemically identified. For more details (mean difference with CI), see online supplementary table E5. OSA, Obstructive sleep apnoea."
+      }
+    ]
+  }
+}

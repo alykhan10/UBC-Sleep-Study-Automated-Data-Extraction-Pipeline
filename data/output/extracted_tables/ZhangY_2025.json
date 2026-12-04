@@ -1,0 +1,652 @@
+{
+  "metadata": {
+    "paper_id": "ZhangY_2025",
+    "title": "Untargeted metabolome atlas for sleep-related phenotypes in the Hispanic community health study/study of Latinos",
+    "authors": "Ying Zhang, Brian W. Spitzer, Yu Zhang, Danielle A. Wallace, Bing Yu, Qibin Qi, Maria Argos, M Larissa Avilés-Santa, Eric Boerwinkle, Martha L. Daviglus, Robert Kaplan, Jianwen Cai, Susan Redline, Tamar Sofer",
+    "year": 2025,
+    "doi": "10.1016/j.ebiom.2024.105507",
+    "page_count": 19
+  },
+  "extraction": {
+    "paper_id": "ZhangY_2025",
+    "source_file": "ZhangY_2025.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 7,
+        "caption": "Table 1: HCHS/SOL target population characteristics by sex, batch, and overall.",
+        "row_count": 14,
+        "column_count": 6,
+        "columns": [
+          "Mean (SD)a",
+          "Female",
+          "Male",
+          "Batch 1",
+          "Batch 2",
+          "Overall"
+        ],
+        "rows": [
+          {
+            "Mean (SD)a": "N",
+            "Female": "3704",
+            "Male": "2476",
+            "Batch 1": "4002",
+            "Batch 2": "2178",
+            "Overall": "6180"
+          },
+          {
+            "Mean (SD)a": "Age",
+            "Female": "44.98 (15.17)",
+            "Male": "43.56 (15.35)",
+            "Batch 1": "41.54 (15.18)",
+            "Batch 2": "51.11 (13.21)",
+            "Overall": "44.31 (15.27)"
+          },
+          {
+            "Mean (SD)a": "Sex = Male (%)",
+            "Female": "0 (0.0)",
+            "Male": "2476 (100.0)",
+            "Batch 1": "1705 (42.6)",
+            "Batch 2": "771 (35.4)",
+            "Overall": "2476 (40.1)"
+          },
+          {
+            "Mean (SD)a": "BMI",
+            "Female": "30.15 (6.69)",
+            "Male": "28.78 (5.37)",
+            "Batch 1": "29.42 (6.27)",
+            "Batch 2": "29.72 (5.80)",
+            "Overall": "29.50 (6.14)"
+          },
+          {
+            "Mean (SD)a": "Current alcohol drinking (%)",
+            "Female": "1401 (37.9)",
+            "Male": "1490 (60.2)",
+            "Batch 1": "1973 (49.3)",
+            "Batch 2": "918 (42.3)",
+            "Overall": "2891 (46.8)"
+          },
+          {
+            "Mean (SD)a": "Current smoking (%)",
+            "Female": "596 (16.1)",
+            "Male": "668 (27.1)",
+            "Batch 1": "863 (21.6)",
+            "Batch 2": "401 (18.5)",
+            "Overall": "1264 (20.5)"
+          },
+          {
+            "Mean (SD)a": "Physical activity (MET-min/day)",
+            "Female": "424.88 (714.71)",
+            "Male": "879.70 (1174.88)",
+            "Batch 1": "697.66 (1020.41)",
+            "Batch 2": "496.61 (880.66)",
+            "Overall": "639.60 (986.25)"
+          },
+          {
+            "Mean (SD)a": "The Alternate Healthy Eating Index (2010)",
+            "Female": "46.79 (7.42)",
+            "Male": "48.74 (7.47)",
+            "Batch 1": "47.28 (7.52)",
+            "Batch 2": "48.75 (7.36)",
+            "Overall": "47.71 (7.50)"
+          },
+          {
+            "Mean (SD)a": "OSA status = OSA (%)b",
+            "Female": "260 (7.9)",
+            "Male": "383 (17.4)",
+            "Batch 1": "388 (10.9)",
+            "Batch 2": "255 (13.0)",
+            "Overall": "643 (11.7)"
+          },
+          {
+            "Mean (SD)a": "Baseline Diabetes status (ADA) = Yes (%)c",
+            "Female": "863 (23.3)",
+            "Male": "579 (23.4)",
+            "Batch 1": "803 (20.1)",
+            "Batch 2": "639 (29.4)",
+            "Overall": "1442 (23.3)"
+          },
+          {
+            "Mean (SD)a": "Baseline Hypertension status = Yes (%)d",
+            "Female": "1357 (36.6)",
+            "Male": "865 (34.9)",
+            "Batch 1": "1261 (31.5)",
+            "Batch 2": "961 (44.1)",
+            "Overall": "2222 (36.0)"
+          },
+          {
+            "Mean (SD)a": "Sleep Duration (hours)",
+            "Female": "8.04 (1.49)",
+            "Male": "7.90 (1.42)",
+            "Batch 1": "7.97 (1.45)",
+            "Batch 2": "7.98 (1.49)",
+            "Overall": "7.98 (1.46)"
+          },
+          {
+            "Mean (SD)a": "Women’s Health Initiative Insomnia Rating Scale (WHIIRS) total score",
+            "Female": "7.64 (5.58)",
+            "Male": "6.16 (5.13)",
+            "Batch 1": "6.78 (5.37)",
+            "Batch 2": "7.34 (5.54)",
+            "Overall": "6.95 (5.42)"
+          },
+          {
+            "Mean (SD)a": "Epworth Sleepiness Scale (ESS) total score",
+            "Female": "5.44 (4.71)",
+            "Male": "5.87 (4.87)",
+            "Batch 1": "5.62 (4.71)",
+            "Batch 2": "5.70 (4.99)",
+            "Overall": "5.64 (4.79)"
+          }
+        ],
+        "markdown": "| Mean (SD)a                                                           | Female          | Male             | Batch 1          | Batch 2         | Overall         |\n|:---------------------------------------------------------------------|:----------------|:-----------------|:-----------------|:----------------|:----------------|\n| N                                                                    | 3704            | 2476             | 4002             | 2178            | 6180            |\n| Age                                                                  | 44.98 (15.17)   | 43.56 (15.35)    | 41.54 (15.18)    | 51.11 (13.21)   | 44.31 (15.27)   |\n| Sex = Male (%)                                                       | 0 (0.0)         | 2476 (100.0)     | 1705 (42.6)      | 771 (35.4)      | 2476 (40.1)     |\n| BMI                                                                  | 30.15 (6.69)    | 28.78 (5.37)     | 29.42 (6.27)     | 29.72 (5.80)    | 29.50 (6.14)    |\n| Current alcohol drinking (%)                                         | 1401 (37.9)     | 1490 (60.2)      | 1973 (49.3)      | 918 (42.3)      | 2891 (46.8)     |\n| Current smoking (%)                                                  | 596 (16.1)      | 668 (27.1)       | 863 (21.6)       | 401 (18.5)      | 1264 (20.5)     |\n| Physical activity (MET-min/day)                                      | 424.88 (714.71) | 879.70 (1174.88) | 697.66 (1020.41) | 496.61 (880.66) | 639.60 (986.25) |\n| The Alternate Healthy Eating Index (2010)                            | 46.79 (7.42)    | 48.74 (7.47)     | 47.28 (7.52)     | 48.75 (7.36)    | 47.71 (7.50)    |\n| OSA status = OSA (%)b                                                | 260 (7.9)       | 383 (17.4)       | 388 (10.9)       | 255 (13.0)      | 643 (11.7)      |\n| Baseline Diabetes status (ADA) = Yes (%)c                            | 863 (23.3)      | 579 (23.4)       | 803 (20.1)       | 639 (29.4)      | 1442 (23.3)     |\n| Baseline Hypertension status = Yes (%)d                              | 1357 (36.6)     | 865 (34.9)       | 1261 (31.5)      | 961 (44.1)      | 2222 (36.0)     |\n| Sleep Duration (hours)                                               | 8.04 (1.49)     | 7.90 (1.42)      | 7.97 (1.45)      | 7.98 (1.49)     | 7.98 (1.46)     |\n| Women’s Health Initiative Insomnia Rating Scale (WHIIRS) total score | 7.64 (5.58)     | 6.16 (5.13)      | 6.78 (5.37)      | 7.34 (5.54)     | 6.95 (5.42)     |\n| Epworth Sleepiness Scale (ESS) total score                           | 5.44 (4.71)     | 5.87 (4.87)      | 5.62 (4.71)      | 5.70 (4.99)     | 5.64 (4.79)     |"
+      },
+      {
+        "table_index": 2,
+        "page": 8,
+        "caption": "Table 2: Statistically significant metabolite associations by sleep phenotype.",
+        "row_count": 40,
+        "column_count": 5,
+        "columns": [
+          "Sleep phenotype",
+          "Number of statistically significant associations",
+          "Percentage of statistically significant associations (%)",
+          "Sleep phenotype domain",
+          "Sleep phenotype dichotomised or continuous"
+        ],
+        "rows": [
+          {
+            "Sleep phenotype": "Weekday long sleep",
+            "Number of statistically significant associations": "2",
+            "Percentage of statistically significant associations (%)": "0.26",
+            "Sleep phenotype domain": "Duration",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Weekday short sleep",
+            "Number of statistically significant associations": "0",
+            "Percentage of statistically significant associations (%)": "0",
+            "Sleep phenotype domain": "Duration",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Sleep duration",
+            "Number of statistically significant associations": "63",
+            "Percentage of statistically significant associations (%)": "8.2",
+            "Sleep phenotype domain": "Duration",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekday sleep duration",
+            "Number of statistically significant associations": "68",
+            "Percentage of statistically significant associations (%)": "8.85",
+            "Sleep phenotype domain": "Duration",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekend sleep duration",
+            "Number of statistically significant associations": "0",
+            "Percentage of statistically significant associations (%)": "0",
+            "Sleep phenotype domain": "Duration",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "ESS",
+            "Number of statistically significant associations": "40",
+            "Percentage of statistically significant associations (%)": "5.21",
+            "Sleep phenotype domain": "EDS",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "ESS>10",
+            "Number of statistically significant associations": "9",
+            "Percentage of statistically significant associations (%)": "1.17",
+            "Sleep phenotype domain": "EDS",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Min HR during sleep",
+            "Number of statistically significant associations": "219",
+            "Percentage of statistically significant associations (%)": "28.52",
+            "Sleep phenotype domain": "HR",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Max HR during sleep",
+            "Number of statistically significant associations": "135",
+            "Percentage of statistically significant associations (%)": "17.58",
+            "Sleep phenotype domain": "HR",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Avg HR during sleep",
+            "Number of statistically significant associations": "307",
+            "Percentage of statistically significant associations (%)": "39.97",
+            "Sleep phenotype domain": "HR",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Std HR during sleep",
+            "Number of statistically significant associations": "2",
+            "Percentage of statistically significant associations (%)": "0.26",
+            "Sleep phenotype domain": "HR",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Difficulty back to sleep",
+            "Number of statistically significant associations": "0",
+            "Percentage of statistically significant associations (%)": "0",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Early wake",
+            "Number of statistically significant associations": "14",
+            "Percentage of statistically significant associations (%)": "1.82",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Difficulty fall asleep",
+            "Number of statistically significant associations": "14",
+            "Percentage of statistically significant associations (%)": "1.82",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Frequent wake",
+            "Number of statistically significant associations": "0",
+            "Percentage of statistically significant associations (%)": "0",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Sleep pill",
+            "Number of statistically significant associations": "74",
+            "Percentage of statistically significant associations (%)": "9.64",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Restless sleep",
+            "Number of statistically significant associations": "7",
+            "Percentage of statistically significant associations (%)": "0.91",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "WHIIRS",
+            "Number of statistically significant associations": "25",
+            "Percentage of statistically significant associations (%)": "3.26",
+            "Sleep phenotype domain": "Insomnia",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Avg event duration",
+            "Number of statistically significant associations": "0",
+            "Percentage of statistically significant associations (%)": "0",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Hypoxic burden",
+            "Number of statistically significant associations": "6",
+            "Percentage of statistically significant associations (%)": "0.78",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "per90",
+            "Number of statistically significant associations": "3",
+            "Percentage of statistically significant associations (%)": "0.39",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "rei0",
+            "Number of statistically significant associations": "15",
+            "Percentage of statistically significant associations (%)": "1.95",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "rei0 > 15",
+            "Number of statistically significant associations": "3",
+            "Percentage of statistically significant associations (%)": "0.39",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "rei0 > 5",
+            "Number of statistically significant associations": "7",
+            "Percentage of statistically significant associations (%)": "0.91",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Total event count",
+            "Number of statistically significant associations": "12",
+            "Percentage of statistically significant associations (%)": "1.56",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Total event duration",
+            "Number of statistically significant associations": "9",
+            "Percentage of statistically significant associations (%)": "1.17",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "rei3",
+            "Number of statistically significant associations": "60",
+            "Percentage of statistically significant associations (%)": "7.81",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "rei3 > 15",
+            "Number of statistically significant associations": "11",
+            "Percentage of statistically significant associations (%)": "1.43",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "rei3 > 5",
+            "Number of statistically significant associations": "32",
+            "Percentage of statistically significant associations (%)": "4.17",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Min o2",
+            "Number of statistically significant associations": "27",
+            "Percentage of statistically significant associations (%)": "3.52",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Avg o2",
+            "Number of statistically significant associations": "25",
+            "Percentage of statistically significant associations (%)": "3.26",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Perlt90",
+            "Number of statistically significant associations": "2",
+            "Percentage of statistically significant associations (%)": "0.26",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Snore",
+            "Number of statistically significant associations": "4",
+            "Percentage of statistically significant associations (%)": "0.52",
+            "Sleep phenotype domain": "SDB",
+            "Sleep phenotype dichotomised or continuous": "Dichotomised"
+          },
+          {
+            "Sleep phenotype": "Social jetlag",
+            "Number of statistically significant associations": "0",
+            "Percentage of statistically significant associations (%)": "0",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekday bed time",
+            "Number of statistically significant associations": "132",
+            "Percentage of statistically significant associations (%)": "17.19",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekday midpoint time",
+            "Number of statistically significant associations": "135",
+            "Percentage of statistically significant associations (%)": "17.58",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekday wake time",
+            "Number of statistically significant associations": "98",
+            "Percentage of statistically significant associations (%)": "12.76",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekend bed time",
+            "Number of statistically significant associations": "46",
+            "Percentage of statistically significant associations (%)": "5.99",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekend midpoint time",
+            "Number of statistically significant associations": "47",
+            "Percentage of statistically significant associations (%)": "6.12",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          },
+          {
+            "Sleep phenotype": "Weekend wake time",
+            "Number of statistically significant associations": "18",
+            "Percentage of statistically significant associations (%)": "2.34",
+            "Sleep phenotype domain": "Timing",
+            "Sleep phenotype dichotomised or continuous": "Continuous"
+          }
+        ],
+        "markdown": "| Sleep phenotype          |   Number of statistically significant associations |   Percentage of statistically significant associations (%) | Sleep phenotype domain   | Sleep phenotype dichotomised or continuous   |\n|:-------------------------|---------------------------------------------------:|-----------------------------------------------------------:|:-------------------------|:---------------------------------------------|\n| Weekday long sleep       |                                                  2 |                                                       0.26 | Duration                 | Dichotomised                                 |\n| Weekday short sleep      |                                                  0 |                                                       0    | Duration                 | Dichotomised                                 |\n| Sleep duration           |                                                 63 |                                                       8.2  | Duration                 | Continuous                                   |\n| Weekday sleep duration   |                                                 68 |                                                       8.85 | Duration                 | Continuous                                   |\n| Weekend sleep duration   |                                                  0 |                                                       0    | Duration                 | Continuous                                   |\n| ESS                      |                                                 40 |                                                       5.21 | EDS                      | Continuous                                   |\n| ESS>10                   |                                                  9 |                                                       1.17 | EDS                      | Dichotomised                                 |\n| Min HR during sleep      |                                                219 |                                                      28.52 | HR                       | Continuous                                   |\n| Max HR during sleep      |                                                135 |                                                      17.58 | HR                       | Continuous                                   |\n| Avg HR during sleep      |                                                307 |                                                      39.97 | HR                       | Continuous                                   |\n| Std HR during sleep      |                                                  2 |                                                       0.26 | HR                       | Continuous                                   |\n| Difficulty back to sleep |                                                  0 |                                                       0    | Insomnia                 | Dichotomised                                 |\n| Early wake               |                                                 14 |                                                       1.82 | Insomnia                 | Dichotomised                                 |\n| Difficulty fall asleep   |                                                 14 |                                                       1.82 | Insomnia                 | Dichotomised                                 |\n| Frequent wake            |                                                  0 |                                                       0    | Insomnia                 | Dichotomised                                 |\n| Sleep pill               |                                                 74 |                                                       9.64 | Insomnia                 | Dichotomised                                 |\n| Restless sleep           |                                                  7 |                                                       0.91 | Insomnia                 | Dichotomised                                 |\n| WHIIRS                   |                                                 25 |                                                       3.26 | Insomnia                 | Continuous                                   |\n| Avg event duration       |                                                  0 |                                                       0    | SDB                      | Continuous                                   |\n| Hypoxic burden           |                                                  6 |                                                       0.78 | SDB                      | Continuous                                   |\n| per90                    |                                                  3 |                                                       0.39 | SDB                      | Dichotomised                                 |\n| rei0                     |                                                 15 |                                                       1.95 | SDB                      | Continuous                                   |\n| rei0 > 15                |                                                  3 |                                                       0.39 | SDB                      | Dichotomised                                 |\n| rei0 > 5                 |                                                  7 |                                                       0.91 | SDB                      | Dichotomised                                 |\n| Total event count        |                                                 12 |                                                       1.56 | SDB                      | Continuous                                   |\n| Total event duration     |                                                  9 |                                                       1.17 | SDB                      | Continuous                                   |\n| rei3                     |                                                 60 |                                                       7.81 | SDB                      | Continuous                                   |\n| rei3 > 15                |                                                 11 |                                                       1.43 | SDB                      | Dichotomised                                 |\n| rei3 > 5                 |                                                 32 |                                                       4.17 | SDB                      | Dichotomised                                 |\n| Min o2                   |                                                 27 |                                                       3.52 | SDB                      | Continuous                                   |\n| Avg o2                   |                                                 25 |                                                       3.26 | SDB                      | Continuous                                   |\n| Perlt90                  |                                                  2 |                                                       0.26 | SDB                      | Continuous                                   |\n| Snore                    |                                                  4 |                                                       0.52 | SDB                      | Dichotomised                                 |\n| Social jetlag            |                                                  0 |                                                       0    | Timing                   | Continuous                                   |\n| Weekday bed time         |                                                132 |                                                      17.19 | Timing                   | Continuous                                   |\n| Weekday midpoint time    |                                                135 |                                                      17.58 | Timing                   | Continuous                                   |\n| Weekday wake time        |                                                 98 |                                                      12.76 | Timing                   | Continuous                                   |\n| Weekend bed time         |                                                 46 |                                                       5.99 | Timing                   | Continuous                                   |\n| Weekend midpoint time    |                                                 47 |                                                       6.12 | Timing                   | Continuous                                   |\n| Weekend wake time        |                                                 18 |                                                       2.34 | Timing                   | Continuous                                   |"
+      },
+      {
+        "table_index": 3,
+        "page": 15,
+        "caption": "Table 3: Top sleep-connected metabolites and their relevant previously reported associations.",
+        "row_count": 32,
+        "column_count": 4,
+        "columns": [
+          "Metabolite",
+          "Super pathway",
+          "Sub pathway",
+          "Prior publications"
+        ],
+        "rows": [
+          {
+            "Metabolite": "Glycine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Glycine, Serine and Threonine Metabolism",
+            "Prior publications": "Sleep deprivation,44 OSA45"
+          },
+          {
+            "Metabolite": "N-acetyl glycine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Glycine, Serine and Threonine Metabolism",
+            "Prior publications": "Sleep restriction46"
+          },
+          {
+            "Metabolite": "N-lactoyl isoleucine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Leucine, Isoleucine and Valine Metabolism",
+            "Prior publications": "Early onset of T2D,47 mitochondrial disease48"
+          },
+          {
+            "Metabolite": "N-lactoyl leucine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Leucine, Isoleucine and Valine Metabolism",
+            "Prior publications": "Diabetic retinopathy,49 mitochondrial disease48"
+          },
+          {
+            "Metabolite": "N-lactoyl valine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Leucine, Isoleucine and Valine Metabolism",
+            "Prior publications": "Early onset of T2D,47 mitochondrial disease48"
+          },
+          {
+            "Metabolite": "3-methyl-2-oxovalerate",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Leucine, Isoleucine and Valine Metabolism",
+            "Prior publications": "Impaired fasting glucose50"
+          },
+          {
+            "Metabolite": "Isoleucine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Leucine, Isoleucine and Valine Metabolism",
+            "Prior publications": "Sleep disturbances, circadian rhythms, DM, CVD, obesity51"
+          },
+          {
+            "Metabolite": "N-lactoyl phenylalanine",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Phenylalanine Metabolism",
+            "Prior publications": "Metformin, body weight and food intake,37,52 mitochondrial disease48"
+          },
+          {
+            "Metabolite": "Indole propionate",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Tryptophan Metabolism",
+            "Prior publications": "T2D53,54"
+          },
+          {
+            "Metabolite": "Vanillyl mandelate (VMA)",
+            "Super pathway": "Amino Acid",
+            "Sub pathway": "Tyrosine Metabolism",
+            "Prior publications": "Sleep deprivation55"
+          },
+          {
+            "Metabolite": "1-methylnicotinamide",
+            "Super pathway": "Cofactors and Vitamins",
+            "Sub pathway": "Nicotinate and Nicotinamide Metabolism",
+            "Prior publications": "Sleep restriction56"
+          },
+          {
+            "Metabolite": "N1-Methyl-2-pyridone-5-carboxamide",
+            "Super pathway": "Cofactors and Vitamins",
+            "Sub pathway": "Nicotinate and Nicotinamide Metabolism",
+            "Prior publications": "Sleep restriction56"
+          },
+          {
+            "Metabolite": "Beta-cryptoxanthin",
+            "Super pathway": "Cofactors and Vitamins",
+            "Sub pathway": "Vitamin A Metabolism",
+            "Prior publications": "Sleep duration,57 sleepiness and sleep disturbance58 cognitive function59"
+          },
+          {
+            "Metabolite": "Deoxycarnitine",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Carnitine Metabolism",
+            "Prior publications": "Cognitive impairment and dementia60"
+          },
+          {
+            "Metabolite": "Cortisol",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Corticosteroids",
+            "Prior publications": "Night time awakenings,61 CPAP treatment62"
+          },
+          {
+            "Metabolite": "Linoleoyl-linoleoyl-glycerol (18:2/18:2) [1]*",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Diacylglycerol",
+            "Prior publications": "SDB63"
+          },
+          {
+            "Metabolite": "Hexanoyl glutamine",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Fatty Acid Metabolism (Acyl Glutamine)",
+            "Prior publications": "chronic fatigue syndrome64"
+          },
+          {
+            "Metabolite": "Hexadecanedioate (C16-DC)",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Fatty Acid, Dicarboxylate",
+            "Prior publications": "Blood pressure regulation,65 neurodegenerative diseases66"
+          },
+          {
+            "Metabolite": "1-oleoyl-GPE (18:1)",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Lysophospholipid",
+            "Prior publications": "SDB63"
+          },
+          {
+            "Metabolite": "1-(1-enyl-palmitoyl)-GPC (P-16:0)*",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Lysoplasmalogen",
+            "Prior publications": "SDB63"
+          },
+          {
+            "Metabolite": "1-palmitoyl-2-linoleoyl-GPE (16:0/18:2)",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Phosphatidylethanolamine (PE)",
+            "Prior publications": "Infant sepsis67"
+          },
+          {
+            "Metabolite": "1-palmitoyl-2-oleoyl-GPE (16:0/18:1)",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Phosphatidylethanolamine (PE)",
+            "Prior publications": "Blood pressure68"
+          },
+          {
+            "Metabolite": "1-stearoyl-2-linoleoyl-GPE (18:0/18:2)*",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Phosphatidylethanolamine (PE)",
+            "Prior publications": ""
+          },
+          {
+            "Metabolite": "1-stearoyl-2-oleoyl-GPE (18:0/18:1)",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Phosphatidylethanolamine (PE)",
+            "Prior publications": "OSA24"
+          },
+          {
+            "Metabolite": "Pregnenolone sulfate",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Pregnenolone Steroids",
+            "Prior publications": "SDB,63 REM sleep69"
+          },
+          {
+            "Metabolite": "Glycochenodeoxycholate",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Primary Bile Acid Metabolism",
+            "Prior publications": "Poor sleep quality70"
+          },
+          {
+            "Metabolite": "Glycochenodeoxycholate 3-sulfate",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Primary Bile Acid Metabolism",
+            "Prior publications": "OSA29"
+          },
+          {
+            "Metabolite": "Taurochenodeoxycholate",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Primary Bile Acid Metabolism",
+            "Prior publications": "OSA,26 sleep midpoint27"
+          },
+          {
+            "Metabolite": "Glycoursodeoxycholate",
+            "Super pathway": "Lipid",
+            "Sub pathway": "Secondary Bile Acid Metabolism",
+            "Prior publications": "Bed time71"
+          },
+          {
+            "Metabolite": "Gamma-glutamyl isoleucine*",
+            "Super pathway": "Peptide",
+            "Sub pathway": "Gamma-glutamyl Amino Acid",
+            "Prior publications": "Sleep midpoint,27 wake time and sleep midpoint72"
+          },
+          {
+            "Metabolite": "Gamma-glutamyl glycine",
+            "Super pathway": "Peptide",
+            "Sub pathway": "Gamma-glutamyl Amino Acid",
+            "Prior publications": "Myocardial infarction73"
+          },
+          {
+            "Metabolite": "Mannonate*",
+            "Super pathway": "Xenobiotics",
+            "Sub pathway": "Food Component/Plant",
+            "Prior publications": "Undernutrition74"
+          }
+        ],
+        "markdown": "| Metabolite                                    | Super pathway          | Sub pathway                               | Prior publications                                                        |\n|:----------------------------------------------|:-----------------------|:------------------------------------------|:--------------------------------------------------------------------------|\n| Glycine                                       | Amino Acid             | Glycine, Serine and Threonine Metabolism  | Sleep deprivation,44 OSA45                                                |\n| N-acetyl glycine                              | Amino Acid             | Glycine, Serine and Threonine Metabolism  | Sleep restriction46                                                       |\n| N-lactoyl isoleucine                          | Amino Acid             | Leucine, Isoleucine and Valine Metabolism | Early onset of T2D,47 mitochondrial disease48                             |\n| N-lactoyl leucine                             | Amino Acid             | Leucine, Isoleucine and Valine Metabolism | Diabetic retinopathy,49 mitochondrial disease48                           |\n| N-lactoyl valine                              | Amino Acid             | Leucine, Isoleucine and Valine Metabolism | Early onset of T2D,47 mitochondrial disease48                             |\n| 3-methyl-2-oxovalerate                        | Amino Acid             | Leucine, Isoleucine and Valine Metabolism | Impaired fasting glucose50                                                |\n| Isoleucine                                    | Amino Acid             | Leucine, Isoleucine and Valine Metabolism | Sleep disturbances, circadian rhythms, DM, CVD, obesity51                 |\n| N-lactoyl phenylalanine                       | Amino Acid             | Phenylalanine Metabolism                  | Metformin, body weight and food intake,37,52 mitochondrial disease48      |\n| Indole propionate                             | Amino Acid             | Tryptophan Metabolism                     | T2D53,54                                                                  |\n| Vanillyl mandelate (VMA)                      | Amino Acid             | Tyrosine Metabolism                       | Sleep deprivation55                                                       |\n| 1-methylnicotinamide                          | Cofactors and Vitamins | Nicotinate and Nicotinamide Metabolism    | Sleep restriction56                                                       |\n| N1-Methyl-2-pyridone-5-carboxamide            | Cofactors and Vitamins | Nicotinate and Nicotinamide Metabolism    | Sleep restriction56                                                       |\n| Beta-cryptoxanthin                            | Cofactors and Vitamins | Vitamin A Metabolism                      | Sleep duration,57 sleepiness and sleep disturbance58 cognitive function59 |\n| Deoxycarnitine                                | Lipid                  | Carnitine Metabolism                      | Cognitive impairment and dementia60                                       |\n| Cortisol                                      | Lipid                  | Corticosteroids                           | Night time awakenings,61 CPAP treatment62                                 |\n| Linoleoyl-linoleoyl-glycerol (18:2/18:2) [1]* | Lipid                  | Diacylglycerol                            | SDB63                                                                     |\n| Hexanoyl glutamine                            | Lipid                  | Fatty Acid Metabolism (Acyl Glutamine)    | chronic fatigue syndrome64                                                |\n| Hexadecanedioate (C16-DC)                     | Lipid                  | Fatty Acid, Dicarboxylate                 | Blood pressure regulation,65 neurodegenerative diseases66                 |\n| 1-oleoyl-GPE (18:1)                           | Lipid                  | Lysophospholipid                          | SDB63                                                                     |\n| 1-(1-enyl-palmitoyl)-GPC (P-16:0)*            | Lipid                  | Lysoplasmalogen                           | SDB63                                                                     |\n| 1-palmitoyl-2-linoleoyl-GPE (16:0/18:2)       | Lipid                  | Phosphatidylethanolamine (PE)             | Infant sepsis67                                                           |\n| 1-palmitoyl-2-oleoyl-GPE (16:0/18:1)          | Lipid                  | Phosphatidylethanolamine (PE)             | Blood pressure68                                                          |\n| 1-stearoyl-2-linoleoyl-GPE (18:0/18:2)*       | Lipid                  | Phosphatidylethanolamine (PE)             |                                                                           |\n| 1-stearoyl-2-oleoyl-GPE (18:0/18:1)           | Lipid                  | Phosphatidylethanolamine (PE)             | OSA24                                                                     |\n| Pregnenolone sulfate                          | Lipid                  | Pregnenolone Steroids                     | SDB,63 REM sleep69                                                        |\n| Glycochenodeoxycholate                        | Lipid                  | Primary Bile Acid Metabolism              | Poor sleep quality70                                                      |\n| Glycochenodeoxycholate 3-sulfate              | Lipid                  | Primary Bile Acid Metabolism              | OSA29                                                                     |\n| Taurochenodeoxycholate                        | Lipid                  | Primary Bile Acid Metabolism              | OSA,26 sleep midpoint27                                                   |\n| Glycoursodeoxycholate                         | Lipid                  | Secondary Bile Acid Metabolism            | Bed time71                                                                |\n| Gamma-glutamyl isoleucine*                    | Peptide                | Gamma-glutamyl Amino Acid                 | Sleep midpoint,27 wake time and sleep midpoint72                          |\n| Gamma-glutamyl glycine                        | Peptide                | Gamma-glutamyl Amino Acid                 | Myocardial infarction73                                                   |\n| Mannonate*                                    | Xenobiotics            | Food Component/Plant                      | Undernutrition74                                                          |"
+      }
+    ]
+  }
+}

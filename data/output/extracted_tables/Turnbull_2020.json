@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "paper_id": "Turnbull_2020",
+    "title": "Transcriptomics Identify a Unique Intermittent Hypoxia-mediated Profile in Obstructive Sleep Apnea",
+    "authors": "Chris D. Turnbull, Lennard Y. W. Lee, Thomas Starkey, Dushendree Sen, John Stradling, Nayia Petousi",
+    "year": 2020,
+    "doi": "10.1164/rccm.201904-0832LE",
+    "page_count": 4
+  },
+  "extraction": {
+    "paper_id": "Turnbull_2020",
+    "source_file": "Turnbull_2020.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 2,
+        "caption": "Figure 1. Bar chart showing the 25 genes that were significantly upregulated after continuous positive airway pressure (CPAP) withdrawal onto supplemental air (sham) compared with baseline. Blue bars represent the log fold change for CPAP withdrawal onto air; yellow bars represent the log fold change for the same genes with CPAP withdrawal onto supplemental oxygen. The log fold changes and adjusted P values are shown on the right of this figure. LogFC = log fold change to the base 2; P adj = P value after adjustment for false discoveries.",
+        "row_count": 25,
+        "column_count": 5,
+        "columns": [
+          "Gene name",
+          "Supplemental air :: Log FC",
+          "Supplemental air :: P adj",
+          "Supplemental oxygen :: Log FC",
+          "Supplemental oxygen :: P adj"
+        ],
+        "rows": [
+          {
+            "Gene name": "TRAFD1",
+            "Supplemental air :: Log FC": "0.77",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "–0.05",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "MBD6",
+            "Supplemental air :: Log FC": "0.74",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.08",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "PPP4C",
+            "Supplemental air :: Log FC": "0.93",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "–0.07",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "SNX11",
+            "Supplemental air :: Log FC": "0.52",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.10",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "COX17",
+            "Supplemental air :: Log FC": "0.82",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.11",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "ATP1A1",
+            "Supplemental air :: Log FC": "0.59",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.16",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "SEC61G",
+            "Supplemental air :: Log FC": "0.860",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.22",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "SPINT2",
+            "Supplemental air :: Log FC": "0.80",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.02",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "KLHL22",
+            "Supplemental air :: Log FC": "0.60",
+            "Supplemental air :: P adj": "0.03",
+            "Supplemental oxygen :: Log FC": "0.09",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "C7ORF55-LUC7L2",
+            "Supplemental air :: Log FC": "0.63",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.23",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "CMTM6",
+            "Supplemental air :: Log FC": "0.78",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.11",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "PXK",
+            "Supplemental air :: Log FC": "0.56",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.07",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "ZFAND3",
+            "Supplemental air :: Log FC": "0.78",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.10",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "ABRACL",
+            "Supplemental air :: Log FC": "0.64",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.24",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "JHDM1D",
+            "Supplemental air :: Log FC": "0.70",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.10",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "PATL1",
+            "Supplemental air :: Log FC": "0.640",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.10",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "HSPA8",
+            "Supplemental air :: Log FC": "0.52",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "–0.02",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "CTDSP2",
+            "Supplemental air :: Log FC": "0.63",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.24",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "SRSF1",
+            "Supplemental air :: Log FC": "0.68",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.17",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "IMPA2",
+            "Supplemental air :: Log FC": "0.71",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.22",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "ITGAX",
+            "Supplemental air :: Log FC": "0.38",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.04",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "TWF2",
+            "Supplemental air :: Log FC": "0.65",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.13",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "LPCAT1",
+            "Supplemental air :: Log FC": "0.42",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.08",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "HSPA1A",
+            "Supplemental air :: Log FC": "0.78",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.12",
+            "Supplemental oxygen :: P adj": "0.98"
+          },
+          {
+            "Gene name": "STX16",
+            "Supplemental air :: Log FC": "0.59",
+            "Supplemental air :: P adj": "0.04",
+            "Supplemental oxygen :: Log FC": "0.10",
+            "Supplemental oxygen :: P adj": "0.98"
+          }
+        ],
+        "markdown": "| Gene name      |   Supplemental air :: Log FC |   Supplemental air :: P adj | Supplemental oxygen :: Log FC   |   Supplemental oxygen :: P adj |\n|:---------------|-----------------------------:|----------------------------:|:--------------------------------|-------------------------------:|\n| TRAFD1         |                         0.77 |                        0.03 | –0.05                           |                           0.98 |\n| MBD6           |                         0.74 |                        0.03 | 0.08                            |                           0.98 |\n| PPP4C          |                         0.93 |                        0.03 | –0.07                           |                           0.98 |\n| SNX11          |                         0.52 |                        0.03 | 0.10                            |                           0.98 |\n| COX17          |                         0.82 |                        0.03 | 0.11                            |                           0.98 |\n| ATP1A1         |                         0.59 |                        0.03 | 0.16                            |                           0.98 |\n| SEC61G         |                         0.86 |                        0.03 | 0.22                            |                           0.98 |\n| SPINT2         |                         0.8  |                        0.03 | 0.02                            |                           0.98 |\n| KLHL22         |                         0.6  |                        0.03 | 0.09                            |                           0.98 |\n| C7ORF55-LUC7L2 |                         0.63 |                        0.04 | 0.23                            |                           0.98 |\n| CMTM6          |                         0.78 |                        0.04 | 0.11                            |                           0.98 |\n| PXK            |                         0.56 |                        0.04 | 0.07                            |                           0.98 |\n| ZFAND3         |                         0.78 |                        0.04 | 0.10                            |                           0.98 |\n| ABRACL         |                         0.64 |                        0.04 | 0.24                            |                           0.98 |\n| JHDM1D         |                         0.7  |                        0.04 | 0.10                            |                           0.98 |\n| PATL1          |                         0.64 |                        0.04 | 0.10                            |                           0.98 |\n| HSPA8          |                         0.52 |                        0.04 | –0.02                           |                           0.98 |\n| CTDSP2         |                         0.63 |                        0.04 | 0.24                            |                           0.98 |\n| SRSF1          |                         0.68 |                        0.04 | 0.17                            |                           0.98 |\n| IMPA2          |                         0.71 |                        0.04 | 0.22                            |                           0.98 |\n| ITGAX          |                         0.38 |                        0.04 | 0.04                            |                           0.98 |\n| TWF2           |                         0.65 |                        0.04 | 0.13                            |                           0.98 |\n| LPCAT1         |                         0.42 |                        0.04 | 0.08                            |                           0.98 |\n| HSPA1A         |                         0.78 |                        0.04 | 0.12                            |                           0.98 |\n| STX16          |                         0.59 |                        0.04 | 0.10                            |                           0.98 |",
+        "mode": "WORD_GRID_RECONSTRUCTED"
+      }
+    ]
+  }
+}

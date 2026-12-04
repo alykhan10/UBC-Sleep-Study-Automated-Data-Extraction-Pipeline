@@ -1,0 +1,347 @@
+{
+  "metadata": {
+    "paper_id": "Jurado-Gamez_2011",
+    "title": "Serum proteomic changes in adults with obstructive sleep apnoea",
+    "authors": "Bernabe Jurado‐Gamez, Jose Luis Gomez‐Chaparro, Maria Muñoz‐Calero, Antonio Serna Sanz, Luis Muñoz‐Cabrera, Juan Lopez‐Barea, David Gozal",
+    "year": 2011,
+    "doi": "10.1111/j.1365-2869.2011.00955.x",
+    "page_count": 8
+  },
+  "extraction": {
+    "paper_id": "Jurado-Gamez_2011",
+    "source_file": "Jurado-Gamez_2011.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1 General characteristics and respiratory variables in subjects with and without OSA",
+        "row_count": 9,
+        "column_count": 5,
+        "columns": [
+          "Variable",
+          "Non-OSA",
+          "Mild OSA",
+          "Moderate OSA",
+          "Severe"
+        ],
+        "rows": [
+          {
+            "Variable :: Age (years) :: Non-OSA": "45 (37–55)",
+            "Variable :: Age (years) :: Mild OSA": "44 (36–54)",
+            "Variable :: Age (years) :: Moderate OSA": "45 (36–59)",
+            "Variable :: Age (years) :: Severe": "45 (35–59)"
+          },
+          {
+            "Variable :: BMI (kg m-2) :: Non-OSA": "30 (29–31)",
+            "Variable :: BMI (kg m-2) :: Mild OSA": "30 (28–32)",
+            "Variable :: BMI (kg m-2) :: Moderate OSA": "30 (28–33)",
+            "Variable :: BMI (kg m-2) :: Severe": "31 (29–32)"
+          },
+          {
+            "Variable :: Awake SpO2 (%) :: Non-OSA": "97 (94–97)",
+            "Variable :: Awake SpO2 (%) :: Mild OSA": "96 (95–97)",
+            "Variable :: Awake SpO2 (%) :: Moderate OSA": "96 (95–97)",
+            "Variable :: Awake SpO2 (%) :: Severe": "95 (94–96)"
+          },
+          {
+            "Variable :: EDS (score) :: Non-OSA": "6 (4–11)",
+            "Variable :: EDS (score) :: Mild OSA": "13 (10–14)",
+            "Variable :: EDS (score) :: Moderate OSA": "14 (12–16)",
+            "Variable :: EDS (score) :: Severe": "14 (11–15)"
+          },
+          {
+            "Variable :: AHI (number h-1 of sleep) :: Non-OSA": "3 (2–4)",
+            "Variable :: AHI (number h-1 of sleep) :: Mild OSA": "12 (10–13)",
+            "Variable :: AHI (number h-1 of sleep) :: Moderate OSA": "25 (19–27)",
+            "Variable :: AHI (number h-1 of sleep) :: Severe": "38 (33–52)"
+          },
+          {
+            "Variable :: ODI (number h-1 of sleep) :: Non-OSA": "6 (4–9)",
+            "Variable :: ODI (number h-1 of sleep) :: Mild OSA": "12 (9–13)",
+            "Variable :: ODI (number h-1 of sleep) :: Moderate OSA": "23 (19–29)",
+            "Variable :: ODI (number h-1 of sleep) :: Severe": "36 (27–41)"
+          },
+          {
+            "Variable :: T90 (%) :: Non-OSA": "0 (0–0.5)",
+            "Variable :: T90 (%) :: Mild OSA": "1 (0–3)",
+            "Variable :: T90 (%) :: Moderate OSA": "5 (1–12)",
+            "Variable :: T90 (%) :: Severe": "18 (6–24)"
+          },
+          {
+            "Variable :: SpO2 minimum (%) :: Non-OSA": "91 (85–93)",
+            "Variable :: SpO2 minimum (%) :: Mild OSA": "87 (82–90)",
+            "Variable :: SpO2 minimum (%) :: Moderate OSA": "83 (81–85)",
+            "Variable :: SpO2 minimum (%) :: Severe": "76 (71–82)"
+          },
+          {
+            "Variable :: SpO2 mean (%) :: Non-OSA": "95 (94–95)",
+            "Variable :: SpO2 mean (%) :: Mild OSA": "94 (93–96)",
+            "Variable :: SpO2 mean (%) :: Moderate OSA": "94 (92–96)",
+            "Variable :: SpO2 mean (%) :: Severe": "89 (86–93)"
+          }
+        ],
+        "markdown": "| Variable :: Age (years) :: Non-OSA | Variable :: Age (years) :: Mild OSA | Variable :: Age (years) :: Moderate OSA | Variable :: Age (years) :: Severe | Variable :: BMI (kg m-2) :: Non-OSA | Variable :: BMI (kg m-2) :: Mild OSA | Variable :: BMI (kg m-2) :: Moderate OSA | Variable :: BMI (kg m-2) :: Severe | Variable :: Awake SpO2 (%) :: Non-OSA | Variable :: Awake SpO2 (%) :: Mild OSA | Variable :: Awake SpO2 (%) :: Moderate OSA | Variable :: Awake SpO2 (%) :: Severe | Variable :: EDS (score) :: Non-OSA | Variable :: EDS (score) :: Mild OSA | Variable :: EDS (score) :: Moderate OSA | Variable :: EDS (score) :: Severe | Variable :: AHI (number h-1 of sleep) :: Non-OSA | Variable :: AHI (number h-1 of sleep) :: Mild OSA | Variable :: AHI (number h-1 of sleep) :: Moderate OSA | Variable :: AHI (number h-1 of sleep) :: Severe | Variable :: ODI (number h-1 of sleep) :: Non-OSA | Variable :: ODI (number h-1 of sleep) :: Mild OSA | Variable :: ODI (number h-1 of sleep) :: Moderate OSA | Variable :: ODI (number h-1 of sleep) :: Severe | Variable :: T90 (%) :: Non-OSA | Variable :: T90 (%) :: Mild OSA | Variable :: T90 (%) :: Moderate OSA | Variable :: T90 (%) :: Severe | Variable :: SpO2 minimum (%) :: Non-OSA | Variable :: SpO2 minimum (%) :: Mild OSA | Variable :: SpO2 minimum (%) :: Moderate OSA | Variable :: SpO2 minimum (%) :: Severe | Variable :: SpO2 mean (%) :: Non-OSA | Variable :: SpO2 mean (%) :: Mild OSA | Variable :: SpO2 mean (%) :: Moderate OSA | Variable :: SpO2 mean (%) :: Severe |\n|:-----------------------------------|:------------------------------------|:----------------------------------------|:----------------------------------|:------------------------------------|:-------------------------------------|:-----------------------------------------|:-----------------------------------|:--------------------------------------|:---------------------------------------|:-------------------------------------------|:-------------------------------------|:-----------------------------------|:------------------------------------|:----------------------------------------|:----------------------------------|:-------------------------------------------------|:--------------------------------------------------|:------------------------------------------------------|:------------------------------------------------|:-------------------------------------------------|:--------------------------------------------------|:------------------------------------------------------|:------------------------------------------------|:-------------------------------|:--------------------------------|:------------------------------------|:------------------------------|:----------------------------------------|:-----------------------------------------|:---------------------------------------------|:---------------------------------------|:-------------------------------------|:--------------------------------------|:------------------------------------------|:------------------------------------|\n| 45 (37–55) | 44 (36–54) | 45 (36–59) | 45 (35–59) | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | 30 (29–31) | 30 (28–32) | 30 (28–33) | 31 (29–32) | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | 97 (94–97) | 96 (95–97) | 96 (95–97) | 95 (94–96) | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | 6 (4–11) | 13 (10–14) | 14 (12–16) | 14 (11–15) | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | 3 (2–4) | 12 (10–13) | 25 (19–27) | 38 (33–52) | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | 6 (4–9) | 12 (9–13) | 23 (19–29) | 36 (27–41) | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | 0 (0–0.5) | 1 (0–3) | 5 (1–12) | 18 (6–24) | nan | nan | nan | nan | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | 91 (85–93) | 87 (82–90) | 83 (81–85) | 76 (71–82) | nan | nan | nan | nan |\n| nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | nan | 95 (94–95) | 94 (93–96) | 94 (92–96) | 89 (86–93) |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Data are presented as median and interquartile ranges. AHI, sum of apnoeas and hypopnoeas per hour of sleep; BMI, body mass index; EDS, excessive daytime sleepiness (Epworth score); ODI, number of >3% falls in SpO2 per hour of sleep; OSA, obstructive sleep apnoea; T90, percentage of sleep time with SpO2 <90%.",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2 Differentially expressed proteins identified by iTRAQ analysis",
+        "row_count": 11,
+        "column_count": 5,
+        "columns": [
+          "Underexpressed proteins :: Accession",
+          "Protein name",
+          "Ratio 115:114",
+          "Ratio 116:114",
+          "Ratio 117:114"
+        ],
+        "rows": [
+          {
+            "Underexpressed proteins :: Accession": "gi|18201911",
+            "Protein name": "Vitronectin",
+            "Ratio 115:114": "0,827021599",
+            "Ratio 116:114": "0,887346983",
+            "Ratio 117:114": "1,072063327"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|42740907",
+            "Protein name": "Clusterin isoform 2",
+            "Ratio 115:114": "0,911080837",
+            "Ratio 116:114": "0,922169685",
+            "Ratio 117:114": "1,021561146"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|4502151",
+            "Protein name": "Apolipoprotein A-IV",
+            "Ratio 115:114": "0,958735764",
+            "Ratio 116:114": "1,006440878",
+            "Ratio 117:114": "0,918181658"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|37682619",
+            "Protein name": "Antithrombin",
+            "Ratio 115:114": "0,945259213",
+            "Ratio 116:114": "0,745020986",
+            "Ratio 117:114": "0,977140963"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|178851",
+            "Protein name": "Pre-apolipoprotein E",
+            "Ratio 115:114": "0,869432867",
+            "Ratio 116:114": "0,853435338",
+            "Ratio 117:114": "1,044574261"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|29565",
+            "Protein name": "Complement component 4-binding alpha",
+            "Ratio 115:114": "0,830334127",
+            "Ratio 116:114": "0,865939975",
+            "Ratio 117:114": "0,88346076"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|40317626",
+            "Protein name": "Thrombospondin 1",
+            "Ratio 115:114": "0,828046322",
+            "Ratio 116:114": "0,645267487",
+            "Ratio 117:114": "0,793540895"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|7441759",
+            "Protein name": "Inter-alpha-trypsin inhibitor heavy chain 1- human",
+            "Ratio 115:114": "1,103735209",
+            "Ratio 116:114": "0,834240258",
+            "Ratio 117:114": "0,929137886"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|11935049",
+            "Protein name": "Keratin 1",
+            "Ratio 115:114": "1,120864987",
+            "Ratio 116:114": "0,794225335",
+            "Ratio 117:114": "1,305695176"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|671882",
+            "Protein name": "Apolipoprotein",
+            "Ratio 115:114": "1,047764063",
+            "Ratio 116:114": "0,750667274",
+            "Ratio 117:114": "1,015440226"
+          },
+          {
+            "Underexpressed proteins :: Accession": "gi|51173528",
+            "Protein name": "Carboxypeptidase N precursor",
+            "Ratio 115:114": "0,98466742",
+            "Ratio 116:114": "0,730998039",
+            "Ratio 117:114": "0,875981569"
+          }
+        ],
+        "markdown": "| Underexpressed proteins :: Accession | Protein name | Ratio 115:114 | Ratio 116:114 | Ratio 117:114 |\n|:-------------------------------------|:-------------------------------------------------|:--------------|:--------------|:--------------|\n| gi|18201911 | Vitronectin | 0,827021599 | 0,887346983 | 1,072063327 |\n| gi|42740907 | Clusterin isoform 2 | 0,911080837 | 0,922169685 | 1,021561146 |\n| gi|4502151 | Apolipoprotein A-IV | 0,958735764 | 1,006440878 | 0,918181658 |\n| gi|37682619 | Antithrombin | 0,945259213 | 0,745020986 | 0,977140963 |\n| gi|178851 | Pre-apolipoprotein E | 0,869432867 | 0,853435338 | 1,044574261 |\n| gi|29565 | Complement component 4-binding alpha | 0,830334127 | 0,865939975 | 0,88346076 |\n| gi|40317626 | Thrombospondin 1 | 0,828046322 | 0,645267487 | 0,793540895 |\n| gi|7441759 | Inter-alpha-trypsin inhibitor heavy chain 1- human | 1,103735209 | 0,834240258 | 0,929137886 |\n| gi|11935049 | Keratin 1 | 1,120864987 | 0,794225335 | 1,305695176 |\n| gi|671882 | Apolipoprotein | 1,047764063 | 0,750667274 | 1,015440226 |\n| gi|51173528 | Carboxypeptidase N precursor | 0,98466742 | 0,730998039 | 0,875981569 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "The proteins with lower expression levels that reached statistical significance are shaded (P < 0.05).",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 4,
+        "caption": "Table 3 Differentially expressed proteins identified by iTRAQ analysis",
+        "row_count": 19,
+        "column_count": 5,
+        "columns": [
+          "Overexpressed proteins :: Accession",
+          "Protein name",
+          "Ratio 115:114",
+          "Ratio 116:114",
+          "Ratio 117:114"
+        ],
+        "rows": [
+          {
+            "Overexpressed proteins :: Accession": "gi|40786791",
+            "Protein name": "Complement component 3",
+            "Ratio 115:114": "1,19925952",
+            "Ratio 116:114": "1,108191848",
+            "Ratio 117:114": "1,023941278"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|53791223",
+            "Protein name": "Fibronectin 1",
+            "Ratio 115:114": "1,048223376",
+            "Ratio 116:114": "1,180323243",
+            "Ratio 117:114": "1,223657489"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|28780",
+            "Protein name": "Apo-B100",
+            "Ratio 115:114": "1,002854228",
+            "Ratio 116:114": "1,07080996",
+            "Ratio 117:114": "1,122629642"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|18044959",
+            "Protein name": "IGHM protein",
+            "Ratio 115:114": "1,279788971",
+            "Ratio 116:114": "1,095171094",
+            "Ratio 117:114": "1,373167634"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|68769",
+            "Protein name": "Complement C5 precursor",
+            "Ratio 115:114": "1,126843214",
+            "Ratio 116:114": "1,069560766",
+            "Ratio 117:114": "0,950540662"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|4096840",
+            "Protein name": "Inter-alpha-trypsin inhibitor heavy chain-related protein",
+            "Ratio 115:114": "1,162824392",
+            "Ratio 116:114": "1,046366096",
+            "Ratio 117:114": "1,075670838"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|2258128",
+            "Protein name": "Complement 9",
+            "Ratio 115:114": "1,229129434",
+            "Ratio 116:114": "1,135304809",
+            "Ratio 117:114": "0,988278329"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|56789800",
+            "Protein name": "MGC27165 protein",
+            "Ratio 115:114": "1,072182894",
+            "Ratio 116:114": "1,187851071",
+            "Ratio 117:114": "2,648044109"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|1620909",
+            "Protein name": "Ceruloplasmin",
+            "Ratio 115:114": "1,209343314",
+            "Ratio 116:114": "1,317259073",
+            "Ratio 117:114": "1,026593685"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|72094",
+            "Protein name": "Inter-alpha-trypsin inhibitor heavy chain 2 -human",
+            "Ratio 115:114": "1,129077673",
+            "Ratio 116:114": "0,898295641",
+            "Ratio 117:114": "0,9232409"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|4502163",
+            "Protein name": "Apolipoprotein D",
+            "Ratio 115:114": "1,086831808",
+            "Ratio 116:114": "1,089665771",
+            "Ratio 117:114": "1,140385866"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|68785",
+            "Protein name": "Kininogen, HMW precursor",
+            "Ratio 115:114": "1,32011199",
+            "Ratio 116:114": "0,971800029",
+            "Ratio 117:114": "0,947399497"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|21669561",
+            "Protein name": "Immunoglobulin lambda light chain VLJ region",
+            "Ratio 115:114": "1,349408031",
+            "Ratio 116:114": "0,977015913",
+            "Ratio 117:114": "0,963861048"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|47678677",
+            "Protein name": "Serpind1",
+            "Ratio 115:114": "1,124065638",
+            "Ratio 116:114": "1,16361165",
+            "Ratio 117:114": "0,894296944"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|6855601",
+            "Protein name": "PRO0684",
+            "Ratio 115:114": "1,53289485",
+            "Ratio 116:114": "1,344297409",
+            "Ratio 117:114": "0,94070369"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|16553735",
+            "Protein name": "Unnamed protein product",
+            "Ratio 115:114": "1,200695038",
+            "Ratio 116:114": "1,078227401",
+            "Ratio 117:114": "1,144901276"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|48145933",
+            "Protein name": "Transthyretin",
+            "Ratio 115:114": "1,214789748",
+            "Ratio 116:114": "1,021294832",
+            "Ratio 117:114": "1,017776728"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|6841322",
+            "Protein name": "HSPC336",
+            "Ratio 115:114": "1,243622184",
+            "Ratio 116:114": "0,936877787",
+            "Ratio 117:114": "0,832691729"
+          },
+          {
+            "Overexpressed proteins :: Accession": "gi|56205087",
+            "Protein name": "Filaggrin",
+            "Ratio 115:114": "1,094308615",
+            "Ratio 116:114": "0,922811091",
+            "Ratio 117:114": "0,876723051"
+          }
+        ],
+        "markdown": "| Overexpressed proteins :: Accession | Protein name | Ratio 115:114 | Ratio 116:114 | Ratio 117:114 |\n|:------------------------------------|:--------------------------------------------------------|:--------------|:--------------|:--------------|\n| gi|40786791 | Complement component 3 | 1,19925952 | 1,108191848 | 1,023941278 |\n| gi|53791223 | Fibronectin 1 | 1,048223376 | 1,180323243 | 1,223657489 |\n| gi|28780 | Apo-B100 | 1,002854228 | 1,07080996 | 1,122629642 |\n| gi|18044959 | IGHM protein | 1,279788971 | 1,095171094 | 1,373167634 |\n| gi|68769 | Complement C5 precursor | 1,126843214 | 1,069560766 | 0,950540662 |\n| gi|4096840 | Inter-alpha-trypsin inhibitor heavy chain-related protein | 1,162824392 | 1,046366096 | 1,075670838 |\n| gi|2258128 | Complement 9 | 1,229129434 | 1,135304809 | 0,988278329 |\n| gi|56789800 | MGC27165 protein | 1,072182894 | 1,187851071 | 2,648044109 |\n| gi|1620909 | Ceruloplasmin | 1,209343314 | 1,317259073 | 1,026593685 |\n| gi|72094 | Inter-alpha-trypsin inhibitor heavy chain 2 -human | 1,129077673 | 0,898295641 | 0,9232409 |\n| gi|4502163 | Apolipoprotein D | 1,086831808 | 1,089665771 | 1,140385866 |\n| gi|68785 | Kininogen, HMW precursor | 1,32011199 | 0,971800029 | 0,947399497 |\n| gi|21669561 | Immunoglobulin lambda light chain VLJ region | 1,349408031 | 0,977015913 | 0,963861048 |\n| gi|47678677 | Serpind1 | 1,124065638 | 1,16361165 | 0,894296944 |\n| gi|6855601 | PRO0684 | 1,53289485 | 1,344297409 | 0,94070369 |\n| gi|16553735 | Unnamed protein product | 1,200695038 | 1,078227401 | 1,144901276 |\n| gi|48145933 | Transthyretin | 1,214789748 | 1,021294832 | 1,017776728 |\n| gi|6841322 | HSPC336 | 1,243622184 | 0,936877787 | 0,832691729 |\n| gi|56205087 | Filaggrin | 1,094308615 | 0,922811091 | 0,876723051 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "The proteins with higher expression levels that reached statistical significance are shaded (P < 0.05).",
+        "pages": [
+          4
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1013 @@
+{
+  "metadata": {
+    "paper_id": "PengJ_2019",
+    "title": "Effects of CPAP on the transcriptional signatures in patients with obstructive sleep apnea via coexpression network analysis",
+    "authors": "Juxiang Peng, Jukun Song, Jing Zhou, Xinhai Yin, Jinlin Song",
+    "year": 2019,
+    "doi": "10.1002/jcb.28203",
+    "page_count": 14
+  },
+  "extraction": {
+    "paper_id": "PengJ_2019",
+    "source_file": "PengJ_2019.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 8,
+        "caption": "TABLE 1 The top five Gene Ontology of genes in each module",
+        "row_count": 58,
+        "column_count": 5,
+        "columns": [
+          "Module",
+          "GO term",
+          "Gene :: count",
+          "Gene :: Percentage",
+          "Gene :: P value"
+        ],
+        "rows": [
+          {
+            "Module": "Black module",
+            "GO term": "GO:0006641—triglyceride metabolic process",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.016838",
+            "Gene :: P value": "0.003504"
+          },
+          {
+            "Module": "Black module",
+            "GO term": "GO:0034447—very low‐density lipoprotein particle clearance",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.008419",
+            "Gene :: P value": "0.026035"
+          },
+          {
+            "Module": "Black module",
+            "GO term": "GO:0005977—glycogen metabolic process",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.012628",
+            "Gene :: P value": "0.02648"
+          },
+          {
+            "Module": "Black module",
+            "GO term": "GO:0004616—phosphogluconate dehydrogenase (decarboxylating)",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.008419",
+            "Gene :: P value": "0.026597"
+          },
+          {
+            "Module": "Black module",
+            "GO term": "activity",
+            "Gene :: count": "",
+            "Gene :: Percentage": "",
+            "Gene :: P value": ""
+          },
+          {
+            "Module": "Black module",
+            "GO term": "GO:0042593—glucose homeostasis",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.016838",
+            "Gene :: P value": "0.036994"
+          },
+          {
+            "Module": "Blue module",
+            "GO term": "GO:0000045—autophagosome assembly",
+            "Gene :: count": "8",
+            "Gene :: Percentage": "0.008831",
+            "Gene :: P value": "3.91E−04"
+          },
+          {
+            "Module": "Blue module",
+            "GO term": "GO:0031225—anchored component of membrane",
+            "Gene :: count": "13",
+            "Gene :: Percentage": "0.014351",
+            "Gene :: P value": "4.15E−04"
+          },
+          {
+            "Module": "Blue module",
+            "GO term": "GO:0000422—mitophagy",
+            "Gene :: count": "7",
+            "Gene :: Percentage": "0.007727",
+            "Gene :: P value": "9.98E−04"
+          },
+          {
+            "Module": "Blue module",
+            "GO term": "GO:0035615—clathrin adaptor activity",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.004416",
+            "Gene :: P value": "0.00366"
+          },
+          {
+            "Module": "Blue module",
+            "GO term": "GO:0048333—mesodermal cell differentiation",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.004416",
+            "Gene :: P value": "0.005108"
+          },
+          {
+            "Module": "Brown module",
+            "GO term": "GO:0005149—interleukin‐1 receptor binding",
+            "Gene :: count": "5",
+            "Gene :: Percentage": "0.006932",
+            "Gene :: P value": "2.72E−04"
+          },
+          {
+            "Module": "Brown module",
+            "GO term": "GO:0009822—alkaloid catabolic process",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.004159",
+            "Gene :: P value": "0.002084"
+          },
+          {
+            "Module": "Brown module",
+            "GO term": "GO:0005694—chromosome",
+            "Gene :: count": "9",
+            "Gene :: Percentage": "0.012478",
+            "Gene :: P value": "0.006028"
+          },
+          {
+            "Module": "Brown module",
+            "GO term": "GO:0016339—calcium‐dependent cell‐cell adhesion via plasma",
+            "Gene :: count": "5",
+            "Gene :: Percentage": "0.006932",
+            "Gene :: P value": "0.006113"
+          },
+          {
+            "Module": "Brown module",
+            "GO term": "membrane cell adhesion molecules",
+            "Gene :: count": "",
+            "Gene :: Percentage": "",
+            "Gene :: P value": ""
+          },
+          {
+            "Module": "Brown module",
+            "GO term": "GO:0046688—response to copper ion",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.005546",
+            "Gene :: P value": "0.006717"
+          },
+          {
+            "Module": "Cyan module",
+            "GO term": "GO:0005149—interleukin‐1 receptor binding",
+            "Gene :: count": "5",
+            "Gene :: Percentage": "0.006932",
+            "Gene :: P value": "2.72E−04"
+          },
+          {
+            "Module": "Cyan module",
+            "GO term": "GO:0042127—regulation of cell proliferation",
+            "Gene :: count": "12",
+            "Gene :: Percentage": "0.016638",
+            "Gene :: P value": "0.010821"
+          },
+          {
+            "Module": "Cyan module",
+            "GO term": "GO:0005109—frizzled binding",
+            "Gene :: count": "7",
+            "Gene :: Percentage": "0.068001",
+            "Gene :: P value": "7.87E−09"
+          },
+          {
+            "Module": "Cyan module",
+            "GO term": "GO:1990405—protein antigen binding",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.038858",
+            "Gene :: P value": "7.09E−07"
+          },
+          {
+            "Module": "Cyan module",
+            "GO term": "GO:0030246—carbohydrate binding",
+            "Gene :: count": "9",
+            "Gene :: Percentage": "0.08743",
+            "Gene :: P value": "1.63E−06"
+          },
+          {
+            "Module": "Green module",
+            "GO term": "GO:0004693—cyclin‐dependent protein serine/threonine kinase",
+            "Gene :: count": "7",
+            "Gene :: Percentage": "0.013092",
+            "Gene :: P value": "4.08E−05"
+          },
+          {
+            "Module": "Green module",
+            "GO term": "activity",
+            "Gene :: count": "",
+            "Gene :: Percentage": "",
+            "Gene :: P value": ""
+          },
+          {
+            "Module": "Green module",
+            "GO term": "GO:0000502—proteasome complex",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.011221",
+            "Gene :: P value": "0.006056"
+          },
+          {
+            "Module": "Green module",
+            "GO term": "GO:0005737—cytoplasm",
+            "Gene :: count": "124",
+            "Gene :: Percentage": "0.23191",
+            "Gene :: P value": "0.006231"
+          },
+          {
+            "Module": "Green module",
+            "GO term": "GO:0008565—protein transporter activity",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.011221",
+            "Gene :: P value": "0.012393"
+          },
+          {
+            "Module": "Green module",
+            "GO term": "GO:0002544—chronic inflammatory response",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.005611",
+            "Gene :: P value": "0.013021"
+          },
+          {
+            "Module": "Greenyellow module",
+            "GO term": "GO:0019740—nitrogen utilization",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.031204",
+            "Gene :: P value": "1.07E−06"
+          },
+          {
+            "Module": "Greenyellow module",
+            "GO term": "GO:0008519—ammonium transmembrane transporter activity",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.031204",
+            "Gene :: P value": "3.81E−06"
+          },
+          {
+            "Module": "Greenyellow module",
+            "GO term": "GO:0072488—ammonium transmembrane transport",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.031204",
+            "Gene :: P value": "8.90E−06"
+          },
+          {
+            "Module": "Greenyellow module",
+            "GO term": "GO:0016485—protein processing",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.046806",
+            "Gene :: P value": "2.50E−05"
+          },
+          {
+            "Module": "Greenyellow module",
+            "GO term": "GO:0015695—organic cation transport",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.031204",
+            "Gene :: P value": "4.72E−05"
+          },
+          {
+            "Module": "Magenta module",
+            "GO term": "GO:0005525—GTP binding",
+            "Gene :: count": "9",
+            "Gene :: Percentage": "0.046536",
+            "Gene :: P value": "0.010217"
+          },
+          {
+            "Module": "Magenta module",
+            "GO term": "GO:0008236—serine‐type peptidase activity",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.020683",
+            "Gene :: P value": "0.012926"
+          },
+          {
+            "Module": "Magenta module",
+            "GO term": "GO:0043198—dendritic shaft",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.015512",
+            "Gene :: P value": "0.021781"
+          },
+          {
+            "Module": "Magenta module",
+            "GO term": "GO:0050859—negative regulation of B cell receptor signaling pathway",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.010341",
+            "Gene :: P value": "0.028982"
+          },
+          {
+            "Module": "Magenta module",
+            "GO term": "GO:0005911—cell‐cell junction",
+            "Gene :: count": "5",
+            "Gene :: Percentage": "0.025853",
+            "Gene :: P value": "0.034829"
+          },
+          {
+            "Module": "Midnightblue module",
+            "GO term": "GO:0048208—COPII vesicle coating",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.068666",
+            "Gene :: P value": "0.00369"
+          },
+          {
+            "Module": "Midnightblue module",
+            "GO term": "GO:0097461—ferric iron import into cell",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.045777",
+            "Gene :: P value": "0.007423"
+          },
+          {
+            "Module": "Midnightblue module",
+            "GO term": "GO:0008823—cupric reductase activity",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.045777",
+            "Gene :: P value": "0.007678"
+          },
+          {
+            "Module": "Midnightblue module",
+            "GO term": "GO:0052851—ferric‐chelate reductase (NADPH) activity",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.045777",
+            "Gene :: P value": "0.007678"
+          },
+          {
+            "Module": "Midnightblue module",
+            "GO term": "GO:0031013—troponin I binding",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.045777",
+            "Gene :: P value": "0.009207"
+          },
+          {
+            "Module": "Pink module",
+            "GO term": "GO:0004013—adenosylhomocysteinase activity",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "1.81E−04"
+          },
+          {
+            "Module": "Pink module",
+            "GO term": "GO:0019510—S‐adenosylhomocysteine catabolic process",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "1.89E−04"
+          },
+          {
+            "Module": "Pink module",
+            "GO term": "GO:0033353—S‐adenosylmethionine cycle",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "3.75E−04"
+          },
+          {
+            "Module": "Pink module",
+            "GO term": "GO:0033857—diphosphoinositol‐pentakisphosphate kinase activity",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.008753",
+            "Gene :: P value": "0.015578"
+          },
+          {
+            "Module": "Pink module",
+            "GO term": "GO:0019838—growth factor binding",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "0.018746"
+          },
+          {
+            "Module": "Purple module",
+            "GO term": "GO:0017134—fibroblast growth factor binding",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.016672",
+            "Gene :: P value": "0.011684"
+          },
+          {
+            "Module": "Purple module",
+            "GO term": "GO:0007155—cell adhesion",
+            "Gene :: count": "9",
+            "Gene :: Percentage": "0.050017",
+            "Gene :: P value": "0.012356"
+          },
+          {
+            "Module": "Purple module",
+            "GO term": "GO:0008305—integrin complex",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.016672",
+            "Gene :: P value": "0.013554"
+          },
+          {
+            "Module": "Purple module",
+            "GO term": "GO:0004871—signal transducer activity",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.033344",
+            "Gene :: P value": "0.015787"
+          },
+          {
+            "Module": "Purple module",
+            "GO term": "GO:0004888—transmembrane signaling receptor activity",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.033344",
+            "Gene :: P value": "0.01901"
+          },
+          {
+            "Module": "Red module",
+            "GO term": "GO:0019787—ubiquitin‐like protein transferase activity",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.006797",
+            "Gene :: P value": "0.006085"
+          },
+          {
+            "Module": "Red module",
+            "GO term": "GO:0030141—secretory granule",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.013594",
+            "Gene :: P value": "0.006222"
+          },
+          {
+            "Module": "Red module",
+            "GO term": "GO:0016567—protein ubiquitination",
+            "Gene :: count": "13",
+            "Gene :: Percentage": "0.029453",
+            "Gene :: P value": "0.009057"
+          },
+          {
+            "Module": "Red module",
+            "GO term": "GO:0000281—mitotic cytokinesis",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.009062",
+            "Gene :: P value": "0.009449"
+          },
+          {
+            "Module": "Red module",
+            "GO term": "GO:0004842—ubiquitin‐protein transferase activity",
+            "Gene :: count": "12",
+            "Gene :: Percentage": "0.027187",
+            "Gene :: P value": "0.012324"
+          }
+        ],
+        "markdown": "| Module              | GO term                                                             |   Gene :: count |   Gene :: Percentage | Gene :: P value   |\n|:--------------------|:--------------------------------------------------------------------|----------------:|---------------------:|:------------------|\n| Black module        | GO:0006641—triglyceride metabolic process                           |               4 |             0.016838 | 0.003504          |\n| Black module        | GO:0034447—very low‐density lipoprotein particle clearance          |               2 |             0.008419 | 0.026035          |\n| Black module        | GO:0005977—glycogen metabolic process                               |               3 |             0.012628 | 0.02648           |\n| Black module        | GO:0004616—phosphogluconate dehydrogenase (decarboxylating)         |               2 |             0.008419 | 0.026597          |\n| Black module        | activity                                                            |                 |                      |                   |\n| Black module        | GO:0042593—glucose homeostasis                                      |               4 |             0.016838 | 0.036994          |\n| Blue module         | GO:0000045—autophagosome assembly                                   |               8 |             0.008831 | 3.91E−04          |\n| Blue module         | GO:0031225—anchored component of membrane                           |              13 |             0.014351 | 4.15E−04          |\n| Blue module         | GO:0000422—mitophagy                                                |               7 |             0.007727 | 9.98E−04          |\n| Blue module         | GO:0035615—clathrin adaptor activity                                |               4 |             0.004416 | 0.00366           |\n| Blue module         | GO:0048333—mesodermal cell differentiation                          |               4 |             0.004416 | 0.005108          |\n| Brown module        | GO:0005149—interleukin‐1 receptor binding                           |               5 |             0.006932 | 2.72E−04          |\n| Brown module        | GO:0009822—alkaloid catabolic process                               |               3 |             0.004159 | 0.002084          |\n| Brown module        | GO:0005694—chromosome                                               |               9 |             0.012478 | 0.006028          |\n| Brown module        | GO:0016339—calcium‐dependent cell‐cell adhesion via plasma          |               5 |             0.006932 | 0.006113          |\n| Brown module        | membrane cell adhesion molecules                                    |                 |                      |                   |\n| Brown module        | GO:0046688—response to copper ion                                   |               4 |             0.005546 | 0.006717          |\n| Cyan module         | GO:0005149—interleukin‐1 receptor binding                           |               5 |             0.006932 | 2.72E−04          |\n| Cyan module         | GO:0042127—regulation of cell proliferation                         |              12 |             0.016638 | 0.010821          |\n| Cyan module         | GO:0005109—frizzled binding                                         |               7 |             0.068001 | 7.87E−09          |\n| Cyan module         | GO:1990405—protein antigen binding                                  |               4 |             0.038858 | 7.09E−07          |\n| Cyan module         | GO:0030246—carbohydrate binding                                     |               9 |             0.08743  | 1.63E−06          |\n| Green module        | GO:0004693—cyclin‐dependent protein serine/threonine kinase         |               7 |             0.013092 | 4.08E−05          |\n| Green module        | activity                                                            |                 |                      |                   |\n| Green module        | GO:0000502—proteasome complex                                       |               6 |             0.011221 | 0.006056          |\n| Green module        | GO:0005737—cytoplasm                                                |             124 |             0.23191  | 0.006231          |\n| Green module        | GO:0008565—protein transporter activity                             |               6 |             0.011221 | 0.012393          |\n| Green module        | GO:0002544—chronic inflammatory response                            |               3 |             0.005611 | 0.013021          |\n| Greenyellow module  | GO:0019740—nitrogen utilization                                     |               4 |             0.031204 | 1.07E−06          |\n| Greenyellow module  | GO:0008519—ammonium transmembrane transporter activity              |               4 |             0.031204 | 3.81E−06          |\n| Greenyellow module  | GO:0072488—ammonium transmembrane transport                         |               4 |             0.031204 | 8.90E−06          |\n| Greenyellow module  | GO:0016485—protein processing                                       |               6 |             0.046806 | 2.50E−05          |\n| Greenyellow module  | GO:0015695—organic cation transport                                 |               4 |             0.031204 | 4.72E−05          |\n| Magenta module      | GO:0005525—GTP binding                                              |               9 |             0.046536 | 0.010217          |\n| Magenta module      | GO:0008236—serine‐type peptidase activity                           |               4 |             0.020683 | 0.012926          |\n| Magenta module      | GO:0043198—dendritic shaft                                          |               3 |             0.015512 | 0.021781          |\n| Magenta module      | GO:0050859—negative regulation of B cell receptor signaling pathway |               2 |             0.010341 | 0.028982          |\n| Magenta module      | GO:0005911—cell‐cell junction                                       |               5 |             0.025853 | 0.034829          |\n| Midnightblue module | GO:0048208—COPII vesicle coating                                    |               3 |             0.068666 | 0.00369           |\n| Midnightblue module | GO:0097461—ferric iron import into cell                             |               2 |             0.045777 | 0.007423          |\n| Midnightblue module | GO:0008823—cupric reductase activity                                |               2 |             0.045777 | 0.007678          |\n| Midnightblue module | GO:0052851—ferric‐chelate reductase (NADPH) activity                |               2 |             0.045777 | 0.007678          |\n| Midnightblue module | GO:0031013—troponin I binding                                       |               2 |             0.045777 | 0.009207          |\n| Pink module         | GO:0004013—adenosylhomocysteinase activity                          |               3 |             0.01313  | 1.81E−04          |\n| Pink module         | GO:0019510—S‐adenosylhomocysteine catabolic process                 |               3 |             0.01313  | 1.89E−04          |\n| Pink module         | GO:0033353—S‐adenosylmethionine cycle                               |               3 |             0.01313  | 3.75E−04          |\n| Pink module         | GO:0033857—diphosphoinositol‐pentakisphosphate kinase activity      |               2 |             0.008753 | 0.015578          |\n| Pink module         | GO:0019838—growth factor binding                                    |               3 |             0.01313  | 0.018746          |\n| Purple module       | GO:0017134—fibroblast growth factor binding                         |               3 |             0.016672 | 0.011684          |\n| Purple module       | GO:0007155—cell adhesion                                            |               9 |             0.050017 | 0.012356          |\n| Purple module       | GO:0008305—integrin complex                                         |               3 |             0.016672 | 0.013554          |\n| Purple module       | GO:0004871—signal transducer activity                               |               6 |             0.033344 | 0.015787          |\n| Purple module       | GO:0004888—transmembrane signaling receptor activity                |               6 |             0.033344 | 0.01901           |\n| Red module          | GO:0019787—ubiquitin‐like protein transferase activity              |               3 |             0.006797 | 0.006085          |\n| Red module          | GO:0030141—secretory granule                                        |               6 |             0.013594 | 0.006222          |\n| Red module          | GO:0016567—protein ubiquitination                                   |              13 |             0.029453 | 0.009057          |\n| Red module          | GO:0000281—mitotic cytokinesis                                      |               4 |             0.009062 | 0.009449          |\n| Red module          | GO:0004842—ubiquitin‐protein transferase activity                   |              12 |             0.027187 | 0.012324          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "(Continues)"
+      },
+      {
+        "table_index": 2,
+        "page": 9,
+        "caption": "TABLE 1 (Continued)",
+        "row_count": 20,
+        "column_count": 5,
+        "columns": [
+          "Module",
+          "GO term",
+          "Gene :: count",
+          "Gene :: Percentage",
+          "Gene :: P value"
+        ],
+        "rows": [
+          {
+            "Module": "Salmon module",
+            "GO term": "GO:0032228—regulation of synaptic transmission, GABAergic",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.024876",
+            "Gene :: P value": "8.10E‐04"
+          },
+          {
+            "Module": "Salmon module",
+            "GO term": "GO:0003682—chromatin binding",
+            "Gene :: count": "6",
+            "Gene :: Percentage": "0.049751",
+            "Gene :: P value": "0.017248"
+          },
+          {
+            "Module": "Salmon module",
+            "GO term": "GO:0001841—neural tube formation",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.016584",
+            "Gene :: P value": "0.028236"
+          },
+          {
+            "Module": "Salmon module",
+            "GO term": "GO:0032403—protein complex binding",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.033167",
+            "Gene :: P value": "0.045062"
+          },
+          {
+            "Module": "Salmon module",
+            "GO term": "GO:0004065—arylsulfatase activity",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.016584",
+            "Gene :: P value": "0.045254"
+          },
+          {
+            "Module": "Tan module",
+            "GO term": "GO:0033344—cholesterol efflux",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.025066",
+            "Gene :: P value": "3.04E−04"
+          },
+          {
+            "Module": "Tan module",
+            "GO term": "GO:0000062—fatty‐acyl‐CoA binding",
+            "Gene :: count": "3",
+            "Gene :: Percentage": "0.018799",
+            "Gene :: P value": "0.009724"
+          },
+          {
+            "Module": "Tan module",
+            "GO term": "GO:0034736—cholesterol O‐acyltransferase activity",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.012533",
+            "Gene :: P value": "0.009928"
+          },
+          {
+            "Module": "Tan module",
+            "GO term": "GO:0016567—protein ubiquitination",
+            "Gene :: count": "7",
+            "Gene :: Percentage": "0.043865",
+            "Gene :: P value": "0.012043"
+          },
+          {
+            "Module": "Tan module",
+            "GO term": "GO:0034435—cholesterol esterification",
+            "Gene :: count": "2",
+            "Gene :: Percentage": "0.012533",
+            "Gene :: P value": "0.015817"
+          },
+          {
+            "Module": "Turquoise module",
+            "GO term": "GO:0046943—carboxylic acid transmembrane transporter activity",
+            "Gene :: count": "22",
+            "Gene :: Percentage": "22/1068",
+            "Gene :: P value": "2.75E−05"
+          },
+          {
+            "Module": "Turquoise module",
+            "GO term": "GO:0005342—organic acid transmembrane transporter activity",
+            "Gene :: count": "22",
+            "Gene :: Percentage": "22/1068",
+            "Gene :: P value": "8.51E−05"
+          },
+          {
+            "Module": "Turquoise module",
+            "GO term": "GO:0000990—transcription factor activity, core RNA polymerase binding",
+            "Gene :: count": "5",
+            "Gene :: Percentage": "5/1068",
+            "Gene :: P value": "9.92E−05"
+          },
+          {
+            "Module": "Turquoise module",
+            "GO term": "GO:0015171—amino acid transmembrane transporter activity",
+            "Gene :: count": "15",
+            "Gene :: Percentage": "15/1068",
+            "Gene :: P value": "0.00012"
+          },
+          {
+            "Module": "Turquoise module",
+            "GO term": "GO:0008514—organic anion transmembrane transporter activity",
+            "Gene :: count": "26",
+            "Gene :: Percentage": "26/1068",
+            "Gene :: P value": "0.000126"
+          },
+          {
+            "Module": "Yellow module",
+            "GO term": "GO:0008168—methyltransferase activity",
+            "Gene :: count": "12",
+            "Gene :: Percentage": "0.019774",
+            "Gene :: P value": "7.26E−06"
+          },
+          {
+            "Module": "Yellow module",
+            "GO term": "GO:0032259—methylation",
+            "Gene :: count": "8",
+            "Gene :: Percentage": "0.013183",
+            "Gene :: P value": "0.001149"
+          },
+          {
+            "Module": "Yellow module",
+            "GO term": "GO:0051006—positive regulation of lipoprotein lipase activity",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.006591",
+            "Gene :: P value": "0.001153"
+          },
+          {
+            "Module": "Yellow module",
+            "GO term": "GO:0008016—regulation of heart contraction",
+            "Gene :: count": "5",
+            "Gene :: Percentage": "0.008239",
+            "Gene :: P value": "0.004648"
+          },
+          {
+            "Module": "Yellow module",
+            "GO term": "GO:0070469—respiratory chain",
+            "Gene :: count": "4",
+            "Gene :: Percentage": "0.006591",
+            "Gene :: P value": "0.009315"
+          }
+        ],
+        "markdown": "| Module           | GO term                                                               |   Gene :: count | Gene :: Percentage   | Gene :: P value   |\n|:-----------------|:----------------------------------------------------------------------|----------------:|:---------------------|:------------------|\n| Salmon module    | GO:0032228—regulation of synaptic transmission, GABAergic             |               3 | 0.024876             | 8.10E‐04          |\n| Salmon module    | GO:0003682—chromatin binding                                          |               6 | 0.049751             | 0.017248          |\n| Salmon module    | GO:0001841—neural tube formation                                      |               2 | 0.016584             | 0.028236          |\n| Salmon module    | GO:0032403—protein complex binding                                    |               4 | 0.033167             | 0.045062          |\n| Salmon module    | GO:0004065—arylsulfatase activity                                     |               2 | 0.016584             | 0.045254          |\n| Tan module       | GO:0033344—cholesterol efflux                                         |               4 | 0.025066             | 3.04E−04          |\n| Tan module       | GO:0000062—fatty‐acyl‐CoA binding                                     |               3 | 0.018799             | 0.009724          |\n| Tan module       | GO:0034736—cholesterol O‐acyltransferase activity                     |               2 | 0.012533             | 0.009928          |\n| Tan module       | GO:0016567—protein ubiquitination                                     |               7 | 0.043865             | 0.012043          |\n| Tan module       | GO:0034435—cholesterol esterification                                 |               2 | 0.012533             | 0.015817          |\n| Turquoise module | GO:0046943—carboxylic acid transmembrane transporter activity         |              22 | 22/1068              | 2.75E−05          |\n| Turquoise module | GO:0005342—organic acid transmembrane transporter activity            |              22 | 22/1068              | 8.51E−05          |\n| Turquoise module | GO:0000990—transcription factor activity, core RNA polymerase binding |               5 | 5/1068               | 9.92E−05          |\n| Turquoise module | GO:0015171—amino acid transmembrane transporter activity              |              15 | 15/1068              | 0.00012           |\n| Turquoise module | GO:0008514—organic anion transmembrane transporter activity           |              26 | 26/1068              | 0.000126          |\n| Yellow module    | GO:0008168—methyltransferase activity                                 |              12 | 0.019774             | 7.26E−06          |\n| Yellow module    | GO:0032259—methylation                                                |               8 | 0.013183             | 0.001149          |\n| Yellow module    | GO:0051006—positive regulation of lipoprotein lipase activity         |               4 | 0.006591             | 0.001153          |\n| Yellow module    | GO:0008016—regulation of heart contraction                            |               5 | 0.008239             | 0.004648          |\n| Yellow module    | GO:0070469—respiratory chain                                          |               4 | 0.006591             | 0.009315          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Abbreviation: GO, gene ontology."
+      },
+      {
+        "table_index": 3,
+        "page": 10,
+        "caption": "TABLE 2 The KEGG pathway of genes in each module",
+        "row_count": 49,
+        "column_count": 6,
+        "columns": [
+          "Module",
+          "Pathway ID",
+          "Name",
+          "Gene :: Count",
+          "Gene :: Percentage",
+          "Gene :: P value"
+        ],
+        "rows": [
+          {
+            "Module": "Black module",
+            "Pathway ID": "hsa00520",
+            "Name": "Amino sugar and nucleotide sugar metabolism",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.012628",
+            "Gene :: P value": "0.045186"
+          },
+          {
+            "Module": "Black module",
+            "Pathway ID": "hsa04390",
+            "Name": "Hippo signaling pathway",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.016838",
+            "Gene :: P value": "0.047069"
+          },
+          {
+            "Module": "Blue module",
+            "Pathway ID": "hsa04144",
+            "Name": "Endocytosis",
+            "Gene :: Count": "18",
+            "Gene :: Percentage": "0.019871",
+            "Gene :: P value": "0.004138"
+          },
+          {
+            "Module": "Blue module",
+            "Pathway ID": "hsa04721",
+            "Name": "Synaptic vesicle cycle",
+            "Gene :: Count": "6",
+            "Gene :: Percentage": "0.006624",
+            "Gene :: P value": "0.006681"
+          },
+          {
+            "Module": "Blue module",
+            "Pathway ID": "hsa00330",
+            "Name": "Arginine and proline metabolism",
+            "Gene :: Count": "5",
+            "Gene :: Percentage": "0.00552",
+            "Gene :: P value": "0.029789"
+          },
+          {
+            "Module": "Brown module",
+            "Pathway ID": "hsa04120",
+            "Name": "Ubiquitin mediated proteolysis",
+            "Gene :: Count": "10",
+            "Gene :: Percentage": "0.013865",
+            "Gene :: P value": "0.002843"
+          },
+          {
+            "Module": "Brown module",
+            "Pathway ID": "hsa05140",
+            "Name": "Leishmaniasis",
+            "Gene :: Count": "6",
+            "Gene :: Percentage": "0.008319",
+            "Gene :: P value": "0.018629"
+          },
+          {
+            "Module": "Brown module",
+            "Pathway ID": "hsa05166",
+            "Name": "HTLV‐I infection",
+            "Gene :: Count": "11",
+            "Gene :: Percentage": "0.015251",
+            "Gene :: P value": "0.03135"
+          },
+          {
+            "Module": "Brown module",
+            "Pathway ID": "hsa04380",
+            "Name": "Osteoclast differentiation",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.009705",
+            "Gene :: P value": "0.045"
+          },
+          {
+            "Module": "Cyan module",
+            "Pathway ID": "hsa04390",
+            "Name": "Hippo signaling pathway",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.077715",
+            "Gene :: P value": "1.23E−05"
+          },
+          {
+            "Module": "Cyan module",
+            "Pathway ID": "hsa04916",
+            "Name": "Melanogenesis",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.068001",
+            "Gene :: P value": "1.28E−05"
+          },
+          {
+            "Module": "Cyan module",
+            "Pathway ID": "hsa05205",
+            "Name": "Proteoglycans in cancer",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.077715",
+            "Gene :: P value": "7.54E−05"
+          },
+          {
+            "Module": "Cyan module",
+            "Pathway ID": "hsa04310",
+            "Name": "Wnt signaling pathway",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.068001",
+            "Gene :: P value": "7.95E−05"
+          },
+          {
+            "Module": "Cyan module",
+            "Pathway ID": "hsa04550",
+            "Name": "Signaling pathways regulating pluripotency of stem",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.068001",
+            "Gene :: P value": "8.61E−05"
+          },
+          {
+            "Module": "Cyan module",
+            "Pathway ID": "",
+            "Name": "cells",
+            "Gene :: Count": "",
+            "Gene :: Percentage": "",
+            "Gene :: P value": ""
+          },
+          {
+            "Module": "Greenyellow module",
+            "Pathway ID": "hsa04910",
+            "Name": "Insulin signaling pathway",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.023403",
+            "Gene :: P value": "0.048142"
+          },
+          {
+            "Module": "Midnightblue module",
+            "Pathway ID": "hsa05321",
+            "Name": "Inflammatory bowel disease (IBD)",
+            "Gene :: Count": "2",
+            "Gene :: Percentage": "0.045777",
+            "Gene :: P value": "0.04432"
+          },
+          {
+            "Module": "Pink module",
+            "Pathway ID": "hsa04110",
+            "Name": "Cell cycle",
+            "Gene :: Count": "5",
+            "Gene :: Percentage": "0.021883",
+            "Gene :: P value": "0.015659"
+          },
+          {
+            "Module": "Pink module",
+            "Pathway ID": "hsa00270",
+            "Name": "Cysteine and methionine metabolism",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "0.035222"
+          },
+          {
+            "Module": "Pink module",
+            "Pathway ID": "hsa00071",
+            "Name": "Fatty acid degradation",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "0.046016"
+          },
+          {
+            "Module": "Pink module",
+            "Pathway ID": "hsa04360",
+            "Name": "Axon guidance",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.017506",
+            "Gene :: P value": "0.049474"
+          },
+          {
+            "Module": "Pink module",
+            "Pathway ID": "hsa05210",
+            "Name": "Colorectal cancer",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.01313",
+            "Gene :: P value": "0.05423"
+          },
+          {
+            "Module": "Purple module",
+            "Pathway ID": "hsa04620",
+            "Name": "Toll‐like receptor signaling pathway",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.02223",
+            "Gene :: P value": "0.022536"
+          },
+          {
+            "Module": "Purple module",
+            "Pathway ID": "hsa05134",
+            "Name": "Legionellosis",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.016672",
+            "Gene :: P value": "0.038277"
+          },
+          {
+            "Module": "Purple module",
+            "Pathway ID": "hsa04810",
+            "Name": "Regulation of actin cytoskeleton",
+            "Gene :: Count": "5",
+            "Gene :: Percentage": "0.027787",
+            "Gene :: P value": "0.041896"
+          },
+          {
+            "Module": "Purple module",
+            "Pathway ID": "hsa04514",
+            "Name": "Cell adhesion molecules (CAMs)",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.02223",
+            "Gene :: P value": "0.048926"
+          },
+          {
+            "Module": "Red module",
+            "Pathway ID": "hsa04668",
+            "Name": "TNF signaling pathway",
+            "Gene :: Count": "6",
+            "Gene :: Percentage": "0.013594",
+            "Gene :: P value": "0.034553"
+          },
+          {
+            "Module": "Red module",
+            "Pathway ID": "hsa05168",
+            "Name": "Herpes simplex infection",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.018125",
+            "Gene :: P value": "0.036667"
+          },
+          {
+            "Module": "Red module",
+            "Pathway ID": "hsa00600",
+            "Name": "Sphingolipid metabolism",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.009062",
+            "Gene :: P value": "0.045715"
+          },
+          {
+            "Module": "Red module",
+            "Pathway ID": "hsa04141",
+            "Name": "Protein processing in endoplasmic reticulum",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.015859",
+            "Gene :: P value": "0.048733"
+          },
+          {
+            "Module": "Red module",
+            "Pathway ID": "hsa04668",
+            "Name": "TNF signaling pathway",
+            "Gene :: Count": "6",
+            "Gene :: Percentage": "0.013594",
+            "Gene :: P value": "0.034553"
+          },
+          {
+            "Module": "Salmon module",
+            "Pathway ID": "hsa05034",
+            "Name": "Alcoholism",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.033167",
+            "Gene :: P value": "0.015651"
+          },
+          {
+            "Module": "Salmon module",
+            "Pathway ID": "hsa04550",
+            "Name": "Signaling pathways regulating pluripotency of stem",
+            "Gene :: Count": "3",
+            "Gene :: Percentage": "0.024876",
+            "Gene :: P value": "0.036596"
+          },
+          {
+            "Module": "Salmon module",
+            "Pathway ID": "",
+            "Name": "cells",
+            "Gene :: Count": "",
+            "Gene :: Percentage": "",
+            "Gene :: P value": ""
+          },
+          {
+            "Module": "Salmon module",
+            "Pathway ID": "hsa04151",
+            "Name": "PI3K‐Akt signaling pathway",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.033167",
+            "Gene :: P value": "0.044344"
+          },
+          {
+            "Module": "Salmon module",
+            "Pathway ID": "hsa05034",
+            "Name": "Alcoholism",
+            "Gene :: Count": "4",
+            "Gene :: Percentage": "0.033167",
+            "Gene :: P value": "0.015651"
+          },
+          {
+            "Module": "Tan module",
+            "Pathway ID": "hsa04144",
+            "Name": "Endocytosis",
+            "Gene :: Count": "5",
+            "Gene :: Percentage": "0.031332",
+            "Gene :: P value": "0.0332"
+          },
+          {
+            "Module": "Tan module",
+            "Pathway ID": "hsa00100",
+            "Name": "Steroid biosynthesis",
+            "Gene :: Count": "2",
+            "Gene :: Percentage": "0.012533",
+            "Gene :: P value": "0.041422"
+          },
+          {
+            "Module": "Turquoise module",
+            "Pathway ID": "hsa05134",
+            "Name": "Legionellosis",
+            "Gene :: Count": "9",
+            "Gene :: Percentage": "0.005112",
+            "Gene :: P value": "0.01348"
+          },
+          {
+            "Module": "Turquoise module",
+            "Pathway ID": "hsa00330",
+            "Name": "Arginine and proline metabolism",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.004544",
+            "Gene :: P value": "0.026941"
+          },
+          {
+            "Module": "Turquoise module",
+            "Pathway ID": "hsa04512",
+            "Name": "ECM‐receptor interaction",
+            "Gene :: Count": "10",
+            "Gene :: Percentage": "0.00568",
+            "Gene :: P value": "0.03171"
+          },
+          {
+            "Module": "Turquoise module",
+            "Pathway ID": "hsa05321",
+            "Name": "Inflammatory bowel disease (IBD)",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.004544",
+            "Gene :: P value": "0.043367"
+          },
+          {
+            "Module": "Turquoise module",
+            "Pathway ID": "hsa03018",
+            "Name": "RNA degradation",
+            "Gene :: Count": "9",
+            "Gene :: Percentage": "0.005112",
+            "Gene :: P value": "0.044812"
+          },
+          {
+            "Module": "Yellow module",
+            "Pathway ID": "hsa04622",
+            "Name": "RIG‐I‐like receptor signaling pathway",
+            "Gene :: Count": "6",
+            "Gene :: Percentage": "0.009887",
+            "Gene :: P value": "0.010586"
+          },
+          {
+            "Module": "Yellow module",
+            "Pathway ID": "hsa04932",
+            "Name": "Nonalcoholic fatty liver disease (NAFLD)",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.013183",
+            "Gene :: P value": "0.025204"
+          },
+          {
+            "Module": "Yellow module",
+            "Pathway ID": "hsa05010",
+            "Name": "Alzheimer's disease",
+            "Gene :: Count": "8",
+            "Gene :: Percentage": "0.013183",
+            "Gene :: P value": "0.04148"
+          },
+          {
+            "Module": "Yellow module",
+            "Pathway ID": "hsa00190",
+            "Name": "Oxidative phosphorylation",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.011535",
+            "Gene :: P value": "0.041518"
+          },
+          {
+            "Module": "Yellow module",
+            "Pathway ID": "hsa05203",
+            "Name": "Viral carcinogenesis",
+            "Gene :: Count": "9",
+            "Gene :: Percentage": "0.01483",
+            "Gene :: P value": "0.042105"
+          },
+          {
+            "Module": "Yellow module",
+            "Pathway ID": "hsa05012",
+            "Name": "Parkinson's disease",
+            "Gene :: Count": "7",
+            "Gene :: Percentage": "0.011535",
+            "Gene :: P value": "0.05405"
+          }
+        ],
+        "markdown": "| Module              | Pathway ID   | Name                                               |   Gene :: Count |   Gene :: Percentage | Gene :: P value   |\n|:--------------------|:-------------|:---------------------------------------------------|----------------:|---------------------:|:------------------|\n| Black module        | hsa00520     | Amino sugar and nucleotide sugar metabolism        |               3 |             0.012628 | 0.045186          |\n| Black module        | hsa04390     | Hippo signaling pathway                            |               4 |             0.016838 | 0.047069          |\n| Blue module         | hsa04144     | Endocytosis                                        |              18 |             0.019871 | 0.004138          |\n| Blue module         | hsa04721     | Synaptic vesicle cycle                             |               6 |             0.006624 | 0.006681          |\n| Blue module         | hsa00330     | Arginine and proline metabolism                    |               5 |             0.00552  | 0.029789          |\n| Brown module        | hsa04120     | Ubiquitin mediated proteolysis                     |              10 |             0.013865 | 0.002843          |\n| Brown module        | hsa05140     | Leishmaniasis                                      |               6 |             0.008319 | 0.018629          |\n| Brown module        | hsa05166     | HTLV‐I infection                                   |              11 |             0.015251 | 0.03135           |\n| Brown module        | hsa04380     | Osteoclast differentiation                         |               7 |             0.009705 | 0.045             |\n| Cyan module         | hsa04390     | Hippo signaling pathway                            |               8 |             0.077715 | 1.23E−05          |\n| Cyan module         | hsa04916     | Melanogenesis                                      |               7 |             0.068001 | 1.28E−05          |\n| Cyan module         | hsa05205     | Proteoglycans in cancer                            |               8 |             0.077715 | 7.54E−05          |\n| Cyan module         | hsa04310     | Wnt signaling pathway                              |               7 |             0.068001 | 7.95E−05          |\n| Cyan module         | hsa04550     | Signaling pathways regulating pluripotency of stem |               7 |             0.068001 | 8.61E−05          |\n| Cyan module         |              | cells                                              |                 |                      |                   |\n| Greenyellow module  | hsa04910     | Insulin signaling pathway                          |               3 |             0.023403 | 0.048142          |\n| Midnightblue module | hsa05321     | Inflammatory bowel disease (IBD)                   |               2 |             0.045777 | 0.04432           |\n| Pink module         | hsa04110     | Cell cycle                                         |               5 |             0.021883 | 0.015659          |\n| Pink module         | hsa00270     | Cysteine and methionine metabolism                 |               3 |             0.01313  | 0.035222          |\n| Pink module         | hsa00071     | Fatty acid degradation                             |               3 |             0.01313  | 0.046016          |\n| Pink module         | hsa04360     | Axon guidance                                      |               4 |             0.017506 | 0.049474          |\n| Pink module         | hsa05210     | Colorectal cancer                                  |               3 |             0.01313  | 0.05423           |\n| Purple module       | hsa04620     | Toll‐like receptor signaling pathway               |               4 |             0.02223  | 0.022536          |\n| Purple module       | hsa05134     | Legionellosis                                      |               3 |             0.016672 | 0.038277          |\n| Purple module       | hsa04810     | Regulation of actin cytoskeleton                   |               5 |             0.027787 | 0.041896          |\n| Purple module       | hsa04514     | Cell adhesion molecules (CAMs)                     |               4 |             0.02223  | 0.048926          |\n| Red module          | hsa04668     | TNF signaling pathway                              |               6 |             0.013594 | 0.034553          |\n| Red module          | hsa05168     | Herpes simplex infection                           |               8 |             0.018125 | 0.036667          |\n| Red module          | hsa00600     | Sphingolipid metabolism                            |               4 |             0.009062 | 0.045715          |\n| Red module          | hsa04141     | Protein processing in endoplasmic reticulum        |               7 |             0.015859 | 0.048733          |\n| Red module          | hsa04668     | TNF signaling pathway                              |               6 |             0.013594 | 0.034553          |\n| Salmon module       | hsa05034     | Alcoholism                                         |               4 |             0.033167 | 0.015651          |\n| Salmon module       | hsa04550     | Signaling pathways regulating pluripotency of stem |               3 |             0.024876 | 0.036596          |\n| Salmon module       |              | cells                                              |                 |                      |                   |\n| Salmon module       | hsa04151     | PI3K‐Akt signaling pathway                         |               4 |             0.033167 | 0.044344          |\n| Salmon module       | hsa05034     | Alcoholism                                         |               4 |             0.033167 | 0.015651          |\n| Tan module          | hsa04144     | Endocytosis                                        |               5 |             0.031332 | 0.0332            |\n| Tan module          | hsa00100     | Steroid biosynthesis                               |               2 |             0.012533 | 0.041422          |\n| Turquoise module    | hsa05134     | Legionellosis                                      |               9 |             0.005112 | 0.01348           |\n| Turquoise module    | hsa00330     | Arginine and proline metabolism                    |               8 |             0.004544 | 0.026941          |\n| Turquoise module    | hsa04512     | ECM‐receptor interaction                           |              10 |             0.00568  | 0.03171           |\n| Turquoise module    | hsa05321     | Inflammatory bowel disease (IBD)                   |               8 |             0.004544 | 0.043367          |\n| Turquoise module    | hsa03018     | RNA degradation                                    |               9 |             0.005112 | 0.044812          |\n| Yellow module       | hsa04622     | RIG‐I‐like receptor signaling pathway              |               6 |             0.009887 | 0.010586          |\n| Yellow module       | hsa04932     | Nonalcoholic fatty liver disease (NAFLD)           |               8 |             0.013183 | 0.025204          |\n| Yellow module       | hsa05010     | Alzheimer's disease                                |               8 |             0.013183 | 0.04148           |\n| Yellow module       | hsa00190     | Oxidative phosphorylation                          |               7 |             0.011535 | 0.041518          |\n| Yellow module       | hsa05203     | Viral carcinogenesis                               |               9 |             0.01483  | 0.042105          |\n| Yellow module       | hsa05012     | Parkinson's disease                                |               7 |             0.011535 | 0.05405           |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Abbreviation: Akt, Akt/Protein Kinase B; ECM, extracellular matrix; HTLV, human T‐lymphotropic virus 1; KEGG, Kyoto Encyclopedia of Genes and Genomes; PI3K, phosphatidylinositol 3‐kinase; TNF, tumor necrosis factor."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "paper_id": "YangH_2026",
+    "title": "Comprehensive analysis of the single-cell and transcriptomics uncovers the pathogenic network and potential biomarkers related to hypoxia, metabolic reprogramming and atherosclerosis in obstructive sleep apnoea",
+    "authors": "Huiqian Yang, Hongjie Du, Chunyan Zang, Jian Liu, Zheng Wang, Fenglei Xu, Hui Li, Xiaoming Li",
+    "year": 2026,
+    "doi": "10.1080/21691401.2026.2730116",
+    "page_count": 26
+  },
+  "extraction": {
+    "paper_id": "YangH_2026",
+    "source_file": "YangH_2026.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "Table 1. Demographic, polysomnographic (sleep) and laboratory characteristics of study participants in the GSE75097 (GEO) dataset.",
+        "row_count": 6,
+        "column_count": 6,
+        "columns": [
+          "Column_1",
+          "Primary snoring (PS)",
+          "Moderate–severe OSA :: patients (MSO)",
+          "Very severe OSA patients :: (VSO)",
+          "Very severe OSA patients :: H(Kruskal–Wallis)/",
+          "Very severe OSA patients"
+        ],
+        "rows": [
+          {
+            "Column_1": "",
+            "Primary snoring (PS)": "N = 6",
+            "Moderate–severe OSA :: patients (MSO)": "N = 16",
+            "Very severe OSA patients :: (VSO)": "N = 12",
+            "Very severe OSA patients :: H(Kruskal–Wallis)/": "Pearson χ2",
+            "Very severe OSA patients": "p"
+          },
+          {
+            "Column_1": "Age, years",
+            "Primary snoring (PS)": "51.0 ± 11.3",
+            "Moderate–severe OSA :: patients (MSO)": "47.2 ± 11.7",
+            "Very severe OSA patients :: (VSO)": "46.2 ± 11.2",
+            "Very severe OSA patients :: H(Kruskal–Wallis)/": "0.619",
+            "Very severe OSA patients": ".734"
+          },
+          {
+            "Column_1": "Male, n (%)",
+            "Primary snoring (PS)": "4 (66.7)",
+            "Moderate–severe OSA :: patients (MSO)": "13 (81.2)",
+            "Very severe OSA patients :: (VSO)": "10 (83.3)",
+            "Very severe OSA patients :: H(Kruskal–Wallis)/": "0.742",
+            "Very severe OSA patients": ".690"
+          },
+          {
+            "Column_1": "AHI, events/h",
+            "Primary snoring (PS)": "4.2 ± 2.1",
+            "Moderate–severe OSA :: patients (MSO)": "33.6 ± 8.7",
+            "Very severe OSA patients :: (VSO)": "68.3 ± 12.2",
+            "Very severe OSA patients :: H(Kruskal–Wallis)/": "99.903",
+            "Very severe OSA patients": "3.06e − 14"
+          },
+          {
+            "Column_1": "Hypertension, n (%)",
+            "Primary snoring (PS)": "2 (33.3)",
+            "Moderate–severe OSA :: patients (MSO)": "7 (43.8)",
+            "Very severe OSA patients :: (VSO)": "2 (16.7)",
+            "Very severe OSA patients :: H(Kruskal–Wallis)/": "2.301",
+            "Very severe OSA patients": ".316"
+          },
+          {
+            "Column_1": "EDS, n (%)",
+            "Primary snoring (PS)": "4 (66.7)",
+            "Moderate–severe OSA :: patients (MSO)": "3 (18.8)",
+            "Very severe OSA patients :: (VSO)": "6 (50.0)",
+            "Very severe OSA patients :: H(Kruskal–Wallis)/": "5.329",
+            "Very severe OSA patients": ".0696"
+          }
+        ],
+        "markdown": "| Column_1            | Primary snoring (PS)   | Moderate–severe OSA :: patients (MSO)   | Very severe OSA patients :: (VSO)   | Very severe OSA patients :: H(Kruskal–Wallis)/   | Very severe OSA patients   |\n|:--------------------|:-----------------------|:----------------------------------------|:------------------------------------|:-------------------------------------------------|:---------------------------|\n|                     | N = 6                  | N = 16                                  | N = 12                              | Pearson χ2                                       | p                          |\n| Age, years          | 51.0 ± 11.3            | 47.2 ± 11.7                             | 46.2 ± 11.2                         | 0.619                                            | .734                       |\n| Male, n (%)         | 4 (66.7)               | 13 (81.2)                               | 10 (83.3)                           | 0.742                                            | .690                       |\n| AHI, events/h       | 4.2 ± 2.1              | 33.6 ± 8.7                              | 68.3 ± 12.2                         | 99.903                                           | 3.06e − 14                 |\n| Hypertension, n (%) | 2 (33.3)               | 7 (43.8)                                | 2 (16.7)                            | 2.301                                            | .316                       |\n| EDS, n (%)          | 4 (66.7)               | 3 (18.8)                                | 6 (50.0)                            | 5.329                                            | .0696                      |"
+      },
+      {
+        "table_index": 2,
+        "page": 5,
+        "caption": "Table 2. Demographic and clinical characteristics of the paediatric cohort in GSE214865.",
+        "row_count": 6,
+        "column_count": 4,
+        "columns": [
+          "Characteristic",
+          "Control (n = 11)",
+          "OSA (n = 11)",
+          "p"
+        ],
+        "rows": [
+          {
+            "Characteristic": "Age, years, median (Q1, Q3)",
+            "Control (n = 11)": "5.0 (4.5, 7.5)",
+            "OSA (n = 11)": "4.0 (4.0, 8.0)",
+            "p": ".856"
+          },
+          {
+            "Characteristic": "Sex, n (%)",
+            "Control (n = 11)": "",
+            "OSA (n = 11)": "",
+            "p": ".395"
+          },
+          {
+            "Characteristic": "Male",
+            "Control (n = 11)": "7 (63.6)",
+            "OSA (n = 11)": "4 (36.4)",
+            "p": ""
+          },
+          {
+            "Characteristic": "Female",
+            "Control (n = 11)": "4 (36.4)",
+            "OSA (n = 11)": "7 (63.6)",
+            "p": ""
+          },
+          {
+            "Characteristic": "BMI, kg/m2, median (Q1, Q3)",
+            "Control (n = 11)": "16.0 (15.6, 18.6)",
+            "OSA (n = 11)": "20.8 (16.1, 23.9)",
+            "p": ".146"
+          },
+          {
+            "Characteristic": "AHI, events/h, median (Q1, Q3)",
+            "Control (n = 11)": "1.19 (0.98, 1.55)",
+            "OSA (n = 11)": "13.04 (11.94, 18.93)",
+            "p": "<.001"
+          }
+        ],
+        "markdown": "| Characteristic                 | Control (n = 11)   | OSA (n = 11)         | p     |\n|:-------------------------------|:-------------------|:---------------------|:------|\n| Age, years, median (Q1, Q3)    | 5.0 (4.5, 7.5)     | 4.0 (4.0, 8.0)       | .856  |\n| Sex, n (%)                     |                    |                      | .395  |\n| Male                           | 7 (63.6)           | 4 (36.4)             |       |\n| Female                         | 4 (36.4)           | 7 (63.6)             |       |\n| BMI, kg/m2, median (Q1, Q3)    | 16.0 (15.6, 18.6)  | 20.8 (16.1, 23.9)    | .146  |\n| AHI, events/h, median (Q1, Q3) | 1.19 (0.98, 1.55)  | 13.04 (11.94, 18.93) | <.001 |"
+      }
+    ]
+  }
+}

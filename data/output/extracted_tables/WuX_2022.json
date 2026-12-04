@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "paper_id": "WuX_2022",
+    "title": "The Discovery, Validation, and Function of Hypoxia-Related Gene Biomarkers for Obstructive Sleep Apnea",
+    "authors": "Xiaofeng Wu, Zhou Pan, Wei Liu, Shiqian Zha, Yan Song, Qingfeng Zhang, Ke Hu",
+    "year": 2022,
+    "doi": "10.3389/fmed.2022.813459",
+    "page_count": 13
+  },
+  "extraction": {
+    "paper_id": "WuX_2022",
+    "source_file": "WuX_2022.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 9,
+        "caption": "TABLE 1 | The diagnostic accuracy of the lasso and random forest models.",
+        "row_count": 2,
+        "column_count": 7,
+        "columns": [
+          "Model",
+          "Precision",
+          "Recall",
+          "Fl-score",
+          "Accuracy",
+          "Error",
+          "K-S"
+        ],
+        "rows": [
+          {
+            "Model": "Random forest",
+            "Precision": "0.88",
+            "Recall": "0.88",
+            "Fl-score": "0.79",
+            "Accuracy": "0.81",
+            "Error": "0.19",
+            "K-S": "0.38"
+          },
+          {
+            "Model": "Logistic regression",
+            "Precision": "0.91",
+            "Recall": "0.94",
+            "Fl-score": "0.91",
+            "Accuracy": "0.88",
+            "Error": "0.12",
+            "K-S": "0.535"
+          }
+        ],
+        "markdown": "| Model               |   Precision |   Recall |   Fl-score |   Accuracy |   Error |   K-S |\n|:--------------------|------------:|---------:|-----------:|-----------:|--------:|------:|\n| Random forest       |        0.88 |     0.88 |       0.79 |       0.81 |    0.19 | 0.38  |\n| Logistic regression |        0.91 |     0.94 |       0.91 |       0.88 |    0.12 | 0.535 |"
+      }
+    ]
+  }
+}

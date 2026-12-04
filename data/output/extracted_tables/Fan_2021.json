@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "paper_id": "Fan_2021",
+    "title": "Identification of key genes and immune infiltration modulated by CPAP in obstructive sleep apnea by integrated bioinformatics analysis",
+    "authors": "Cheng Fan, Shiyuan Huang, Chunhua Xiang, Tianhui An, Yi Song",
+    "year": 2021,
+    "doi": "10.1371/journal.pone.0255708",
+    "page_count": 11
+  },
+  "extraction": {
+    "paper_id": "Fan_2021",
+    "source_file": "Fan_2021.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "Table 1. Top 15 GO enrichment terms associated with genes in black module.",
+        "row_count": 15,
+        "column_count": 4,
+        "columns": [
+          "Categray",
+          "Top 15 enriched GO terms.",
+          "Count",
+          "P-value"
+        ],
+        "rows": [
+          {
+            "Categray": "BP",
+            "Top 15 enriched GO terms.": "GO:0043928~exonucleolytic nuclear-transcribed mRNA catabolic process involved in deadenylation-dependent decay",
+            "Count": "7",
+            "P-value": "2.1E-3"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0007595~lactation",
+            "Count": "8",
+            "P-value": "3.4E-3",
+            "Categray": "BP"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0051384~response to glucocorticoid",
+            "Count": "10",
+            "P-value": "3.5E-3",
+            "Categray": "BP"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0045124~regulation of bone resorption",
+            "Count": "4",
+            "P-value": "7.3E-3",
+            "Categray": "BP"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0001886~endothelial cell morphogenesis",
+            "Count": "4",
+            "P-value": "1.3E-2",
+            "Categray": "BP"
+          },
+          {
+            "Categray": "CC",
+            "Top 15 enriched GO terms.": "GO:0005737~cytoplasm",
+            "Count": "287",
+            "P-value": "2.4E-4"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0005829~cytosol",
+            "Count": "191",
+            "P-value": "4.7E-4",
+            "Categray": "CC"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0016607~nuclear speck",
+            "Count": "19",
+            "P-value": "5.4E-3",
+            "Categray": "CC"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0043204~perikaryon",
+            "Count": "12",
+            "P-value": "1.6E-2",
+            "Categray": "CC"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0042383~sarcolemma",
+            "Count": "10",
+            "P-value": "1.7E-2",
+            "Categray": "CC"
+          },
+          {
+            "Categray": "MF",
+            "Top 15 enriched GO terms.": "GO:0004842~ubiquitin-protein transferase activity",
+            "Count": "26",
+            "P-value": "1.1E-2"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0051213~dioxygenase activity",
+            "Count": "5",
+            "P-value": "1.5E-2",
+            "Categray": "MF"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0051920~peroxiredoxin activity",
+            "Count": "3",
+            "P-value": "2.9E-2",
+            "Categray": "MF"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0005179~hormone activity",
+            "Count": "10",
+            "P-value": "3.0E-2",
+            "Categray": "MF"
+          },
+          {
+            "Top 15 enriched GO terms.": "GO:0005515~protein binding",
+            "Count": "435",
+            "P-value": "3.1E-2",
+            "Categray": "MF"
+          }
+        ],
+        "markdown": "| Categray   | Top 15 enriched GO terms.                                                                                      |   Count |   P-value |\n|:-----------|:---------------------------------------------------------------------------------------------------------------|--------:|----------:|\n| BP         | GO:0043928~exonucleolytic nuclear-transcribed mRNA catabolic process involved in deadenylation-dependent decay |       7 |   0.0021  |\n| BP         | GO:0007595~lactation                                                                                           |       8 |   0.0034  |\n| BP         | GO:0051384~response to glucocorticoid                                                                          |      10 |   0.0035  |\n| BP         | GO:0045124~regulation of bone resorption                                                                       |       4 |   0.0073  |\n| BP         | GO:0001886~endothelial cell morphogenesis                                                                      |       4 |   0.013   |\n| CC         | GO:0005737~cytoplasm                                                                                           |     287 |   0.00024 |\n| CC         | GO:0005829~cytosol                                                                                             |     191 |   0.00047 |\n| CC         | GO:0016607~nuclear speck                                                                                       |      19 |   0.0054  |\n| CC         | GO:0043204~perikaryon                                                                                          |      12 |   0.016   |\n| CC         | GO:0042383~sarcolemma                                                                                          |      10 |   0.017   |\n| MF         | GO:0004842~ubiquitin-protein transferase activity                                                              |      26 |   0.011   |\n| MF         | GO:0051213~dioxygenase activity                                                                                |       5 |   0.015   |\n| MF         | GO:0051920~peroxiredoxin activity                                                                              |       3 |   0.029   |\n| MF         | GO:0005179~hormone activity                                                                                    |      10 |   0.03    |\n| MF         | GO:0005515~protein binding                                                                                     |     435 |   0.031   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "BP, biological process; MF, molecular function; CC, cell component.",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 6,
+        "caption": "Table 2. Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway analysis of genes in black module.",
+        "row_count": 9,
+        "column_count": 5,
+        "columns": [
+          "Pathway",
+          "ID",
+          "Gene count",
+          "P-value",
+          "Genes"
+        ],
+        "rows": [
+          {
+            "Pathway": "RNA degradation",
+            "ID": "hsa03018",
+            "Gene count": "10",
+            "P-value": "1.4E-2",
+            "Genes": "PAN2, EDC4, LSM6, CNOT7, DIS3, CNOT2, PABPC3, DCPS, PFKP, EDC3"
+          },
+          {
+            "Pathway": "Neuroactive ligand-receptor interaction",
+            "ID": "hsa04080",
+            "Gene count": "21",
+            "P-value": "5.9E-2",
+            "Genes": "UTS2R, LHCGR, OXTR, CALCRL, NPY5R, PTGER1, CHRNA4, MLNR, SCTR, LPAR1, TACR2, GRIK2, HTR5A, SSTR4, HCRTR2, RXFP2, P2RY8, HRH1, HRH3, LPAR6, TSHB"
+          },
+          {
+            "Pathway": "Sulfur metabolism",
+            "ID": "hsa00920",
+            "Gene count": "3",
+            "P-value": "7.0E-2",
+            "Genes": "MPST, ETHE1, SUOX"
+          },
+          {
+            "Pathway": "Transcriptional misregulation in cancer",
+            "ID": "hsa05202",
+            "ID :: Gene count": "14",
+            "ID :: P-value": "7.2E-2",
+            "Genes": "NGFR, CSF1R, CDKN1B, ITGAM, FUS, IL1R2, JMJD1C, MLF1, FOXO1, PTK2, SPINT1, TLX1, ITGB7, MET"
+          },
+          {
+            "Pathway": "Proteoglycans in cancer",
+            "ID": "hsa05205",
+            "ID :: Gene count": "16",
+            "ID :: P-value": "7.2E-2",
+            "Genes": "ARHGEF12, PDPK1, SRC, LUM, ANK3, HIF1A, PTK2, ACTB, VEGFA, SMO, CTSL, TIMP3, ITGAV, PPP1R12B, MET, WNT2"
+          },
+          {
+            "Pathway": "Ubiquitin mediated proteolysis",
+            "ID": "hsa04120",
+            "ID :: Gene count": "12",
+            "ID :: P-value": "7.8E-2",
+            "Genes": "UBE2W, CUL5, UBA7, AIRE, FBXW11, UBE2D2, SYVN1, UBA2, ANAPC4, KEAP1, STUB1, SKP1"
+          },
+          {
+            "Pathway": "Amino sugar and nucleotide sugar metabolism",
+            "ID": "hsa00520",
+            "ID :: Gene count": "6",
+            "ID :: P-value": "8.8E-2",
+            "Genes": "CYB5R2, NAGK, GFPT2, GMPPA, PGM3, HK2"
+          }
+        ],
+        "markdown": "| Pathway                                     | ID       |   ID :: Gene count |   ID :: P-value | Genes                                                                                                   |\n|:--------------------------------------------|:---------|-------------------:|----------------:|:--------------------------------------------------------------------------------------------------------|\n| RNA degradation                             | hsa03018 |                 10 |           0.014 | PAN2, EDC4, LSM6, CNOT7, DIS3, CNOT2, PABPC3, DCPS, PFKP, EDC3                                          |\n| Neuroactive ligand-receptor                 | hsa04080 |                 21 |           0.059 | UTS2R, LHCGR, OXTR, CALCRL, NPY5R, PTGER1, CHRNA4, MLNR, SCTR, LPAR1, TACR2,                            |\n| interaction                                 | nan      |                nan |         nan     | GRIK2, HTR5A, SSTR4, HCRTR2, RXFP2, P2RY8, HRH1, HRH3, LPAR6, TSHB                                      |\n| Sulfur metabolism                           | hsa00920 |                  3 |           0.07  | MPST, ETHE1, SUOX                                                                                       |\n| Transcriptional misregulation in            | hsa05202 |                 14 |           0.072 | NGFR, CSF1R, CDKN1B, ITGAM, FUS, IL1R2, JMJD1C, MLF1, FOXO1, PTK2, SPINT1, TLX1,                        |\n| cancer                                      | nan      |                nan |         nan     | ITGB7, MET                                                                                              |\n| Proteoglycans in cancer                     | hsa05205 |                 16 |           0.072 | ARHGEF12, PDPK1, SRC, LUM, ANK3, HIF1A, PTK2, ACTB, VEGFA, SMO, CTSL, TIMP3, ITGAV, PPP1R12B, MET, WNT2 |\n| Ubiquitin mediated proteolysis              | hsa04120 |                 12 |           0.078 | UBE2W, CUL5, UBA7, AIRE, FBXW11, UBE2D2, SYVN1, UBA2, ANAPC4, KEAP1, STUB1, SKP1                        |\n| Amino sugar and nucleotide sugar metabolism | hsa00520 |                  6 |           0.088 | CYB5R2, NAGK, GFPT2, GMPPA, PGM3, HK2                                                                   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "https://doi.org/10.1371/journal.pone.0255708.t002",
+        "pages": [
+          6
+        ]
+      }
+    ]
+  }
+}

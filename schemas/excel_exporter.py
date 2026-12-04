@@ -1,16 +1,34 @@
 import json
 import re
+from datetime import datetime
 from pathlib import Path
-from openpyxl import Workbook
+from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
+# When True, a comment already present in the existing workbook for a table is kept as-is on re-export
+# (manual edits survive reruns). Empty cells receive the automatically extracted footnotes.
+# To refresh a table's auto comment, clear its 'Comments' cell (or set this to False for one run).
+PRESERVE_EXISTING_COMMENTS = True
+
+# Accepts 'Table 1', 'Table1', 'TABLE I', 'Table 3.', 'Table 2: Contd...', 'Table 2 Continued'
 CONTINUATION_RE = re.compile(
-    r"^\s*Table\s+(\d+)\s*[\.\:\-]?\s*(?:Cont\.?|Continued)\b",
+    r"^\s*Table(?:\s+|(?=\d))((?:[IVXLCDM]+|\d+))\s*[\.\:\-|]?\s*(?:Contd?\.{0,3}|Continued)\b",
     re.IGNORECASE,
 )
-TABLE_NUM_RE = re.compile(r"^\s*Table\s+(\d+)\b", re.IGNORECASE)
+TABLE_NUM_RE = re.compile(r"^\s*Table(?:\s+|(?=\d))((?:[IVXLCDM]+|\d+))\b", re.IGNORECASE)
 BATCH_OR_COHORT_RE = re.compile(r"^(?:Batch|Cohort|Set|Group|Phase|Stage)\s+\w+$", re.IGNORECASE)
+
+# PDF glyph encoding quirks:
+# 1) '=' renders as '1⁄4' (fraction slash \u2044) or '¼' (\u00bc)
+# 2) '±' renders as 'Æ' (\u00c6) due to PDF Symbol/font-encoding mapping or CP437/Windows-1252 mismatch
+FRAC_EQ_WORD_RE = re.compile(r"^\s*1\s*\u2044\s*4\s*$")
+BROKEN_EQUALS_RE = re.compile(
+    r"(?<=\b[nNpPrRtTzZ])\s*(?:1\s*[\u2044\u2215]\s*4|\u00bc)\s*(?=[\d<>.\-\u2212])"
+)
+BROKEN_PLUS_MINUS_RE = re.compile(
+    r"(?:(?<=\d)|(?<=\bmean)|(?<=\bMean)|(?<=\bMEAN))\s*\u00c6\s*(?=[\d.]|\bsd\b|\bSD\b|\bsem\b|\bSEM\b|\bse\b|\bSE\b)"
+)
 
 STANDARD_ENTITY_COLS = {
     "variables",
@@ -23,8 +41,65 @@ STANDARD_ENTITY_COLS = {
 }
 
 
+def _fix_broken_symbols(text: str) -> str:
+    """Repair PDF font-encoding quirks: 'n 1⁄4 206' -> 'n = 206' and '61.67 Æ 13.83' -> '61.67 ± 13.83'."""
+    if not text:
+        return text
+    if FRAC_EQ_WORD_RE.match(text):
+        return "="
+    text = BROKEN_EQUALS_RE.sub(" = ", text)
+    text = BROKEN_PLUS_MINUS_RE.sub(" \u00b1 ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _load_json_utf8_safe(json_path: Path) -> dict:
+    """Read JSON as UTF-8, falling back to cp1252 if the file was saved with Windows default encoding."""
+    raw_bytes = json_path.read_bytes()
+    for enc in ("utf-8-sig", "utf-8", "cp1252"):
+        try:
+            return json.loads(raw_bytes.decode(enc))
+        except UnicodeDecodeError:
+            continue
+    return json.loads(raw_bytes.decode("utf-8", errors="replace"))
+
+
+def _table_key(caption: str) -> str:
+    """Stable identity of a table inside a paper's sheet: 'table 3' or 'table iii', else the caption start."""
+    caption = (caption or "").strip()
+    m = TABLE_NUM_RE.match(caption)
+    if m:
+        num = m.group(1)
+        return f"table {int(num) if num.isdigit() else num.lower()}"
+    return re.sub(r"\s+", " ", caption.lower())[:60]
+
+
+def _load_existing_comments(excel_path: Path) -> dict[str, dict[str, str]]:
+    """Read the 'Comments' cell of every table block in an existing workbook: {sheet: {table_key: comment}}."""
+    if not excel_path.exists():
+        return {}
+    try:
+        wb = load_workbook(excel_path, data_only=True)
+    except Exception:
+        return {}
+
+    found: dict[str, dict[str, str]] = {}
+    for ws in wb.worksheets:
+        if ws.title == "Index":
+            continue
+        rows = list(ws.iter_rows(values_only=True))
+        for i, row in enumerate(rows):
+            if row and len(row) > 3 and row[0] == "Table_Index" and row[3] == "Comments" and i + 1 < len(rows):
+                vals = rows[i + 1]
+                caption = str(vals[2] or "") if len(vals) > 2 else ""
+                comment = str(vals[3] or "").strip() if len(vals) > 3 else ""
+                if comment:
+                    found.setdefault(ws.title, {})[_table_key(caption)] = comment
+    wb.close()
+    return found
+
+
 def _merge_continuation_tables(tables: list[dict]) -> list[dict]:
-    """Condense 'Table X. Cont.' fragments into their parent 'Table X' entry and re-index."""
+    """Condense 'Table X. Cont.' / 'Table X: Contd...' fragments (and caption-less direct continuations) into their parent table and re-index."""
     merged: list[dict] = []
 
     for tbl in tables:
@@ -32,21 +107,41 @@ def _merge_continuation_tables(tables: list[dict]) -> list[dict]:
         cont_match = CONTINUATION_RE.match(caption)
 
         if cont_match and merged:
-            target_num = cont_match.group(1)
+            target_num = cont_match.group(1).upper()
             prev_caption = (merged[-1].get("caption") or "").strip()
             prev_match = TABLE_NUM_RE.match(prev_caption)
 
-            if prev_match and prev_match.group(1) == target_num:
+            if prev_match and prev_match.group(1).upper() == target_num:
                 merged[-1]["rows"].extend(tbl.get("rows", []))
                 merged[-1]["row_count"] = len(merged[-1]["rows"])
                 pages = merged[-1].setdefault("pages", [merged[-1].get("page")])
                 if tbl.get("page") and tbl["page"] not in pages:
                     pages.append(tbl["page"])
+                cont_notes = (tbl.get("comments") or "").strip()
+                if cont_notes and cont_notes not in (merged[-1].get("comments") or ""):
+                    merged[-1]["comments"] = f"{merged[-1].get('comments') or ''} {cont_notes}".strip()
                 continue
+
+        if (
+            not caption
+            and merged
+            and tbl.get("columns")
+            and tbl.get("columns") == merged[-1].get("columns")
+            and tbl.get("page")
+            and merged[-1].get("pages")
+            and tbl["page"] == merged[-1]["pages"][-1] + 1
+        ):
+            merged[-1]["rows"].extend(tbl.get("rows", []))
+            merged[-1]["row_count"] = len(merged[-1]["rows"])
+            merged[-1]["pages"].append(tbl["page"])
+            cont_notes = (tbl.get("comments") or "").strip()
+            if cont_notes and cont_notes not in (merged[-1].get("comments") or ""):
+                merged[-1]["comments"] = f"{merged[-1].get('comments') or ''} {cont_notes}".strip()
+            continue
 
         entry = dict(tbl)
         entry["rows"] = list(tbl.get("rows", []))
-        entry["pages"] = [tbl["page"]] if tbl.get("page") else []
+        entry["pages"] = list(tbl["pages"]) if tbl.get("pages") else ([tbl["page"]] if tbl.get("page") else [])
         merged.append(entry)
 
     for new_idx, entry in enumerate(merged, start=1):
@@ -56,17 +151,10 @@ def _merge_continuation_tables(tables: list[dict]) -> list[dict]:
 
 
 def _normalize_grouped_metric_table(columns: list[str], rows: list[dict]) -> tuple[list[str], list[dict]]:
-    """
-    Normalize hierarchical tables into clean structure before flattening:
-    - Case A/B: Grouped metric tables (e.g., Bayrak_2021 Tables 1-6)
-    - Case C: Leaked 'Table N | ...' caption in columns where rows[0] & rows[1] hold the real two-tier headers
-    - Case D: Unmerged two-tier group header tables (e.g., ['Column_1', 'Batch 1', 'Column_3', ...])
-    Leaves all other tables completely untouched.
-    """
+    """Normalize hierarchical tables into clean structure before flattening."""
     if not columns or not rows:
         return columns, rows
 
-    # Case A: Side-caption leaked into Col 0 (e.g., columns[0] starts with "Table " and columns[1] == "Column_2")
     if len(columns) >= 4 and columns[0].startswith("Table ") and columns[1] == "Column_2":
         c1_key = columns[1]
         c2_key = columns[2]
@@ -97,7 +185,6 @@ def _normalize_grouped_metric_table(columns: list[str], rows: list[dict]) -> tup
         if cleaned_rows:
             return new_cols, cleaned_rows
 
-    # Case B: Clean 6-col table where "Number of features" header was clipped into "Column_2"
     if (
         len(columns) == 6
         and columns[0].lower() == "feature selection"
@@ -115,7 +202,6 @@ def _normalize_grouped_metric_table(columns: list[str], rows: list[dict]) -> tup
             new_rows.append(new_r)
         return new_cols, new_rows
 
-    # Case C: Top caption 'Table N | ...' swallowed into columns[], pushing 2-tier headers into rows[0] & rows[1]
     if TABLE_NUM_RE.match(columns[0]) and len(rows) >= 3:
         r0_vals = [str(rows[0].get(c, "")).strip() for c in columns]
         r1_vals = [str(rows[1].get(c, "")).strip() for c in columns]
@@ -154,7 +240,6 @@ def _normalize_grouped_metric_table(columns: list[str], rows: list[dict]) -> tup
             ]
             return promoted_cols, promoted_rows
 
-    # Case D: Two-tier grouped header where row 0 contains sub-column names (no digits in data cells)
     if len(columns) >= 3 and len(rows) >= 2 and any(c.startswith("Column_") for c in columns):
         first_row = rows[0]
         r0_vals = [str(first_row.get(c, "")).strip() for c in columns]
@@ -198,7 +283,7 @@ def _normalize_grouped_metric_table(columns: list[str], rows: list[dict]) -> tup
     return columns, rows
 
 
-def _flatten_table_to_wide_row(table: dict) -> dict[str, str]:
+def _flatten_table_to_wide_row_raw(table: dict) -> dict[str, str]:
     """
     Flatten a single table into a wide dictionary of
     '[Axis :: ][Section :: ][Subgroup :: ]Row_Label :: Column_Header' -> cell_value pairs,
@@ -217,8 +302,7 @@ def _flatten_table_to_wide_row(table: dict) -> dict[str, str]:
         "Comments": str(table.get("comments") or ""),
     }
 
-    # Pass-through when rows already contain pre-flattened hierarchical keys from table_extractor.py
-    if columns[0] == "" and rows and not any(k in columns for k in rows[0].keys()):
+    if rows and not any(k in columns for k in rows[0].keys()):
         seen_keys: dict[str, int] = {}
         for row in rows:
             for k, v in row.items():
@@ -235,6 +319,22 @@ def _flatten_table_to_wide_row(table: dict) -> dict[str, str]:
         return flat
 
     columns, rows = _normalize_grouped_metric_table(columns, rows)
+
+    if all("::" in c for c in columns):
+        seen_keys = {}
+        for row in rows:
+            for col in columns:
+                val = str(row.get(col, "")).strip()
+                if val == "":
+                    continue
+                if col in seen_keys:
+                    seen_keys[col] += 1
+                    header = f"{col}_{seen_keys[col]}"
+                else:
+                    seen_keys[col] = 1
+                    header = col
+                flat[header] = val
+        return flat
 
     row_key_col = columns[0]
     value_cols = columns[1:]
@@ -306,6 +406,22 @@ def _flatten_table_to_wide_row(table: dict) -> dict[str, str]:
     return flat
 
 
+def _flatten_table_to_wide_row(table: dict) -> dict[str, str]:
+    """Flatten a table and repair glyph encoding quirks ('1⁄4' -> '=', 'Æ' -> '±') across all keys and values."""
+    raw = _flatten_table_to_wide_row_raw(table)
+    out: dict[str, str] = {}
+    for k, v in raw.items():
+        key = _fix_broken_symbols(str(k))
+        val = _fix_broken_symbols(str(v))
+        if key in out:
+            n = 2
+            while f"{key}_{n}" in out:
+                n += 1
+            key = f"{key}_{n}"
+        out[key] = val
+    return out
+
+
 def _safe_sheet_name(paper_id: str, existing_names: set[str]) -> str:
     """Sanitize and truncate sheet title to Excel's 31-character limit."""
     cleaned = re.sub(r"[\\/*?:\[\]]", "_", paper_id).strip() or "Paper"
@@ -321,13 +437,9 @@ def _safe_sheet_name(paper_id: str, existing_names: set[str]) -> str:
 
 
 def export_papers_to_excel(json_paths: list[Path], excel_path: Path) -> Path:
-    """
-    Create a multi-sheet Excel workbook:
-    - Sheet 1 ('Index'): Overview table of all papers with clickable links.
-    - One sheet per paper:
-      - Metadata block (header row + value row, ready for manual paste if metadata extraction is skipped)
-      - One wide flattened block per condensed table (Table_Index, Pages, Caption, Comments, ...data...)
-    """
+    """Create a multi-sheet Excel workbook from extracted paper JSON files."""
+    existing_comments = _load_existing_comments(excel_path) if PRESERVE_EXISTING_COMMENTS else {}
+
     wb = Workbook()
     index_ws = wb.active
     index_ws.title = "Index"
@@ -347,8 +459,7 @@ def export_papers_to_excel(json_paths: list[Path], excel_path: Path) -> Path:
     existing_sheets = {"Index"}
 
     for json_path in sorted(json_paths):
-        with open(json_path, "r", encoding="utf-8") as f:
-            payload = json.load(f)
+        payload = _load_json_utf8_safe(json_path)
 
         meta = payload.get("metadata") or {}
         extraction = payload.get("extraction") or payload
@@ -373,7 +484,6 @@ def export_papers_to_excel(json_paths: list[Path], excel_path: Path) -> Path:
         link_cell.hyperlink = f"#'{sheet_name}'!A1"
         link_cell.font = Font(color="0563C1", underline="single")
 
-        # Block 1: Paper Metadata (Header Row + Values Row)
         meta_fields = ["paper_id", "title", "authors", "year", "doi", "page_count"]
         ws.append(meta_fields)
         for c_idx in range(1, len(meta_fields) + 1):
@@ -389,12 +499,15 @@ def export_papers_to_excel(json_paths: list[Path], excel_path: Path) -> Path:
             meta.get("page_count", ""),
         ])
 
-        # Blocks 2..N: Each Condensed Table (Header Row + Values Row)
         for tbl in condensed_tables:
             ws.append([])
             flat_row = _flatten_table_to_wide_row(tbl)
             if not flat_row:
                 continue
+
+            kept = existing_comments.get(sheet_name, {}).get(_table_key(tbl.get("caption") or ""))
+            if kept:
+                flat_row["Comments"] = kept
 
             headers = list(flat_row.keys())
             values = list(flat_row.values())
@@ -417,5 +530,11 @@ def export_papers_to_excel(json_paths: list[Path], excel_path: Path) -> Path:
         index_ws.column_dimensions[get_column_letter(c_idx)].width = width
 
     excel_path.parent.mkdir(parents=True, exist_ok=True)
-    wb.save(excel_path)
+    try:
+        wb.save(excel_path)
+    except PermissionError:
+        fallback = excel_path.with_name(f"{excel_path.stem}_{datetime.now():%Y%m%d_%H%M%S}{excel_path.suffix}")
+        wb.save(fallback)
+        print(f"WARNING: {excel_path.name} is open in Excel and could not be overwritten. Saved to {fallback.name} instead.")
+        return fallback
     return excel_path

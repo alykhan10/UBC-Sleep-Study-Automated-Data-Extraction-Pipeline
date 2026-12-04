@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "paper_id": "Goody_2022",
+    "title": "Analysis of nocturnal, hypoxia-induced miRNAs in sleep apnea patients",
+    "authors": "Philip Roger Goody, Lisa Nachtsheim, Mohammed Rabiul Hosen, Miriam von Krosigk, Dominik Christmann, Jens Peter Klussmann, Andreas Zietzer, Nils Breitrück, Felix Jansen, Stefanie Jansen",
+    "year": 2022,
+    "doi": "10.1371/journal.pone.0263747",
+    "page_count": 11
+  },
+  "extraction": {
+    "paper_id": "Goody_2022",
+    "source_file": "Goody_2022.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1. Baseline characteristics.",
+        "row_count": 25,
+        "column_count": 4,
+        "columns": [
+          "",
+          "Number (%)",
+          "Median Age (y)",
+          "BMI"
+        ],
+        "rows": [
+          {
+            "Demographic summary :: Total :: Number (%)": "22",
+            "Demographic summary :: Total :: Median Age (y)": "44",
+            "Demographic summary :: Total :: BMI": "28,7 kg/m2"
+          },
+          {
+            "Demographic summary :: Female :: Number (%)": "3 (14%)",
+            "Demographic summary :: Female :: Median Age (y)": "30,2",
+            "Demographic summary :: Female :: BMI": "30,1 kg/m2"
+          },
+          {
+            "Demographic summary :: Male :: Number (%)": "19 (86%)",
+            "Demographic summary :: Male :: Median Age (y)": "44,1",
+            "Demographic summary :: Male :: BMI": "28,4 kg/m2"
+          },
+          {
+            "Polysomnography findings :: mean ESS :: Number (%)": "9,9",
+            "Polysomnography findings :: mean ESS :: Median Age (y)": "IQR ESS",
+            "Polysomnography findings :: mean ESS :: BMI": "6,5"
+          },
+          {
+            "Polysomnography findings :: mean AHI (/hr) :: Number (%)": "28,3",
+            "Polysomnography findings :: mean AHI (/hr) :: Median Age (y)": "IQR AHI",
+            "Polysomnography findings :: mean AHI (/hr) :: BMI": "21,55"
+          },
+          {
+            "Polysomnography findings :: mean ODI (/hr) :: Number (%)": "21,7",
+            "Polysomnography findings :: mean ODI (/hr) :: Median Age (y)": "IQR ODI",
+            "Polysomnography findings :: mean ODI (/hr) :: BMI": "19,125"
+          },
+          {
+            "Polysomnography findings :: mean O2 Sat Nadir (%) :: Number (%)": "79,1",
+            "Polysomnography findings :: mean O2 Sat Nadir (%) :: Median Age (y)": "IQR O2 Sat nadir",
+            "Polysomnography findings :: mean O2 Sat Nadir (%) :: BMI": "9,25"
+          },
+          {
+            "OSA Severety :: Number (%)": "Mild",
+            "OSA Severety :: Median Age (y)": "Moderate",
+            "OSA Severety :: BMI": "Severe"
+          },
+          {
+            "OSA Severety :: Number (%)": "4 (18%)",
+            "OSA Severety :: Median Age (y)": "8 (36,4%)",
+            "OSA Severety :: BMI": "10 (45,6%)"
+          },
+          {
+            "Cardiovascular Riskfactors (n) :: art. Hypertension :: Number (%)": "5"
+          },
+          {
+            "Cardiovascular Riskfactors (n) :: Hyperlipoproteinemia :: Number (%)": "0"
+          },
+          {
+            "Cardiovascular Riskfactors (n) :: Diabetes :: Number (%)": "0"
+          },
+          {
+            "Cardiovascular Riskfactors (n) :: CAD :: Number (%)": "1"
+          },
+          {
+            "Cardiovascular Riskfactors (n) :: PAD :: Number (%)": "1"
+          },
+          {
+            "Cardiovascular Riskfactors (n) :: Smoking :: Number (%)": "4 (5–20 py)"
+          },
+          {
+            "Laboratory parameters :: Number (%)": "mean"
+          },
+          {
+            "Laboratory parameters :: Kreatinin (mg/dl) :: Number (%)": "0,92"
+          },
+          {
+            "Laboratory parameters :: GFR (mL/min) :: Number (%)": "96,7"
+          },
+          {
+            "Laboratory parameters :: Leucocytes (x1E9/l) :: Number (%)": "7,7"
+          },
+          {
+            "Laboratory parameters :: CRP (mg/l) :: Number (%)": "6,7"
+          },
+          {
+            "Medications on admission (n) :: ACE inhibitor :: Number (%)": "4"
+          },
+          {
+            "Medications on admission (n) :: Angiotensine receptor blockers :: Number (%)": "2"
+          },
+          {
+            "Medications on admission (n) :: Beta blockers :: Number (%)": "3"
+          },
+          {
+            "Medications on admission (n) :: Calcium channel blockers :: Number (%)": "2"
+          },
+          {
+            "Medications on admission (n) :: Diuretics :: Number (%)": "2"
+          },
+          {
+            "Medications on admission (n) :: Statins :: Number (%)": "3"
+          },
+          {
+            "Medications on admission (n) :: Nitrates :: Number (%)": "1"
+          }
+        ],
+        "markdown": "| Demographic summary                              | Number (%)   | Median Age (y)   | BMI        |\n|:-------------------------------------------------|:-------------|:-----------------|:-----------|\n| Total                                            | 22           | 44               | 28,7 kg/m2 |\n| Female                                           | 3 (14%)      | 30,2             | 30,1 kg/m2 |\n| Male                                             | 19 (86%)     | 44,1             | 28,4 kg/m2 |\n| Polysomnography findings mean ESS                | 9,9          | IQR ESS          | 6,5        |\n| mean AHI (/hr)                                   | 28,3         | IQR AHI          | 21,55      |\n| mean ODI (/hr)                                   | 21,7         | IQR ODI          | 19,125     |\n| mean O2 Sat Nadir (%)                            | 79,1         | IQR O2 Sat nadir | 9,25       |\n| OSA Severety                                     |              |                  |            |\n|                                                  | Mild         | Moderate         | Severe     |\n|                                                  | 4 (18%)      | 8 (36,4%)        | 10 (45,6%) |\n| Cardiovascular Riskfactors (n) art. Hypertension | 5            |                  |            |\n| Hyperlipoproteinemia                             | 0            |                  |            |\n| Diabetes                                         | 0            |                  |            |\n| CAD                                              | 1            |                  |            |\n| PAD                                              | 1            |                  |            |\n| Smoking                                          | 4 (5–20 py)  |                  |            |\n| Laboratory parameters                            |              |                  |            |\n|                                                  | mean         |                  |            |\n| Kreatinin (mg/dl)                                | 0,92         |                  |            |\n| GFR (mL/min)                                     | 96,7         |                  |            |\n| Leucocytes (x1E9/l)                              | 7,7          |                  |            |\n| CRP (mg/l)                                       | 6,7          |                  |            |\n| Medications on admission (n)                     |              |                  |            |\n| ACE inhibitor                                    | 4            |                  |            |\n| Angiotensine receptor blockers                   | 2            |                  |            |\n| Beta blockers                                    | 3            |                  |            |\n| Calcium channel blockers                         | 2            |                  |            |\n| Diuretics                                        | 2            |                  |            |\n| Statins                                          | 3            |                  |            |\n| Nitrates                                         | 1            |                  |            |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "N/A",
+        "pages": [
+          4
+        ]
+      }
+    ]
+  }
+}

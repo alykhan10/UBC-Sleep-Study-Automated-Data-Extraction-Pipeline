@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "paper_id": "LiY_2022",
+    "title": "Identifying Obstructive Sleep Apnea Syndrome-Associated Genes and Pathways through Weighted Gene Coexpression Network Analysis",
+    "authors": "Yan Li, Li Li, Hua Zhao, Xiwen Gao, Shanqun Li",
+    "year": 2022,
+    "doi": "10.1155/2022/3993509",
+    "page_count": 13
+  },
+  "extraction": {
+    "paper_id": "LiY_2022",
+    "source_file": "LiY_2022.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 11,
+        "caption": "Table 1: The hub genes with higher degrees of PPI network of OSAS.",
+        "row_count": 8,
+        "column_count": 4,
+        "columns": [
+          "Gene symbol",
+          "Description",
+          "Degree",
+          "Module"
+        ],
+        "rows": [
+          {
+            "Gene symbol :: DDX46 :: Description": "DEAD-box helicase 46",
+            "Gene symbol :: DDX46 :: Degree": "8",
+            "Gene symbol :: DDX46 :: Module": "Green-yellow"
+          },
+          {
+            "Gene symbol :: RNF115 :: Description": "Ring finger protein 115",
+            "Gene symbol :: RNF115 :: Degree": "8",
+            "Gene symbol :: RNF115 :: Module": "Green-yellow"
+          },
+          {
+            "Gene symbol :: COPA :: Description": "Coatomer subunit α",
+            "Gene symbol :: COPA :: Degree": "8",
+            "Gene symbol :: COPA :: Module": "Green-yellow"
+          },
+          {
+            "Gene symbol :: FBXO4 :: Description": "F-box protein 4",
+            "Gene symbol :: FBXO4 :: Degree": "8",
+            "Gene symbol :: FBXO4 :: Module": "Green-yellow"
+          },
+          {
+            "Gene symbol :: PA2G4 :: Description": "Proliferation-associated 2G4",
+            "Gene symbol :: PA2G4 :: Degree": "94",
+            "Gene symbol :: PA2G4 :: Module": "Purple"
+          },
+          {
+            "Gene symbol :: NHP2L1 :: Description": "U4/U6 small nuclear ribonucleoprotein",
+            "Gene symbol :: NHP2L1 :: Degree": "94",
+            "Gene symbol :: NHP2L1 :: Module": "Purple"
+          },
+          {
+            "Gene symbol :: CDC20 :: Description": "Cell division cycle 20",
+            "Gene symbol :: CDC20 :: Degree": "33",
+            "Gene symbol :: CDC20 :: Module": "Purple"
+          },
+          {
+            "Gene symbol :: PCNA :: Description": "Proliferating cell nuclear antigen",
+            "Gene symbol :: PCNA :: Degree": "23",
+            "Gene symbol :: PCNA :: Module": "Purple"
+          }
+        ],
+        "markdown": "| Gene symbol :: DDX46 :: Description   |   Gene symbol :: DDX46 :: Degree | Gene symbol :: DDX46 :: Module   | Gene symbol :: RNF115 :: Description   |   Gene symbol :: RNF115 :: Degree | Gene symbol :: RNF115 :: Module   | Gene symbol :: COPA :: Description   |   Gene symbol :: COPA :: Degree | Gene symbol :: COPA :: Module   | Gene symbol :: FBXO4 :: Description   |   Gene symbol :: FBXO4 :: Degree | Gene symbol :: FBXO4 :: Module   | Gene symbol :: PA2G4 :: Description   |   Gene symbol :: PA2G4 :: Degree | Gene symbol :: PA2G4 :: Module   | Gene symbol :: NHP2L1 :: Description   |   Gene symbol :: NHP2L1 :: Degree | Gene symbol :: NHP2L1 :: Module   | Gene symbol :: CDC20 :: Description   |   Gene symbol :: CDC20 :: Degree | Gene symbol :: CDC20 :: Module   | Gene symbol :: PCNA :: Description   |   Gene symbol :: PCNA :: Degree | Gene symbol :: PCNA :: Module   |\n|:--------------------------------------|---------------------------------:|:---------------------------------|:---------------------------------------|----------------------------------:|:----------------------------------|:-------------------------------------|--------------------------------:|:--------------------------------|:--------------------------------------|---------------------------------:|:---------------------------------|:--------------------------------------|---------------------------------:|:---------------------------------|:---------------------------------------|----------------------------------:|:----------------------------------|:--------------------------------------|---------------------------------:|:---------------------------------|:-------------------------------------|--------------------------------:|:--------------------------------|\n| DEAD-box helicase 46                  |                                8 | Green-yellow                     | nan                                    |                               nan | nan                               | nan                                  |                             nan | nan                             | nan                                   |                              nan | nan                              | nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                   |                              nan | nan                              | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | Ring finger protein 115                |                                 8 | Green-yellow                      | nan                                  |                             nan | nan                             | nan                                   |                              nan | nan                              | nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                   |                              nan | nan                              | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | Coatomer subunit α                   |                               8 | Green-yellow                    | nan                                   |                              nan | nan                              | nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                   |                              nan | nan                              | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                  |                             nan | nan                             | F-box protein 4                       |                                8 | Green-yellow                     | nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                   |                              nan | nan                              | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                  |                             nan | nan                             | nan                                   |                              nan | nan                              | Proliferation-associated 2G4          |                               94 | Purple                           | nan                                    |                               nan | nan                               | nan                                   |                              nan | nan                              | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                  |                             nan | nan                             | nan                                   |                              nan | nan                              | nan                                   |                              nan | nan                              | U4/U6 small nuclear ribonucleoprotein  |                                94 | Purple                            | nan                                   |                              nan | nan                              | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                  |                             nan | nan                             | nan                                   |                              nan | nan                              | nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | Cell division cycle 20                |                               33 | Purple                           | nan                                  |                             nan | nan                             |\n| nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                  |                             nan | nan                             | nan                                   |                              nan | nan                              | nan                                   |                              nan | nan                              | nan                                    |                               nan | nan                               | nan                                   |                              nan | nan                              | Proliferating cell nuclear antigen   |                              23 | Purple                          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": ""
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import json
 import logging
 from pathlib import Path
+from extraction.metadata_extractor import extract_paper_metadata
 from extraction.table_extractor import build_converter, extract_tables_from_pdf
 from schemas.excel_exporter import export_papers_to_excel
 
@@ -51,17 +52,11 @@ def run_pipeline(
             if converter is None:
                 converter = build_converter()
 
+            metadata = extract_paper_metadata(pdf_path)
             table_data = extract_tables_from_pdf(pdf_path, converter=converter)
 
             payload = {
-                "metadata": {
-                    "paper_id": pdf_path.stem,
-                    "title": "",
-                    "authors": "",
-                    "year": "",
-                    "doi": "",
-                    "page_count": "",
-                },
+                "metadata": metadata,
                 "extraction": table_data,
             }
 
@@ -69,7 +64,8 @@ def run_pipeline(
                 json.dump(payload, f, indent=2, ensure_ascii=False)
 
             logger.info(
-                f"Saved {output_file.name} ({table_data['table_count']} tables extracted)."
+                f"Saved {output_file.name} "
+                f"(DOI: {metadata.get('doi') or 'N/A'} | {table_data['table_count']} tables extracted)."
             )
             json_outputs.append(output_file)
 

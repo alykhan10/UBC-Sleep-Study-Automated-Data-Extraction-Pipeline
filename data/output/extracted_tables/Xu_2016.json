@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "paper_id": "Xu_2016",
+    "title": "Metabolomics Profiling for Obstructive Sleep Apnea and Simple Snorers",
+    "authors": "Huajun Xu, Xiaojiao Zheng, Yingjun Qian, Jian Guan, Hongliang Yi, Jianyin Zou, Yuyu Wang, Lili Meng, Aihua Zhao, Shankai Yin, Wei Jia",
+    "year": 2016,
+    "doi": "10.1038/srep30958",
+    "page_count": 9
+  },
+  "extraction": {
+    "paper_id": "Xu_2016",
+    "source_file": "Xu_2016.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 2,
+        "caption": "Table 1. Demographic characteristics of the enrolled subjects. Abbreviations: SS, simple snorers; OSA,",
+        "row_count": 25,
+        "column_count": 7,
+        "columns": [
+          "Index",
+          "Normal group :: (n =​ 30)",
+          "SS group :: (n =​ 30)",
+          "OSA group :: (n =​ 60)",
+          "OSA group :: p1",
+          "OSA group :: p2",
+          "OSA group :: p3"
+        ],
+        "rows": [
+          {
+            "Index": "Age (years)",
+            "Normal group :: (n =​ 30)": "44.90 ±​ 9.48",
+            "SS group :: (n =​ 30)": "41.53 ±​ 12.20",
+            "OSA group :: (n =​ 60)": "42.73 ±​ 13.13",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "Male sex, n",
+            "Normal group :: (n =​ 30)": "15",
+            "SS group :: (n =​ 30)": "15",
+            "OSA group :: (n =​ 60)": "30",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "BMI (Kg/m2)",
+            "Normal group :: (n =​ 30)": "23.08 ±​ 2.25",
+            "SS group :: (n =​ 30)": "22.97 ±​ 2.27",
+            "OSA group :: (n =​ 60)": "23.71 ±​ 2.26",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "TC (mmol/L)",
+            "Normal group :: (n =​ 30)": "4.23 ±​ 1.01",
+            "SS group :: (n =​ 30)": "4.45 ±​ 0.81",
+            "OSA group :: (n =​ 60)": "4.72 ±​ 0.76",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "*​",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "TG (mmol/L)",
+            "Normal group :: (n =​ 30)": "1.19 ±​ 1.19",
+            "SS group :: (n =​ 30)": "1.37 ±​ 0.81",
+            "OSA group :: (n =​ 60)": "2.06 ±​ 2.06",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "*​",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "HDL (mmol/L)",
+            "Normal group :: (n =​ 30)": "1.16 ±​ 0.26",
+            "SS group :: (n =​ 30)": "1.14 ±​ 0.22",
+            "OSA group :: (n =​ 60)": "1.08 ±​ 0.23",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "LDL (mmol/L)",
+            "Normal group :: (n =​ 30)": "2.50 ±​ 0.69",
+            "SS group :: (n =​ 30)": "2.84 ±​ 0.68",
+            "OSA group :: (n =​ 60)": "2.88 ±​ 0.63",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "*​",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "ApoA-I (g/L)",
+            "Normal group :: (n =​ 30)": "1.19 ±​ 0.18",
+            "SS group :: (n =​ 30)": "1.27 ±​ 0.21",
+            "OSA group :: (n =​ 60)": "1.30 ±​ 0.22",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "*​",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "ApoB (g/L)",
+            "Normal group :: (n =​ 30)": "0.68 ±​ 0.12",
+            "SS group :: (n =​ 30)": "0.76 ±​ 0.16",
+            "OSA group :: (n =​ 60)": "0.84 ±​ 0.16",
+            "OSA group :: p1": "*​",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": "*​"
+          },
+          {
+            "Index": "ApoE (mg/dL)",
+            "Normal group :: (n =​ 30)": "4.02 ±​ 1.56",
+            "SS group :: (n =​ 30)": "3.87 ±​ 0.98",
+            "OSA group :: (n =​ 60)": "4.95 ±​ 1.85",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "*​",
+            "OSA group :: p3": "†"
+          },
+          {
+            "Index": "Lpa (mg/L)",
+            "Normal group :: (n =​ 30)": "10.84 ±​ 12.65",
+            "SS group :: (n =​ 30)": "16.62 ±​ 24.10",
+            "OSA group :: (n =​ 60)": "17.48 ±​ 18.59",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "Glucose (mmol/L)",
+            "Normal group :: (n =​ 30)": "4.96 ±​ 0.51",
+            "SS group :: (n =​ 30)": "5.05 ±​ 0.33",
+            "OSA group :: (n =​ 60)": "5.10 ±​ 0.72",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "Insulin (μ​U/mL)",
+            "Normal group :: (n =​ 30)": "6.52 ±​ 3.05",
+            "SS group :: (n =​ 30)": "8.49 ±​ 3.93",
+            "OSA group :: (n =​ 60)": "11.39 ±​ 7.49",
+            "OSA group :: p1": "*​",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "HOMA-IR",
+            "Normal group :: (n =​ 30)": "1.45 ±​ 0.71",
+            "SS group :: (n =​ 30)": "1.91 ±​ 0.90",
+            "OSA group :: (n =​ 60)": "2.61 ±​ 1.70",
+            "OSA group :: p1": "‡",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "SBP (mmHg)",
+            "Normal group :: (n =​ 30)": "119.43 ±​ 14.56",
+            "SS group :: (n =​ 30)": "118.50 ±​ 9.58",
+            "OSA group :: (n =​ 60)": "124.87 ±​ 11.45",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": "*​"
+          },
+          {
+            "Index": "DBP (mmHg)",
+            "Normal group :: (n =​ 30)": "75.43 ±​ 8.56",
+            "SS group :: (n =​ 30)": "73.83 ±​ 8.65",
+            "OSA group :: (n =​ 60)": "78.52 ±​ 9.71",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": "*​"
+          },
+          {
+            "Index": "NC (cm)",
+            "Normal group :: (n =​ 30)": "35.08 ±​ 3.58",
+            "SS group :: (n =​ 30)": "36.10 ±​ 3.47",
+            "OSA group :: (n =​ 60)": "37.31 ±​ 3.28",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "†",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "WC (cm)",
+            "Normal group :: (n =​ 30)": "81.15 ±​ 16.30",
+            "SS group :: (n =​ 30)": "84.33 ±​ 7.07",
+            "OSA group :: (n =​ 60)": "89.31 ±​ 9.03",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "†",
+            "OSA group :: p3": "†"
+          },
+          {
+            "Index": "HC (cm)",
+            "Normal group :: (n =​ 30)": "94.80 ±​ 5.77",
+            "SS group :: (n =​ 30)": "96.15 ±​ 5.19",
+            "OSA group :: (n =​ 60)": "96.03 ±​ 12.84",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "ESS",
+            "Normal group :: (n =​ 30)": "2.30 ±​ 2.51",
+            "SS group :: (n =​ 30)": "6.77 ±​ 6.00",
+            "OSA group :: (n =​ 60)": "7.97 ±​ 5.64",
+            "OSA group :: p1": "‡",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": ""
+          },
+          {
+            "Index": "AHI",
+            "Normal group :: (n =​ 30)": "0.62 ±​ 0.60",
+            "SS group :: (n =​ 30)": "1.98 ±​ 1.35",
+            "OSA group :: (n =​ 60)": "34.40 ±​ 24.33",
+            "OSA group :: p1": "‡",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": "‡"
+          },
+          {
+            "Index": "Mean SaO2",
+            "Normal group :: (n =​ 30)": "96.88 ±​ 1.60",
+            "SS group :: (n =​ 30)": "95.90 ±​ 1.52",
+            "OSA group :: (n =​ 60)": "94.90 ±​ 1.95",
+            "OSA group :: p1": "*​",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": "*​"
+          },
+          {
+            "Index": "LSpO2",
+            "Normal group :: (n =​ 30)": "94.47 ±​ 3.69",
+            "SS group :: (n =​ 30)": "93.40 ±​ 3.58",
+            "OSA group :: (n =​ 60)": "82.33 ±​ 8.23",
+            "OSA group :: p1": "",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": "‡"
+          },
+          {
+            "Index": "ODI",
+            "Normal group :: (n =​ 30)": "0.89 ±​ 0.99",
+            "SS group :: (n =​ 30)": "2.56 ±​ 1.84",
+            "OSA group :: (n =​ 60)": "34.54 ±​ 25.59",
+            "OSA group :: p1": "‡",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": "‡"
+          },
+          {
+            "Index": "ArI",
+            "Normal group :: (n =​ 30)": "10.90 ±​ 4.48",
+            "SS group :: (n =​ 30)": "16.23 ±​ 9.68",
+            "OSA group :: (n =​ 60)": "25.49 ±​ 15.63",
+            "OSA group :: p1": "†",
+            "OSA group :: p2": "‡",
+            "OSA group :: p3": "†"
+          }
+        ],
+        "markdown": "| Index            | Normal group :: (n =​ 30)   | SS group :: (n =​ 30)   | OSA group :: (n =​ 60)   | OSA group :: p1   | OSA group :: p2   | OSA group :: p3   |\n|:-----------------|:----------------------------|:------------------------|:-------------------------|:------------------|:------------------|:------------------|\n| Age (years)      | 44.90 ±​ 9.48               | 41.53 ±​ 12.20          | 42.73 ±​ 13.13           |                   |                   |                   |\n| Male sex, n      | 15                          | 15                      | 30                       |                   |                   |                   |\n| BMI (Kg/m2)      | 23.08 ±​ 2.25               | 22.97 ±​ 2.27           | 23.71 ±​ 2.26            |                   |                   |                   |\n| TC (mmol/L)      | 4.23 ±​ 1.01                | 4.45 ±​ 0.81            | 4.72 ±​ 0.76             |                   | *​                |                   |\n| TG (mmol/L)      | 1.19 ±​ 1.19                | 1.37 ±​ 0.81            | 2.06 ±​ 2.06             |                   | *​                |                   |\n| HDL (mmol/L)     | 1.16 ±​ 0.26                | 1.14 ±​ 0.22            | 1.08 ±​ 0.23             |                   |                   |                   |\n| LDL (mmol/L)     | 2.50 ±​ 0.69                | 2.84 ±​ 0.68            | 2.88 ±​ 0.63             |                   | *​                |                   |\n| ApoA-I (g/L)     | 1.19 ±​ 0.18                | 1.27 ±​ 0.21            | 1.30 ±​ 0.22             |                   | *​                |                   |\n| ApoB (g/L)       | 0.68 ±​ 0.12                | 0.76 ±​ 0.16            | 0.84 ±​ 0.16             | *​                | ‡                 | *​                |\n| ApoE (mg/dL)     | 4.02 ±​ 1.56                | 3.87 ±​ 0.98            | 4.95 ±​ 1.85             |                   | *​                | †                 |\n| Lpa (mg/L)       | 10.84 ±​ 12.65              | 16.62 ±​ 24.10          | 17.48 ±​ 18.59           |                   |                   |                   |\n| Glucose (mmol/L) | 4.96 ±​ 0.51                | 5.05 ±​ 0.33            | 5.10 ±​ 0.72             |                   |                   |                   |\n| Insulin (μ​U/mL) | 6.52 ±​ 3.05                | 8.49 ±​ 3.93            | 11.39 ±​ 7.49            | *​                | ‡                 |                   |\n| HOMA-IR          | 1.45 ±​ 0.71                | 1.91 ±​ 0.90            | 2.61 ±​ 1.70             | ‡                 | ‡                 |                   |\n| SBP (mmHg)       | 119.43 ±​ 14.56             | 118.50 ±​ 9.58          | 124.87 ±​ 11.45          |                   |                   | *​                |\n| DBP (mmHg)       | 75.43 ±​ 8.56               | 73.83 ±​ 8.65           | 78.52 ±​ 9.71            |                   |                   | *​                |\n| NC (cm)          | 35.08 ±​ 3.58               | 36.10 ±​ 3.47           | 37.31 ±​ 3.28            |                   | †                 |                   |\n| WC (cm)          | 81.15 ±​ 16.30              | 84.33 ±​ 7.07           | 89.31 ±​ 9.03            |                   | †                 | †                 |\n| HC (cm)          | 94.80 ±​ 5.77               | 96.15 ±​ 5.19           | 96.03 ±​ 12.84           |                   |                   |                   |\n| ESS              | 2.30 ±​ 2.51                | 6.77 ±​ 6.00            | 7.97 ±​ 5.64             | ‡                 | ‡                 |                   |\n| AHI              | 0.62 ±​ 0.60                | 1.98 ±​ 1.35            | 34.40 ±​ 24.33           | ‡                 | ‡                 | ‡                 |\n| Mean SaO2        | 96.88 ±​ 1.60               | 95.90 ±​ 1.52           | 94.90 ±​ 1.95            | *​                | ‡                 | *​                |\n| LSpO2            | 94.47 ±​ 3.69               | 93.40 ±​ 3.58           | 82.33 ±​ 8.23            |                   | ‡                 | ‡                 |\n| ODI              | 0.89 ±​ 0.99                | 2.56 ±​ 1.84            | 34.54 ±​ 25.59           | ‡                 | ‡                 | ‡                 |\n| ArI              | 10.90 ±​ 4.48               | 16.23 ±​ 9.68           | 25.49 ±​ 15.63           | †                 | ‡                 | †                 |"
+      }
+    ]
+  }
+}

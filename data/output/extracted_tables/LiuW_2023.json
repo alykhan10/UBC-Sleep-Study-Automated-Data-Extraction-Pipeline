@@ -1,0 +1,395 @@
+{
+  "metadata": {
+    "paper_id": "LiuW_2023",
+    "title": "Development and validation of a genomic nomogram based on a ceRNA network for comprehensive analysis of obstructive sleep apnea",
+    "authors": "Wang Liu, Xishi Sun, Jiewen Huang, Jinjian Zhang, Zhengshi Liang, Jinru Zhu, Tao Chen, Yu Zeng, Min Peng, Xiongbin Li, Lijuan Zeng, Wei Lei, Junfen Cheng",
+    "year": 2023,
+    "doi": "10.3389/fgene.2023.1084552",
+    "page_count": 20
+  },
+  "extraction": {
+    "paper_id": "LiuW_2023",
+    "source_file": "LiuW_2023.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "TABLE 1 Clinical characteristics of the study subjects.",
+        "row_count": 18,
+        "column_count": 7,
+        "columns": [
+          "Column_1",
+          "Training cohort :: Normal group",
+          "Training cohort :: Obesity OSA",
+          "Internal validation :: P",
+          "Internal validation :: Normal group",
+          "Internal validation :: Non-obese OSA",
+          "Internal validation :: P_1"
+        ],
+        "rows": [
+          {
+            "Column_1": "Number",
+            "Training cohort :: Normal group": "3",
+            "Training cohort :: Obesity OSA": "3",
+            "Internal validation :: P": "—",
+            "Internal validation :: Normal group": "3",
+            "Internal validation :: Non-obese OSA": "3",
+            "Internal validation :: P_1": "—"
+          },
+          {
+            "Column_1": "Male",
+            "Training cohort :: Normal group": "3",
+            "Training cohort :: Obesity OSA": "3",
+            "Internal validation :: P": "—",
+            "Internal validation :: Normal group": "3",
+            "Internal validation :: Non-obese OSA": "3",
+            "Internal validation :: P_1": "—"
+          },
+          {
+            "Column_1": "Age (years)",
+            "Training cohort :: Normal group": "33.00 ± 4.36",
+            "Training cohort :: Obesity OSA": "32.00 ± 1.00",
+            "Internal validation :: P": "0.718",
+            "Internal validation :: Normal group": "33.00 ± 4.36",
+            "Internal validation :: Non-obese OSA": "31.00 ± 3.61",
+            "Internal validation :: P_1": "0.573"
+          },
+          {
+            "Column_1": "BMI(Kg/m2)",
+            "Training cohort :: Normal group": "22.77 ± 2.15",
+            "Training cohort :: Obesity OSA": "31.40 ± 1.18",
+            "Internal validation :: P": "0.004",
+            "Internal validation :: Normal group": "22.77 ± 2.15",
+            "Internal validation :: Non-obese OSA": "25.00 ± 1.06",
+            "Internal validation :: P_1": "0.181"
+          },
+          {
+            "Column_1": "NC(cm)",
+            "Training cohort :: Normal group": "37.67 ± 0.58",
+            "Training cohort :: Obesity OSA": "44.33 ± 3.51",
+            "Internal validation :: P": "0.032",
+            "Internal validation :: Normal group": "37.67 ± 0.58",
+            "Internal validation :: Non-obese OSA": "42.67 ± 0.58",
+            "Internal validation :: P_1": "<0.001"
+          },
+          {
+            "Column_1": "WC(cm)",
+            "Training cohort :: Normal group": "84.67 ± 5.03",
+            "Training cohort :: Obesity OSA": "104.67 ± 8.50",
+            "Internal validation :: P": "0.025",
+            "Internal validation :: Normal group": "84.67 ± 5.03",
+            "Internal validation :: Non-obese OSA": "93.33 ± 3.79",
+            "Internal validation :: P_1": "0.076"
+          },
+          {
+            "Column_1": "SBP(mmHg)",
+            "Training cohort :: Normal group": "120.33 ± 9.24",
+            "Training cohort :: Obesity OSA": "134.67 ± 4.93",
+            "Internal validation :: P": "0.077",
+            "Internal validation :: Normal group": "120.33 ± 9.24",
+            "Internal validation :: Non-obese OSA": "128.33 ± 10.97",
+            "Internal validation :: P_1": "0.389"
+          },
+          {
+            "Column_1": "DBP(mmHg)",
+            "Training cohort :: Normal group": "72.67 ± 4.04",
+            "Training cohort :: Obesity OSA": "85.67 ± 4.16",
+            "Internal validation :: P": "0.018",
+            "Internal validation :: Normal group": "72.67 ± 4.04",
+            "Internal validation :: Non-obese OSA": "82.67 ± 8.50",
+            "Internal validation :: P_1": "0.140"
+          },
+          {
+            "Column_1": "HR(times/min)",
+            "Training cohort :: Normal group": "68.00 ± 5.29",
+            "Training cohort :: Obesity OSA": "80.33 ± 16.62",
+            "Internal validation :: P": "0.288",
+            "Internal validation :: Normal group": "68.00 ± 5.29",
+            "Internal validation :: Non-obese OSA": "85.33 ± 5.51",
+            "Internal validation :: P_1": "0.017"
+          },
+          {
+            "Column_1": "NoSAS(points)",
+            "Training cohort :: Normal group": "4.00 ± 0.00",
+            "Training cohort :: Obesity OSA": "13.00 ± 0.00",
+            "Internal validation :: P": "—",
+            "Internal validation :: Normal group": "4.00 ± 0.00",
+            "Internal validation :: Non-obese OSA": "9.00 ± 1.73",
+            "Internal validation :: P_1": "0.007"
+          },
+          {
+            "Column_1": "Blood sugar(mmol/L)",
+            "Training cohort :: Normal group": "5.08 ± 0.68",
+            "Training cohort :: Obesity OSA": "5.21 ± 0.37",
+            "Internal validation :: P": "0.795",
+            "Internal validation :: Normal group": "5.08 ± 0.68",
+            "Internal validation :: Non-obese OSA": "5.37 ± 0.51",
+            "Internal validation :: P_1": "0.584"
+          },
+          {
+            "Column_1": "CHO(mmol/L)",
+            "Training cohort :: Normal group": "3.72 ± 0.67",
+            "Training cohort :: Obesity OSA": "4.16 ± 0.64",
+            "Internal validation :: P": "0.450",
+            "Internal validation :: Normal group": "3.72 ± 0.67",
+            "Internal validation :: Non-obese OSA": "5.18 ± 0.55",
+            "Internal validation :: P_1": "0.043"
+          },
+          {
+            "Column_1": "TG(mmol/L)",
+            "Training cohort :: Normal group": "0.85 ± 0.09",
+            "Training cohort :: Obesity OSA": "1.49 ± 0.62",
+            "Internal validation :: P": "0.151",
+            "Internal validation :: Normal group": "0.85 ± 0.09",
+            "Internal validation :: Non-obese OSA": "3.02 ± 1.94",
+            "Internal validation :: P_1": "0.126"
+          },
+          {
+            "Column_1": "HDL-C(mmol/L)",
+            "Training cohort :: Normal group": "0.89 ± 0.19",
+            "Training cohort :: Obesity OSA": "0.95 ± 0.18",
+            "Internal validation :: P": "0.720",
+            "Internal validation :: Normal group": "0.89 ± 0.19",
+            "Internal validation :: Non-obese OSA": "1.20 ± 0.13",
+            "Internal validation :: P_1": "0.074"
+          },
+          {
+            "Column_1": "LDL-C(mmol/L)",
+            "Training cohort :: Normal group": "2.73 ± 0.57",
+            "Training cohort :: Obesity OSA": "3.11 ± 0.66",
+            "Internal validation :: P": "0.492",
+            "Internal validation :: Normal group": "2.73 ± 0.57",
+            "Internal validation :: Non-obese OSA": "3.75 ± 0.78",
+            "Internal validation :: P_1": "0.141"
+          },
+          {
+            "Column_1": "AHI(times/hour)",
+            "Training cohort :: Normal group": "1.53 ± 1.20",
+            "Training cohort :: Obesity OSA": "89.93 ± 44.04",
+            "Internal validation :: P": "0.025",
+            "Internal validation :: Normal group": "1.53 ± 1.20",
+            "Internal validation :: Non-obese OSA": "47.13 ± 22.01",
+            "Internal validation :: P_1": "0.023"
+          },
+          {
+            "Column_1": "Mean-NOX(%)",
+            "Training cohort :: Normal group": "97.33 ± 0.58",
+            "Training cohort :: Obesity OSA": "91.67 ± 1.15",
+            "Internal validation :: P": "0.002",
+            "Internal validation :: Normal group": "97.33 ± 0.58",
+            "Internal validation :: Non-obese OSA": "94.67 ± 0.58",
+            "Internal validation :: P_1": "0.005"
+          },
+          {
+            "Column_1": "Min-NOX(%)",
+            "Training cohort :: Normal group": "89.00 ± 6.08",
+            "Training cohort :: Obesity OSA": "59.33 ± 15.95",
+            "Internal validation :: P": "0.040",
+            "Internal validation :: Normal group": "89.00 ± 6.08",
+            "Internal validation :: Non-obese OSA": "73.67 ± 5.51",
+            "Internal validation :: P_1": "0.032"
+          }
+        ],
+        "markdown": "| Column_1            | Training cohort :: Normal group   | Training cohort :: Obesity OSA   | Internal validation :: P   | Internal validation :: Normal group   | Internal validation :: Non-obese OSA   | Internal validation :: P_1   |\n|:--------------------|:----------------------------------|:---------------------------------|:---------------------------|:--------------------------------------|:---------------------------------------|:-----------------------------|\n| Number              | 3                                 | 3                                | —                          | 3                                     | 3                                      | —                            |\n| Male                | 3                                 | 3                                | —                          | 3                                     | 3                                      | —                            |\n| Age (years)         | 33.00 ± 4.36                      | 32.00 ± 1.00                     | 0.718                      | 33.00 ± 4.36                          | 31.00 ± 3.61                           | 0.573                        |\n| BMI(Kg/m2)          | 22.77 ± 2.15                      | 31.40 ± 1.18                     | 0.004                      | 22.77 ± 2.15                          | 25.00 ± 1.06                           | 0.181                        |\n| NC(cm)              | 37.67 ± 0.58                      | 44.33 ± 3.51                     | 0.032                      | 37.67 ± 0.58                          | 42.67 ± 0.58                           | <0.001                       |\n| WC(cm)              | 84.67 ± 5.03                      | 104.67 ± 8.50                    | 0.025                      | 84.67 ± 5.03                          | 93.33 ± 3.79                           | 0.076                        |\n| SBP(mmHg)           | 120.33 ± 9.24                     | 134.67 ± 4.93                    | 0.077                      | 120.33 ± 9.24                         | 128.33 ± 10.97                         | 0.389                        |\n| DBP(mmHg)           | 72.67 ± 4.04                      | 85.67 ± 4.16                     | 0.018                      | 72.67 ± 4.04                          | 82.67 ± 8.50                           | 0.140                        |\n| HR(times/min)       | 68.00 ± 5.29                      | 80.33 ± 16.62                    | 0.288                      | 68.00 ± 5.29                          | 85.33 ± 5.51                           | 0.017                        |\n| NoSAS(points)       | 4.00 ± 0.00                       | 13.00 ± 0.00                     | —                          | 4.00 ± 0.00                           | 9.00 ± 1.73                            | 0.007                        |\n| Blood sugar(mmol/L) | 5.08 ± 0.68                       | 5.21 ± 0.37                      | 0.795                      | 5.08 ± 0.68                           | 5.37 ± 0.51                            | 0.584                        |\n| CHO(mmol/L)         | 3.72 ± 0.67                       | 4.16 ± 0.64                      | 0.450                      | 3.72 ± 0.67                           | 5.18 ± 0.55                            | 0.043                        |\n| TG(mmol/L)          | 0.85 ± 0.09                       | 1.49 ± 0.62                      | 0.151                      | 0.85 ± 0.09                           | 3.02 ± 1.94                            | 0.126                        |\n| HDL-C(mmol/L)       | 0.89 ± 0.19                       | 0.95 ± 0.18                      | 0.720                      | 0.89 ± 0.19                           | 1.20 ± 0.13                            | 0.074                        |\n| LDL-C(mmol/L)       | 2.73 ± 0.57                       | 3.11 ± 0.66                      | 0.492                      | 2.73 ± 0.57                           | 3.75 ± 0.78                            | 0.141                        |\n| AHI(times/hour)     | 1.53 ± 1.20                       | 89.93 ± 44.04                    | 0.025                      | 1.53 ± 1.20                           | 47.13 ± 22.01                          | 0.023                        |\n| Mean-NOX(%)         | 97.33 ± 0.58                      | 91.67 ± 1.15                     | 0.002                      | 97.33 ± 0.58                          | 94.67 ± 0.58                           | 0.005                        |\n| Min-NOX(%)          | 89.00 ± 6.08                      | 59.33 ± 15.95                    | 0.040                      | 89.00 ± 6.08                          | 73.67 ± 5.51                           | 0.032                        |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "BMI, body mass index; NC, Neck circumference; WC, Waist circumference; SBP, systolic blood pressure; DBP, diastolic blood pressure; HR, Heart rate (times/min); CHO, total cholesterol; TG, triglycerides; HDL-C, high density lipoprotein; LDL-C, low density lipoprotein; AHI, apnea hypopnea index, mean NOx, average blood oxygen saturation, min; NOx, minimum blood oxygen saturation; OSA, obstructive sleep apnea, P: p-value."
+      },
+      {
+        "table_index": 2,
+        "page": 10,
+        "caption": "TABLE 2 Five methods of research subjects to screen the top 10 hub genes and their scores.",
+        "row_count": 10,
+        "column_count": 10,
+        "columns": [
+          "MCC :: Name",
+          "MCC :: Score",
+          "EPC :: Name",
+          "EPC :: Score",
+          "Degree :: Name",
+          "Degree :: Score",
+          "Closeness :: Name",
+          "Closeness :: Score",
+          "Betweenness :: Name",
+          "Betweenness :: Score"
+        ],
+        "rows": [
+          {
+            "MCC :: Name :: CCND2 :: Score": "6.000",
+            "EPC :: Name :: CCND2 :: Score": "7.332",
+            "Degree :: Name :: CCND :: Score": "27.332",
+            "Closeness :: Name :: CCND2 :: Score": "11.750",
+            "Betweenness :: Name :: CCND2 :: Score": "210.000"
+          },
+          {
+            "MCC :: Name :: WT1 :: Score": "4.000",
+            "EPC :: Name :: WT1 :: Score": "6.887",
+            "Degree :: Name :: WT1 :: Score": "6.887",
+            "Closeness :: Name :: E2F2 :: Score": "10.500",
+            "Betweenness :: Name :: NPEPPS :: Score": "134.000"
+          },
+          {
+            "MCC :: Name :: E2F2 :: Score": "4.000",
+            "EPC :: Name :: E2F2 :: Score": "6.863",
+            "Degree :: Name :: E2F2 :: Score": "6.863",
+            "Closeness :: Name :: WT1 :: Score": "10.417",
+            "Betweenness :: Name :: E2F2 :: Score": "91.667"
+          },
+          {
+            "MCC :: Name :: LAMC1 :: Score": "4.000",
+            "EPC :: Name :: DAB2 :: Score": "6.341",
+            "Degree :: Name :: DAB2 :: Score": "6.341",
+            "Closeness :: Name :: DAB2 :: Score": "10.417",
+            "Betweenness :: Name :: DAB2 :: Score": "90.000"
+          },
+          {
+            "MCC :: Name :: DAB2 :: Score": "4.000",
+            "EPC :: Name :: LAMC1 :: Score": "6.145",
+            "Degree :: Name :: LAMC1 :: Score": "6.145",
+            "Closeness :: Name :: LAMC1 :: Score": "9.900",
+            "Betweenness :: Name :: LAMC1 :: Score": "79.333"
+          },
+          {
+            "MCC :: Name :: IRF1 :: Score": "3.000",
+            "EPC :: Name :: BAZ2A :: Score": "5.687",
+            "Degree :: Name :: BAZ2A :: Score": "5.687",
+            "Closeness :: Name :: NPEPPS :: Score": "9.367",
+            "Betweenness :: Name :: ATL3 :: Score": "74.000"
+          },
+          {
+            "MCC :: Name :: ATL3 :: Score": "3.000",
+            "EPC :: Name :: IRF1 :: Score": "5.508",
+            "Degree :: Name :: IRF1 :: Score": "5.508",
+            "Closeness :: Name :: IRF1 :: Score": "8.983",
+            "Betweenness :: Name :: WT1 :: Score": "59.667"
+          },
+          {
+            "MCC :: Name :: NPEPPS :: Score": "3.000",
+            "EPC :: Name :: EZH1 :: Score": "5.143",
+            "Degree :: Name :: EZH1 :: Score": "5.143",
+            "Closeness :: Name :: BAZ2A :: Score": "8.900",
+            "Betweenness :: Name :: BAZ2A :: Score": "55.667"
+          },
+          {
+            "MCC :: Name :: BAZ2A :: Score": "3.000",
+            "EPC :: Name :: RRAS2 :: Score": "5.089",
+            "Degree :: Name :: RRAS2 :: Score": "5.089",
+            "Closeness :: Name :: NUP43 :: Score": "8.150",
+            "Betweenness :: Name :: NUP43 :: Score": "43.333"
+          },
+          {
+            "MCC :: Name :: NUP43 :: Score": "3.000",
+            "EPC :: Name :: TIAM1 :: Score": "4.991",
+            "Degree :: Name :: TIAM1 :: Score": "4.991",
+            "Closeness :: Name :: EZH1 :: Score": "8.067",
+            "Betweenness :: Name :: IRF1 :: Score": "42.000"
+          }
+        ],
+        "markdown": "|   MCC :: Name :: CCND2 :: Score |   EPC :: Name :: CCND2 :: Score |   Degree :: Name :: CCND :: Score |   Closeness :: Name :: CCND2 :: Score |   Betweenness :: Name :: CCND2 :: Score |   MCC :: Name :: WT1 :: Score |   EPC :: Name :: WT1 :: Score |   Degree :: Name :: WT1 :: Score |   Closeness :: Name :: E2F2 :: Score |   Betweenness :: Name :: NPEPPS :: Score |   MCC :: Name :: E2F2 :: Score |   EPC :: Name :: E2F2 :: Score |   Degree :: Name :: E2F2 :: Score |   Closeness :: Name :: WT1 :: Score |   Betweenness :: Name :: E2F2 :: Score |   MCC :: Name :: LAMC1 :: Score |   EPC :: Name :: DAB2 :: Score |   Degree :: Name :: DAB2 :: Score |   Closeness :: Name :: DAB2 :: Score |   Betweenness :: Name :: DAB2 :: Score |   MCC :: Name :: DAB2 :: Score |   EPC :: Name :: LAMC1 :: Score |   Degree :: Name :: LAMC1 :: Score |   Closeness :: Name :: LAMC1 :: Score |   Betweenness :: Name :: LAMC1 :: Score |   MCC :: Name :: IRF1 :: Score |   EPC :: Name :: BAZ2A :: Score |   Degree :: Name :: BAZ2A :: Score |   Closeness :: Name :: NPEPPS :: Score |   Betweenness :: Name :: ATL3 :: Score |   MCC :: Name :: ATL3 :: Score |   EPC :: Name :: IRF1 :: Score |   Degree :: Name :: IRF1 :: Score |   Closeness :: Name :: IRF1 :: Score |   Betweenness :: Name :: WT1 :: Score |   MCC :: Name :: NPEPPS :: Score |   EPC :: Name :: EZH1 :: Score |   Degree :: Name :: EZH1 :: Score |   Closeness :: Name :: BAZ2A :: Score |   Betweenness :: Name :: BAZ2A :: Score |   MCC :: Name :: BAZ2A :: Score |   EPC :: Name :: RRAS2 :: Score |   Degree :: Name :: RRAS2 :: Score |   Closeness :: Name :: NUP43 :: Score |   Betweenness :: Name :: NUP43 :: Score |   MCC :: Name :: NUP43 :: Score |   EPC :: Name :: TIAM1 :: Score |   Degree :: Name :: TIAM1 :: Score |   Closeness :: Name :: EZH1 :: Score |   Betweenness :: Name :: IRF1 :: Score |\n|--------------------------------:|--------------------------------:|----------------------------------:|--------------------------------------:|----------------------------------------:|------------------------------:|------------------------------:|---------------------------------:|-------------------------------------:|-----------------------------------------:|-------------------------------:|-------------------------------:|----------------------------------:|------------------------------------:|---------------------------------------:|--------------------------------:|-------------------------------:|----------------------------------:|-------------------------------------:|---------------------------------------:|-------------------------------:|--------------------------------:|-----------------------------------:|--------------------------------------:|----------------------------------------:|-------------------------------:|--------------------------------:|-----------------------------------:|---------------------------------------:|---------------------------------------:|-------------------------------:|-------------------------------:|----------------------------------:|-------------------------------------:|--------------------------------------:|---------------------------------:|-------------------------------:|----------------------------------:|--------------------------------------:|----------------------------------------:|--------------------------------:|--------------------------------:|-----------------------------------:|--------------------------------------:|----------------------------------------:|--------------------------------:|--------------------------------:|-----------------------------------:|-------------------------------------:|---------------------------------------:|\n|                               6 |                           7.332 |                            27.332 |                                 11.75 |                                     210 |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                             4 |                         6.887 |                            6.887 |                                 10.5 |                                      134 |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                              4 |                          6.863 |                             6.863 |                              10.417 |                                 91.667 |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                               4 |                          6.341 |                             6.341 |                               10.417 |                                     90 |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                              4 |                           6.145 |                              6.145 |                                   9.9 |                                  79.333 |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                              3 |                           5.687 |                              5.687 |                                  9.367 |                                     74 |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                              3 |                          5.508 |                             5.508 |                                8.983 |                                59.667 |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                                3 |                          5.143 |                             5.143 |                                   8.9 |                                  55.667 |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                               3 |                           5.089 |                              5.089 |                                  8.15 |                                  43.333 |                             nan |                         nan     |                            nan     |                              nan     |                                    nan |\n|                             nan |                         nan     |                           nan     |                                nan    |                                     nan |                           nan |                       nan     |                          nan     |                                nan   |                                      nan |                            nan |                        nan     |                           nan     |                             nan     |                                nan     |                             nan |                        nan     |                           nan     |                              nan     |                                    nan |                            nan |                         nan     |                            nan     |                                 nan   |                                 nan     |                            nan |                         nan     |                            nan     |                                nan     |                                    nan |                            nan |                        nan     |                           nan     |                              nan     |                               nan     |                              nan |                        nan     |                           nan     |                                 nan   |                                 nan     |                             nan |                         nan     |                            nan     |                                nan    |                                 nan     |                               3 |                           4.991 |                              4.991 |                                8.067 |                                     42 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSA: obstructive sleep apnea, P: p-value."
+      },
+      {
+        "table_index": 3,
+        "page": 11,
+        "caption": "TABLE 3 Expression levels of hub genes of the study subjects.",
+        "row_count": 7,
+        "column_count": 10,
+        "columns": [
+          "Name",
+          "Training cohort :: Normal group",
+          "Training cohort :: Obesity OSA",
+          "Internal validation cohort :: P",
+          "Internal validation cohort :: Normal group",
+          "Internal validation cohort :: Non-obese OSA",
+          "Internal validation cohort :: P_1",
+          "External validation cohort :: Normal group",
+          "External validation cohort :: OSA",
+          "External validation cohort :: P"
+        ],
+        "rows": [
+          {
+            "Name :: CCND2 :: Training cohort :: Normal group": "4.23 ± 0.53",
+            "Name :: CCND2 :: Training cohort :: Obesity OSA": "2.70 ± 0.68",
+            "Name :: CCND2 :: Internal validation cohort :: P": "0.037",
+            "Name :: CCND2 :: Internal validation cohort :: Normal group": "4.23 ± 0.53",
+            "Name :: CCND2 :: Internal validation cohort :: Non-obese OSA": "3.66 ± 1.18",
+            "Name :: CCND2 :: Internal validation cohort :: P_1": "0.486",
+            "Name :: CCND2 :: External validation cohort :: Normal group": "9.66 ± 0.55",
+            "Name :: CCND2 :: External validation cohort :: OSA": "10.72 ± 0.61",
+            "Name :: CCND2 :: External validation cohort :: P": "<0.001"
+          },
+          {
+            "Name :: WT1 :: Training cohort :: Normal group": "3.98 ± 0.39",
+            "Name :: WT1 :: Training cohort :: Obesity OSA": "2.06 ± 0.73",
+            "Name :: WT1 :: Internal validation cohort :: P": "0.016",
+            "Name :: WT1 :: Internal validation cohort :: Normal group": "3.98 ± 0.39",
+            "Name :: WT1 :: Internal validation cohort :: Non-obese OSA": "2.87 ± 0.67",
+            "Name :: WT1 :: Internal validation cohort :: P_1": "0.069",
+            "Name :: WT1 :: External validation cohort :: Normal group": "6.49 ± 0.41",
+            "Name :: WT1 :: External validation cohort :: OSA": "5.44 ± 0.19",
+            "Name :: WT1 :: External validation cohort :: P": "<0.001"
+          },
+          {
+            "Name :: E2F2 :: Training cohort :: Normal group": "4.34 ± 0.58",
+            "Name :: E2F2 :: Training cohort :: Obesity OSA": "3.22 ± 0.39",
+            "Name :: E2F2 :: Internal validation cohort :: P": "0.051",
+            "Name :: E2F2 :: Internal validation cohort :: Normal group": "4.34 ± 0.58",
+            "Name :: E2F2 :: Internal validation cohort :: Non-obese OSA": "3.53 ± 1.41",
+            "Name :: E2F2 :: Internal validation cohort :: P_1": "0.411",
+            "Name :: E2F2 :: External validation cohort :: Normal group": "6.90 ± 0.21",
+            "Name :: E2F2 :: External validation cohort :: OSA": "6.60 ± 0.18",
+            "Name :: E2F2 :: External validation cohort :: P": "<0.001"
+          },
+          {
+            "Name :: IRF1 :: Training cohort :: Normal group": "2.98 ± 0.75",
+            "Name :: IRF1 :: Training cohort :: Obesity OSA": "1.39 ± 0.57",
+            "Name :: IRF1 :: Internal validation cohort :: P": "0.043",
+            "Name :: IRF1 :: Internal validation cohort :: Normal group": "2.98 ± 0.75",
+            "Name :: IRF1 :: Internal validation cohort :: Non-obese OSA": "2.40 ± 1.48",
+            "Name :: IRF1 :: Internal validation cohort :: P_1": "0.578",
+            "Name :: IRF1 :: External validation cohort :: Normal group": "7.58 ± 0.43",
+            "Name :: IRF1 :: External validation cohort :: OSA": "7.12 ± 0.32",
+            "Name :: IRF1 :: External validation cohort :: P": "0.002"
+          },
+          {
+            "Name :: BAZ2A :: Training cohort :: Normal group": "1.98 ± 0.31",
+            "Name :: BAZ2A :: Training cohort :: Obesity OSA": "3.20 ± 0.21",
+            "Name :: BAZ2A :: Internal validation cohort :: P": "0.005",
+            "Name :: BAZ2A :: Internal validation cohort :: Normal group": "1.98 ± 0.31",
+            "Name :: BAZ2A :: Internal validation cohort :: Non-obese OSA": "1.92 ± 0.23",
+            "Name :: BAZ2A :: Internal validation cohort :: P_1": "0.781",
+            "Name :: BAZ2A :: External validation cohort :: Normal group": "8.22 ± 0.30",
+            "Name :: BAZ2A :: External validation cohort :: OSA": "8.12 ± 0.18",
+            "Name :: BAZ2A :: External validation cohort :: P": "0.243"
+          },
+          {
+            "Name :: LAMC1 :: Training cohort :: Normal group": "1.41 ± 0.52",
+            "Name :: LAMC1 :: Training cohort :: Obesity OSA": "2.46 ± 0.55",
+            "Name :: LAMC1 :: Internal validation cohort :: P": "0.075",
+            "Name :: LAMC1 :: Internal validation cohort :: Normal group": "1.41 ± 0.52",
+            "Name :: LAMC1 :: Internal validation cohort :: Non-obese OSA": "1.80 ± 0.54",
+            "Name :: LAMC1 :: Internal validation cohort :: P_1": "0.427",
+            "Name :: LAMC1 :: External validation cohort :: Normal group": "10.72 ± 0.35",
+            "Name :: LAMC1 :: External validation cohort :: OSA": "10.56 ± 0.21",
+            "Name :: LAMC1 :: External validation cohort :: P": "0.117"
+          },
+          {
+            "Name :: DAB2 :: Training cohort :: Normal group": "1.32 ± 0.28",
+            "Name :: DAB2 :: Training cohort :: Obesity OSA": "2.45 ± 0.44",
+            "Name :: DAB2 :: Internal validation cohort :: P": "0.021",
+            "Name :: DAB2 :: Internal validation cohort :: Normal group": "1.32 ± 0.28",
+            "Name :: DAB2 :: Internal validation cohort :: Non-obese OSA": "2.43 ± 2.08",
+            "Name :: DAB2 :: Internal validation cohort :: P_1": "0.412",
+            "Name :: DAB2 :: External validation cohort :: Normal group": "9.89 ± 0.45",
+            "Name :: DAB2 :: External validation cohort :: OSA": "10.05 ± 0.37",
+            "Name :: DAB2 :: External validation cohort :: P": "0.326"
+          }
+        ],
+        "markdown": "| Name :: CCND2 :: Training cohort :: Normal group   | Name :: CCND2 :: Training cohort :: Obesity OSA   |   Name :: CCND2 :: Internal validation cohort :: P | Name :: CCND2 :: Internal validation cohort :: Normal group   | Name :: CCND2 :: Internal validation cohort :: Non-obese OSA   |   Name :: CCND2 :: Internal validation cohort :: P_1 | Name :: CCND2 :: External validation cohort :: Normal group   | Name :: CCND2 :: External validation cohort :: OSA   | Name :: CCND2 :: External validation cohort :: P   | Name :: WT1 :: Training cohort :: Normal group   | Name :: WT1 :: Training cohort :: Obesity OSA   |   Name :: WT1 :: Internal validation cohort :: P | Name :: WT1 :: Internal validation cohort :: Normal group   | Name :: WT1 :: Internal validation cohort :: Non-obese OSA   |   Name :: WT1 :: Internal validation cohort :: P_1 | Name :: WT1 :: External validation cohort :: Normal group   | Name :: WT1 :: External validation cohort :: OSA   | Name :: WT1 :: External validation cohort :: P   | Name :: E2F2 :: Training cohort :: Normal group   | Name :: E2F2 :: Training cohort :: Obesity OSA   |   Name :: E2F2 :: Internal validation cohort :: P | Name :: E2F2 :: Internal validation cohort :: Normal group   | Name :: E2F2 :: Internal validation cohort :: Non-obese OSA   |   Name :: E2F2 :: Internal validation cohort :: P_1 | Name :: E2F2 :: External validation cohort :: Normal group   | Name :: E2F2 :: External validation cohort :: OSA   | Name :: E2F2 :: External validation cohort :: P   | Name :: IRF1 :: Training cohort :: Normal group   | Name :: IRF1 :: Training cohort :: Obesity OSA   |   Name :: IRF1 :: Internal validation cohort :: P | Name :: IRF1 :: Internal validation cohort :: Normal group   | Name :: IRF1 :: Internal validation cohort :: Non-obese OSA   |   Name :: IRF1 :: Internal validation cohort :: P_1 | Name :: IRF1 :: External validation cohort :: Normal group   | Name :: IRF1 :: External validation cohort :: OSA   |   Name :: IRF1 :: External validation cohort :: P | Name :: BAZ2A :: Training cohort :: Normal group   | Name :: BAZ2A :: Training cohort :: Obesity OSA   |   Name :: BAZ2A :: Internal validation cohort :: P | Name :: BAZ2A :: Internal validation cohort :: Normal group   | Name :: BAZ2A :: Internal validation cohort :: Non-obese OSA   |   Name :: BAZ2A :: Internal validation cohort :: P_1 | Name :: BAZ2A :: External validation cohort :: Normal group   | Name :: BAZ2A :: External validation cohort :: OSA   |   Name :: BAZ2A :: External validation cohort :: P | Name :: LAMC1 :: Training cohort :: Normal group   | Name :: LAMC1 :: Training cohort :: Obesity OSA   |   Name :: LAMC1 :: Internal validation cohort :: P | Name :: LAMC1 :: Internal validation cohort :: Normal group   | Name :: LAMC1 :: Internal validation cohort :: Non-obese OSA   |   Name :: LAMC1 :: Internal validation cohort :: P_1 | Name :: LAMC1 :: External validation cohort :: Normal group   | Name :: LAMC1 :: External validation cohort :: OSA   |   Name :: LAMC1 :: External validation cohort :: P | Name :: DAB2 :: Training cohort :: Normal group   | Name :: DAB2 :: Training cohort :: Obesity OSA   |   Name :: DAB2 :: Internal validation cohort :: P | Name :: DAB2 :: Internal validation cohort :: Normal group   | Name :: DAB2 :: Internal validation cohort :: Non-obese OSA   |   Name :: DAB2 :: Internal validation cohort :: P_1 | Name :: DAB2 :: External validation cohort :: Normal group   | Name :: DAB2 :: External validation cohort :: OSA   |   Name :: DAB2 :: External validation cohort :: P |\n|:---------------------------------------------------|:--------------------------------------------------|---------------------------------------------------:|:--------------------------------------------------------------|:---------------------------------------------------------------|-----------------------------------------------------:|:--------------------------------------------------------------|:-----------------------------------------------------|:---------------------------------------------------|:-------------------------------------------------|:------------------------------------------------|-------------------------------------------------:|:------------------------------------------------------------|:-------------------------------------------------------------|---------------------------------------------------:|:------------------------------------------------------------|:---------------------------------------------------|:-------------------------------------------------|:--------------------------------------------------|:-------------------------------------------------|--------------------------------------------------:|:-------------------------------------------------------------|:--------------------------------------------------------------|----------------------------------------------------:|:-------------------------------------------------------------|:----------------------------------------------------|:--------------------------------------------------|:--------------------------------------------------|:-------------------------------------------------|--------------------------------------------------:|:-------------------------------------------------------------|:--------------------------------------------------------------|----------------------------------------------------:|:-------------------------------------------------------------|:----------------------------------------------------|--------------------------------------------------:|:---------------------------------------------------|:--------------------------------------------------|---------------------------------------------------:|:--------------------------------------------------------------|:---------------------------------------------------------------|-----------------------------------------------------:|:--------------------------------------------------------------|:-----------------------------------------------------|---------------------------------------------------:|:---------------------------------------------------|:--------------------------------------------------|---------------------------------------------------:|:--------------------------------------------------------------|:---------------------------------------------------------------|-----------------------------------------------------:|:--------------------------------------------------------------|:-----------------------------------------------------|---------------------------------------------------:|:--------------------------------------------------|:-------------------------------------------------|--------------------------------------------------:|:-------------------------------------------------------------|:--------------------------------------------------------------|----------------------------------------------------:|:-------------------------------------------------------------|:----------------------------------------------------|--------------------------------------------------:|\n| 4.23 ± 0.53                                        | 2.70 ± 0.68                                       |                                              0.037 | 4.23 ± 0.53                                                   | 3.66 ± 1.18                                                    |                                                0.486 | 9.66 ± 0.55                                                   | 10.72 ± 0.61                                         | <0.001                                             | nan                                              | nan                                             |                                          nan     | nan                                                         | nan                                                          |                                            nan     | nan                                                         | nan                                                | nan                                              | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 | nan                                               | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     |\n| nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  | nan                                                | 3.98 ± 0.39                                      | 2.06 ± 0.73                                     |                                            0.016 | 3.98 ± 0.39                                                 | 2.87 ± 0.67                                                  |                                              0.069 | 6.49 ± 0.41                                                 | 5.44 ± 0.19                                        | <0.001                                           | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 | nan                                               | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     |\n| nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  | nan                                                | nan                                              | nan                                             |                                          nan     | nan                                                         | nan                                                          |                                            nan     | nan                                                         | nan                                                | nan                                              | 4.34 ± 0.58                                       | 3.22 ± 0.39                                      |                                             0.051 | 4.34 ± 0.58                                                  | 3.53 ± 1.41                                                   |                                               0.411 | 6.90 ± 0.21                                                  | 6.60 ± 0.18                                         | <0.001                                            | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     |\n| nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  | nan                                                | nan                                              | nan                                             |                                          nan     | nan                                                         | nan                                                          |                                            nan     | nan                                                         | nan                                                | nan                                              | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 | nan                                               | 2.98 ± 0.75                                       | 1.39 ± 0.57                                      |                                             0.043 | 2.98 ± 0.75                                                  | 2.40 ± 1.48                                                   |                                               0.578 | 7.58 ± 0.43                                                  | 7.12 ± 0.32                                         |                                             0.002 | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     |\n| nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  | nan                                                | nan                                              | nan                                             |                                          nan     | nan                                                         | nan                                                          |                                            nan     | nan                                                         | nan                                                | nan                                              | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 | nan                                               | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     | 1.98 ± 0.31                                        | 3.20 ± 0.21                                       |                                              0.005 | 1.98 ± 0.31                                                   | 1.92 ± 0.23                                                    |                                                0.781 | 8.22 ± 0.30                                                   | 8.12 ± 0.18                                          |                                              0.243 | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     |\n| nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  | nan                                                | nan                                              | nan                                             |                                          nan     | nan                                                         | nan                                                          |                                            nan     | nan                                                         | nan                                                | nan                                              | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 | nan                                               | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | 1.41 ± 0.52                                        | 2.46 ± 0.55                                       |                                              0.075 | 1.41 ± 0.52                                                   | 1.80 ± 0.54                                                    |                                                0.427 | 10.72 ± 0.35                                                  | 10.56 ± 0.21                                         |                                              0.117 | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     |\n| nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  | nan                                                | nan                                              | nan                                             |                                          nan     | nan                                                         | nan                                                          |                                            nan     | nan                                                         | nan                                                | nan                                              | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 | nan                                               | nan                                               | nan                                              |                                           nan     | nan                                                          | nan                                                           |                                             nan     | nan                                                          | nan                                                 |                                           nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | nan                                                | nan                                               |                                            nan     | nan                                                           | nan                                                            |                                              nan     | nan                                                           | nan                                                  |                                            nan     | 1.32 ± 0.28                                       | 2.45 ± 0.44                                      |                                             0.021 | 1.32 ± 0.28                                                  | 2.43 ± 2.08                                                   |                                               0.412 | 9.89 ± 0.45                                                  | 10.05 ± 0.37                                        |                                             0.326 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSA: obstructive sleep apnea, P: P value"
+      }
+    ]
+  }
+}

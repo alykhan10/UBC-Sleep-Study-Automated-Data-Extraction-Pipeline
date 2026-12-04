@@ -1,0 +1,272 @@
+{
+  "metadata": {
+    "paper_id": "Shinohara_2012",
+    "title": "Plasma proteomic analysis in patients with obstructive sleep apnea syndrome",
+    "authors": "Masao SHINOHARA, Takayuki SAKURAI, Seiichiro SAKAO, Toshiaki YANO, Chris BECKER, Chinami MATSUMOTO, Kazuo OGAWA, Masato FUKUTAKE, Masahiro YAMAMOTO, Koichiro TATSUMI",
+    "year": 2012,
+    "doi": "10.1111/j.1479-8425.2012.00536.x",
+    "page_count": 5
+  },
+  "extraction": {
+    "paper_id": "Shinohara_2012",
+    "source_file": "Shinohara_2012.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1 The \"hot-list\" of OSAS group versus non-OSAS group",
+        "row_count": 26,
+        "column_count": 7,
+        "columns": [
+          "Trend",
+          "Accession #",
+          "Entrez gene ID",
+          "Protein description",
+          "Fold change",
+          "Effect size",
+          "ID prob."
+        ],
+        "rows": [
+          {
+            "Trend": "Up",
+            "Accession #": "P43652.1",
+            "Entrez gene ID": "173",
+            "Protein description": "Afamin precursor",
+            "Fold change": "1.26",
+            "Effect size": "1.52",
+            "ID prob.": "0.91"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P00450.1",
+            "Entrez gene ID": "1356",
+            "Protein description": "Ceruloplasmin precursor",
+            "Fold change": "1.14",
+            "Effect size": "1.11",
+            "ID prob.": "0.96"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P00740.2",
+            "Entrez gene ID": "2158",
+            "Protein description": "Coagulation factor IX precursor",
+            "Fold change": "1.23",
+            "Effect size": "1.42",
+            "ID prob.": "1.00"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P02746.2",
+            "Entrez gene ID": "713",
+            "Protein description": "Complement C1q subcomponent subunit B precursor",
+            "Fold change": "1.17",
+            "Effect size": "0.99",
+            "ID prob.": "0.86"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P02747.3",
+            "Entrez gene ID": "714",
+            "Protein description": "Complement C1q subcomponent subunit C precursor",
+            "Fold change": "1.16",
+            "Effect size": "1.16",
+            "ID prob.": "0.86"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P01031.4",
+            "Entrez gene ID": "727",
+            "Protein description": "Complement C5 precursor",
+            "Fold change": "1.20",
+            "Effect size": "1.31",
+            "ID prob.": "0.93"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P07358.3",
+            "Entrez gene ID": "732",
+            "Protein description": "Complement component C8 beta chain precursor",
+            "Fold change": "1.39",
+            "Effect size": "2.16",
+            "ID prob.": "0.94"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P00751.2",
+            "Entrez gene ID": "629",
+            "Protein description": "Complement factor B precursor",
+            "Fold change": "1.17",
+            "Effect size": "1.22",
+            "ID prob.": "0.98"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P08603.4",
+            "Entrez gene ID": "3075",
+            "Protein description": "Complement factor H precursor",
+            "Fold change": "1.21",
+            "Effect size": "1.76",
+            "ID prob.": "0.95"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P05156.1",
+            "Entrez gene ID": "3426",
+            "Protein description": "Complement factor I precursor",
+            "Fold change": "1.24",
+            "Effect size": "1.48",
+            "ID prob.": "0.95"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P02743.2",
+            "Entrez gene ID": "325",
+            "Protein description": "Serum amyloid P-component precursor",
+            "Fold change": "1.22",
+            "Effect size": "1.66",
+            "ID prob.": "0.96"
+          },
+          {
+            "Trend": "Up",
+            "Accession #": "P04004.1",
+            "Entrez gene ID": "7448",
+            "Protein description": "Vitronectin precursor",
+            "Fold change": "1.11",
+            "Effect size": "0.79",
+            "ID prob.": "0.98"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P01019.1",
+            "Entrez gene ID": "183",
+            "Protein description": "Angiotensinogen precursor",
+            "Fold change": "-1.17",
+            "Effect size": "-1.53",
+            "ID prob.": "0.96"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P01008.1",
+            "Entrez gene ID": "462",
+            "Protein description": "Antithrombin-III precursor",
+            "Fold change": "-1.30",
+            "Effect size": "-1.62",
+            "ID prob.": "0.94"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P06396.1",
+            "Entrez gene ID": "2934",
+            "Protein description": "Gelsolin precursor",
+            "Fold change": "-1.23",
+            "Effect size": "-1.02",
+            "ID prob.": "0.95"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P35858.1",
+            "Entrez gene ID": "3483",
+            "Protein description": "Insulin-like growth factor-binding protein complex acid labile chain precursor",
+            "Fold change": "-1.17",
+            "Effect size": "-1.27",
+            "ID prob.": "0.88"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P19827.3",
+            "Entrez gene ID": "3697",
+            "Protein description": "Inter-alpha-trypsin inhibitor heavy chain H1 precursor",
+            "Fold change": "-1.20",
+            "Effect size": "-1.19",
+            "ID prob.": "0.95"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P19823.1",
+            "Entrez gene ID": "3698",
+            "Protein description": "Inter-alpha-trypsin inhibitor heavy chain H2 precursor",
+            "Fold change": "-1.20",
+            "Effect size": "-1.56",
+            "ID prob.": "0.98"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P29622.3",
+            "Entrez gene ID": "5267",
+            "Protein description": "Kallistatin precursor",
+            "Fold change": "-1.31",
+            "Effect size": "-1.38",
+            "ID prob.": "0.92"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P01042.2",
+            "Entrez gene ID": "3827",
+            "Protein description": "Kininogen-1 precursor",
+            "Fold change": "-1.14",
+            "Effect size": "-1.02",
+            "ID prob.": "0.96"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "Q96PD5.1",
+            "Entrez gene ID": "114770",
+            "Protein description": "N-acetylmuramoyl-L-alanine amidase precursor",
+            "Fold change": "-1.24",
+            "Effect size": "-1.66",
+            "ID prob.": "0.98"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P36955.3",
+            "Entrez gene ID": "5176",
+            "Protein description": "Pigment epithelium-derived factor (PEDF) precursor",
+            "Fold change": "-1.13",
+            "Effect size": "-1.44",
+            "ID prob.": "0.99"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P02753.3",
+            "Entrez gene ID": "5950",
+            "Protein description": "Plasma retinol-binding protein precursor",
+            "Fold change": "-1.34",
+            "Effect size": "-1.86",
+            "ID prob.": "0.91"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P49908.3",
+            "Entrez gene ID": "6414",
+            "Protein description": "Selenoprotein P precursor",
+            "Fold change": "-1.21",
+            "Effect size": "-1.07",
+            "ID prob.": "0.97"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P05452.2",
+            "Entrez gene ID": "7123",
+            "Protein description": "Tetranectin precursor",
+            "Fold change": "-1.30",
+            "Effect size": "-1.37",
+            "ID prob.": "0.95"
+          },
+          {
+            "Trend": "Down",
+            "Accession #": "P25311.1",
+            "Entrez gene ID": "563",
+            "Protein description": "Zinc-alpha-2-glycoprotein (ZAG) precursor",
+            "Fold change": "-1.74",
+            "Effect size": "-1.79",
+            "ID prob.": "0.89"
+          }
+        ],
+        "markdown": "| Trend   | Accession #   |   Entrez gene ID | Protein description                                                            |   Fold change |   Effect size |   ID prob. |\n|:--------|:--------------|-----------------:|:-------------------------------------------------------------------------------|--------------:|--------------:|-----------:|\n| Up      | P43652.1      |              173 | Afamin precursor                                                               |          1.26 |          1.52 |       0.91 |\n| Up      | P00450.1      |             1356 | Ceruloplasmin precursor                                                        |          1.14 |          1.11 |       0.96 |\n| Up      | P00740.2      |             2158 | Coagulation factor IX precursor                                                |          1.23 |          1.42 |       1    |\n| Up      | P02746.2      |              713 | Complement C1q subcomponent subunit B precursor                                |          1.17 |          0.99 |       0.86 |\n| Up      | P02747.3      |              714 | Complement C1q subcomponent subunit C precursor                                |          1.16 |          1.16 |       0.86 |\n| Up      | P01031.4      |              727 | Complement C5 precursor                                                        |          1.2  |          1.31 |       0.93 |\n| Up      | P07358.3      |              732 | Complement component C8 beta chain precursor                                   |          1.39 |          2.16 |       0.94 |\n| Up      | P00751.2      |              629 | Complement factor B precursor                                                  |          1.17 |          1.22 |       0.98 |\n| Up      | P08603.4      |             3075 | Complement factor H precursor                                                  |          1.21 |          1.76 |       0.95 |\n| Up      | P05156.1      |             3426 | Complement factor I precursor                                                  |          1.24 |          1.48 |       0.95 |\n| Up      | P02743.2      |              325 | Serum amyloid P-component precursor                                            |          1.22 |          1.66 |       0.96 |\n| Up      | P04004.1      |             7448 | Vitronectin precursor                                                          |          1.11 |          0.79 |       0.98 |\n| Down    | P01019.1      |              183 | Angiotensinogen precursor                                                      |         -1.17 |         -1.53 |       0.96 |\n| Down    | P01008.1      |              462 | Antithrombin-III precursor                                                     |         -1.3  |         -1.62 |       0.94 |\n| Down    | P06396.1      |             2934 | Gelsolin precursor                                                             |         -1.23 |         -1.02 |       0.95 |\n| Down    | P35858.1      |             3483 | Insulin-like growth factor-binding protein complex acid labile chain precursor |         -1.17 |         -1.27 |       0.88 |\n| Down    | P19827.3      |             3697 | Inter-alpha-trypsin inhibitor heavy chain H1 precursor                         |         -1.2  |         -1.19 |       0.95 |\n| Down    | P19823.1      |             3698 | Inter-alpha-trypsin inhibitor heavy chain H2 precursor                         |         -1.2  |         -1.56 |       0.98 |\n| Down    | P29622.3      |             5267 | Kallistatin precursor                                                          |         -1.31 |         -1.38 |       0.92 |\n| Down    | P01042.2      |             3827 | Kininogen-1 precursor                                                          |         -1.14 |         -1.02 |       0.96 |\n| Down    | Q96PD5.1      |           114770 | N-acetylmuramoyl-L-alanine amidase precursor                                   |         -1.24 |         -1.66 |       0.98 |\n| Down    | P36955.3      |             5176 | Pigment epithelium-derived factor (PEDF) precursor                             |         -1.13 |         -1.44 |       0.99 |\n| Down    | P02753.3      |             5950 | Plasma retinol-binding protein precursor                                       |         -1.34 |         -1.86 |       0.91 |\n| Down    | P49908.3      |             6414 | Selenoprotein P precursor                                                      |         -1.21 |         -1.07 |       0.97 |\n| Down    | P05452.2      |             7123 | Tetranectin precursor                                                          |         -1.3  |         -1.37 |       0.95 |\n| Down    | P25311.1      |              563 | Zinc-alpha-2-glycoprotein (ZAG) precursor                                      |         -1.74 |         -1.79 |       0.89 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": ""
+      }
+    ]
+  }
+}

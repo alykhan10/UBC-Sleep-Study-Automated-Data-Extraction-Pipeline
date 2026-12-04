@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "paper_id": "WuL_2021",
+    "title": "Identification of Hub Genes in Patients with Alzheimer Disease and Obstructive Sleep Apnea Syndrome Using Integrated Bioinformatics Analysis",
+    "authors": "Lanxiang Wu, Wenjun Wang, Sheng Tian, Heqing Zheng, Pan Liu, Wei Wu",
+    "year": 2021,
+    "doi": "10.2147/IJGM.S341078",
+    "page_count": 12
+  },
+  "extraction": {
+    "paper_id": "WuL_2021",
+    "source_file": "WuL_2021.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 9,
+        "caption": "Table 1 Top 10 Hub Genes Ranked with Degrees",
+        "row_count": 10,
+        "column_count": 4,
+        "columns": [
+          "No",
+          "Gene",
+          "Full Name",
+          "Function"
+        ],
+        "rows": [
+          {
+            "No": "1",
+            "Gene": "AREG",
+            "Full Name": "Amphiregulin",
+            "Function": "Ligand of the EGFR. Autocrine growth factor as well as a mitogen for a broad range of target cells including astrocytes, Schwann cells and fibroblasts."
+          },
+          {
+            "No": "2",
+            "Gene": "SPP1",
+            "Full Name": "Secreted Phosphoprotein 1",
+            "Function": "Major non-collagenous bone protein that binds tightly to hydroxyapatite."
+          },
+          {
+            "No": "3",
+            "Gene": "CXCL2",
+            "Full Name": "C-X-C Motif Chemokine Ligand 2",
+            "Function": "Produced by activated monocytes and neutrophils and expressed at sites of inflammation."
+          },
+          {
+            "No": "4",
+            "Gene": "ITGAX",
+            "Full Name": "Integrin Subunit Alpha X",
+            "Function": "Integrin alpha-X/beta-2 is a receptor for fibrinogen."
+          },
+          {
+            "No": "5",
+            "Gene": "DUSP1",
+            "Full Name": "Dual Specificity Phosphatase 1",
+            "Function": "By oxidative stress and heat shock."
+          },
+          {
+            "No": "6",
+            "Gene": "COL1A1",
+            "Full Name": "Collagen Type I Alpha 1 Chain",
+            "Function": "Type I collagen is a member of group I collagen (fibrillar forming collagen)."
+          },
+          {
+            "No": "7",
+            "Gene": "SCD",
+            "Full Name": "Stearoyl-CoA Desaturase",
+            "Function": "Stearoyl-CoA desaturase that utilizes O and electrons from reduced cytochrome b5 to introduce the first double bond into saturated fatty acyl-CoA substrates."
+          },
+          {
+            "No": "8",
+            "Gene": "ACTA2",
+            "Full Name": "Actin Alpha 2, Smooth Muscle",
+            "Function": "Actins are highly conserved proteins that are involved in various types of cell motility and are ubiquitously expressed in all eukaryotic cells."
+          },
+          {
+            "No": "9",
+            "Gene": "CCND2",
+            "Full Name": "Cyclin D2",
+            "Function": "Regulatory component of the cyclin D2 and CDK4 complex that phosphorylates and inhibits members of the RB protein family including RB1 and regulates the cell-cycle during G(1)/S transition."
+          },
+          {
+            "No": "10",
+            "Gene": "ATF3",
+            "Full Name": "Activating Transcription Factor 3",
+            "Function": "Represses transcription from promoters with ATF sites."
+          }
+        ],
+        "markdown": "|   No | Gene   | Full Name                         | Function                                                                                                                                                                                      |\n|-----:|:-------|:----------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n|    1 | AREG   | Amphiregulin                      | Ligand of the EGFR. Autocrine growth factor as well as a mitogen for a broad range of target cells including astrocytes, Schwann cells and fibroblasts.                                       |\n|    2 | SPP1   | Secreted Phosphoprotein 1         | Major non-collagenous bone protein that binds tightly to hydroxyapatite.                                                                                                                      |\n|    3 | CXCL2  | C-X-C Motif Chemokine Ligand 2    | Produced by activated monocytes and neutrophils and expressed at sites of inflammation.                                                                                                       |\n|    4 | ITGAX  | Integrin Subunit Alpha X          | Integrin alpha-X/beta-2 is a receptor for fibrinogen.                                                                                                                                         |\n|    5 | DUSP1  | Dual Specificity Phosphatase 1    | By oxidative stress and heat shock.                                                                                                                                                           |\n|    6 | COL1A1 | Collagen Type I Alpha 1 Chain     | Type I collagen is a member of group I collagen (fibrillar forming collagen).                                                                                                                 |\n|    7 | SCD    | Stearoyl-CoA Desaturase           | Stearoyl-CoA desaturase that utilizes O and electrons from reduced cytochrome b5 to introduce the first double bond into saturated fatty acyl-CoA substrates.                                 |\n|    8 | ACTA2  | Actin Alpha 2, Smooth Muscle      | Actins are highly conserved proteins that are involved in various types of cell motility and are ubiquitously expressed in all eukaryotic cells.                                              |\n|    9 | CCND2  | Cyclin D2                         | Regulatory component of the cyclin D2 and CDK4 complex that phosphorylates and inhibits members of the RB protein family including RB1 and regulates the cell-cycle during G(1)/S transition. |\n|   10 | ATF3   | Activating Transcription Factor 3 | Represses transcription from promoters with ATF sites.                                                                                                                                        |"
+      }
+    ]
+  }
+}

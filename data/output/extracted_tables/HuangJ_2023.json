@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "paper_id": "HuangJ_2023",
+    "title": "Ferroptosis-related genes are considered as potential targets for CPAP treatment of obstructive sleep apnea",
+    "authors": "Jing Huang, Hezi Zhang, Lichao Cao, Fang Chen, Weinan Lin, Qinghua Lu, Xiao Huang, Qi Weng, Qin Yang",
+    "year": 2023,
+    "doi": "10.3389/fneur.2023.1320954",
+    "page_count": 9
+  },
+  "extraction": {
+    "paper_id": "HuangJ_2023",
+    "source_file": "HuangJ_2023.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "TABLE 1 Detailed information of GSE75097 and GSE135917 datasets.",
+        "row_count": 3,
+        "column_count": 8,
+        "columns": [
+          "Accession",
+          "Platform",
+          "Sample",
+          "Normal",
+          "OSA",
+          "CPAP-OSA",
+          "Gene",
+          "Application"
+        ],
+        "rows": [
+          {
+            "Accession": "GSE75097",
+            "Platform": "GPL10904",
+            "Sample": "PBMC",
+            "Normal": "0",
+            "OSA": "28",
+            "CPAP-OSA": "14 (1 year)",
+            "Gene": "mRNA",
+            "Application": "Training"
+          },
+          {
+            "Accession": "GSE135917",
+            "Platform": "GPL6244",
+            "Sample": "Fat Tissue",
+            "Normal": "8",
+            "OSA": "10/24 (OSA at baseline)",
+            "CPAP-OSA": "24 (2 weeks)",
+            "Gene": "mRNA",
+            "Application": "Verification"
+          }
+        ],
+        "markdown": "| Accession   | Platform   | Sample     |   Normal | OSA           | CPAP-OSA     | Gene   | Application   |\n|:------------|:-----------|:-----------|---------:|:--------------|:-------------|:-------|:--------------|\n| GSE75097    | GPL10904   | PBMC       |        0 | 28            | 14 (1 year)  | mRNA   | Training      |\n| nan         | nan        | nan        |      nan | 10/24 (OSA at | nan          | nan    | nan           |\n| GSE135917   | GPL6244    | Fat Tissue |        8 | baseline)     | 24 (2 weeks) | mRNA   | Verification  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSA, Obstructive sleep apnea; CPAP, Continuous positive airway pressure; the design of GSE135917: (1) 10 subjects with OSA vs. 8 controls; (2) 24 subjects with OSA at baseline vs. after effective CPAP therapy.",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "TABLE 2 The top five of upregulated genes and downregulated genes.",
+        "row_count": 10,
+        "column_count": 4,
+        "columns": [
+          "Gene",
+          "logFC",
+          "p value",
+          "Up/Down"
+        ],
+        "rows": [
+          {
+            "Gene": "LOC401131",
+            "logFC": "1.336715442",
+            "p value": "0.000105821",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "LOC643324",
+            "logFC": "1.189998627",
+            "p value": "0.0001183",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "TNR",
+            "logFC": "1.297333582",
+            "p value": "0.00017904",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "LOC645726",
+            "logFC": "1.307407514",
+            "p value": "0.000198165",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "HIRIP3",
+            "logFC": "0.587443645",
+            "p value": "0.000285797",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "RNU4ATAC",
+            "logFC": "−1.366824666",
+            "p value": "0.000069506",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "OXGR1",
+            "logFC": "−1.336719153",
+            "p value": "0.000090044",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "JUNB",
+            "logFC": "−0.862500468",
+            "p value": "0.000185445",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "LOC646513",
+            "logFC": "−1.092160889",
+            "p value": "0.000192185",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "RNU11",
+            "logFC": "−1.348415132",
+            "p value": "0.000192794",
+            "Up/Down": "Down"
+          }
+        ],
+        "markdown": "| Gene      | logFC        |     p value | Up/Down   |\n|:----------|:-------------|------------:|:----------|\n| LOC401131 | 1.336715442  | 0.000105821 | Up        |\n| LOC643324 | 1.189998627  | 0.0001183   | Up        |\n| TNR       | 1.297333582  | 0.00017904  | Up        |\n| LOC645726 | 1.307407514  | 0.000198165 | Up        |\n| HIRIP3    | 0.587443645  | 0.000285797 | Up        |\n| RNU4ATAC  | −1.366824666 | 6.9506e-05  | Down      |\n| OXGR1     | −1.336719153 | 9.0044e-05  | Down      |\n| JUNB      | −0.862500468 | 0.000185445 | Down      |\n| LOC646513 | −1.092160889 | 0.000192185 | Down      |\n| RNU11     | −1.348415132 | 0.000192794 | Down      |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 6,
+        "caption": "TABLE 3 Details of 13 ferroptosis-related genes.",
+        "row_count": 13,
+        "column_count": 4,
+        "columns": [
+          "Gene",
+          "logFC",
+          "p value",
+          "Up/Down"
+        ],
+        "rows": [
+          {
+            "Gene": "DDIT3",
+            "logFC": "−0.7886347",
+            "p value": "0.001624304",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "DRD5",
+            "logFC": "0.7604257",
+            "p value": "0.034925645",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "DUSP1",
+            "logFC": "−0.6341032",
+            "p value": "0.013720922",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "ELAVL1",
+            "logFC": "0.9008274",
+            "p value": "0.021881973",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "JUN",
+            "logFC": "−1.2806116",
+            "p value": "0.002822219",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "LCE2C",
+            "logFC": "0.8773638",
+            "p value": "0.016244034",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "MIB1",
+            "logFC": "0.6993263",
+            "p value": "0.031003364",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "MIR27A",
+            "logFC": "0.8125076",
+            "p value": "0.010206382",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "MYCN",
+            "logFC": "−0.6484463",
+            "p value": "0.044747900",
+            "Up/Down": "Down"
+          },
+          {
+            "Gene": "PSAT1",
+            "logFC": "1.0379086",
+            "p value": "0.011651924",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "STMN1",
+            "logFC": "0.6377915",
+            "p value": "0.015467237",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "TFAP2A",
+            "logFC": "1.1186158",
+            "p value": "0.046086407",
+            "Up/Down": "Up"
+          },
+          {
+            "Gene": "TSC22D3",
+            "logFC": "−0.6130752",
+            "p value": "0.015658925",
+            "Up/Down": "Down"
+          }
+        ],
+        "markdown": "| Gene    | logFC      |    p value | Up/Down   |\n|:--------|:-----------|-----------:|:----------|\n| DDIT3   | −0.7886347 | 0.0016243  | Down      |\n| DRD5    | 0.7604257  | 0.0349256  | Up        |\n| DUSP1   | −0.6341032 | 0.0137209  | Down      |\n| ELAVL1  | 0.9008274  | 0.021882   | Up        |\n| JUN     | −1.2806116 | 0.00282222 | Down      |\n| LCE2C   | 0.8773638  | 0.016244   | Up        |\n| MIB1    | 0.6993263  | 0.0310034  | Up        |\n| MIR27A  | 0.8125076  | 0.0102064  | Up        |\n| MYCN    | −0.6484463 | 0.0447479  | Down      |\n| PSAT1   | 1.0379086  | 0.0116519  | Up        |\n| STMN1   | 0.6377915  | 0.0154672  | Up        |\n| TFAP2A  | 1.1186158  | 0.0460864  | Up        |\n| TSC22D3 | −0.6130752 | 0.0156589  | Down      |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          6
+        ]
+      }
+    ]
+  }
+}

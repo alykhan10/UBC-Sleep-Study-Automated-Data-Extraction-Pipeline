@@ -1,0 +1,670 @@
+{
+  "metadata": {
+    "paper_id": "Endo_2024",
+    "title": "Obstructive sleep apnea syndrome attenuated high-density lipoprotein function",
+    "authors": "Yasuhiro Endo, Manami Teramoto, Junko Arakawa, Shoko Ukita, Genta Toshima, Yumiko Suenaga, Kei Sasaki, Makoto Ayaori, Hideaki Nakayama, Yuichi Inoue, Katsunori Ikewaki",
+    "year": 2024,
+    "doi": "10.1016/j.jacl.2024.05.008",
+    "page_count": 11
+  },
+  "extraction": {
+    "paper_id": "Endo_2024",
+    "source_file": "Endo_2024.pdf",
+    "table_count": 5,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 5,
+        "caption": "Table 1. Baseline characteristics and cholesterol efflux capacity of study participants.",
+        "row_count": 28,
+        "column_count": 4,
+        "columns": [
+          "Clinical Variables",
+          "Low-AHI Group ( n = 63)",
+          "High-AHI Group ( n = 52)",
+          "p Value"
+        ],
+        "rows": [
+          {
+            "Clinical Variables": "Mean age, yrs",
+            "Low-AHI Group ( n = 63)": "47 (13)",
+            "High-AHI Group ( n = 52)": "48 (11)",
+            "p Value": "0.84"
+          },
+          {
+            "Clinical Variables": "Male (%)",
+            "Low-AHI Group ( n = 63)": "55 (87%)",
+            "High-AHI Group ( n = 52)": "50 (96%)",
+            "p Value": "0.09"
+          },
+          {
+            "Clinical Variables": "BMI, kg/m2",
+            "Low-AHI Group ( n = 63)": "25 (4)",
+            "High-AHI Group ( n = 52)": "29 (6)",
+            "p Value": "< 0.0001∗∗∗"
+          },
+          {
+            "Clinical Variables": "SBP, mm Hg",
+            "Low-AHI Group ( n = 63)": "130 (16)",
+            "High-AHI Group ( n = 52)": "135 (18)",
+            "p Value": "0.09"
+          },
+          {
+            "Clinical Variables": "DBP, mm Hg",
+            "Low-AHI Group ( n = 63)": "81 (12)",
+            "High-AHI Group ( n = 52)": "84 (12)",
+            "p Value": "0.23"
+          },
+          {
+            "Clinical Variables": "Stroke (%)",
+            "Low-AHI Group ( n = 63)": "1 (1.6%)",
+            "High-AHI Group ( n = 52)": "1 (1.9%)",
+            "p Value": "0.89"
+          },
+          {
+            "Clinical Variables": "Hypertension (%)",
+            "Low-AHI Group ( n = 63)": "9 (14%)",
+            "High-AHI Group ( n = 52)": "17 (33%)",
+            "p Value": "0.02∗"
+          },
+          {
+            "Clinical Variables": "Diabetes (%)",
+            "Low-AHI Group ( n = 63)": "3 (4.8%)",
+            "High-AHI Group ( n = 52)": "3 (5.8%)",
+            "p Value": "0.81"
+          },
+          {
+            "Clinical Variables": "Smoking",
+            "Low-AHI Group ( n = 63)": "15 (24%)",
+            "High-AHI Group ( n = 52)": "9 (17%)",
+            "p Value": "0.39"
+          },
+          {
+            "Clinical Variables": "Drinking alcohol",
+            "Low-AHI Group ( n = 63)": "49 (78%)",
+            "High-AHI Group ( n = 52)": "43 (83%)",
+            "p Value": "0.51"
+          },
+          {
+            "Clinical Variables": "Statin (%)",
+            "Low-AHI Group ( n = 63)": "5 (7.9%)",
+            "High-AHI Group ( n = 52)": "6 (12%)",
+            "p Value": "0.51"
+          },
+          {
+            "Clinical Variables": "Anti-hypertensive medicine (%)",
+            "Low-AHI Group ( n = 63)": "9 (14%)",
+            "High-AHI Group ( n = 52)": "17 (33%)",
+            "p Value": "0.02∗"
+          },
+          {
+            "Clinical Variables": "Anti-diabetic medicine (%)",
+            "Low-AHI Group ( n = 63)": "2 (3.2%)",
+            "High-AHI Group ( n = 52)": "2 (3.9%)",
+            "p Value": "0.84"
+          },
+          {
+            "Clinical Variables": "ESS",
+            "Low-AHI Group ( n = 63)": "8 (5–11)",
+            "High-AHI Group ( n = 52)": "9 (5–13)",
+            "p Value": "0.35"
+          },
+          {
+            "Clinical Variables": "AHI",
+            "Low-AHI Group ( n = 63)": "11 (7–15)",
+            "High-AHI Group ( n = 52)": "45 (33–71)",
+            "p Value": "< 0.0001∗∗∗"
+          },
+          {
+            "Clinical Variables": "AI",
+            "Low-AHI Group ( n = 63)": "2.0 (0.9–5.3)",
+            "High-AHI Group ( n = 52)": "21 (13–37)",
+            "p Value": "< 0.0001∗∗∗"
+          },
+          {
+            "Clinical Variables": "HI",
+            "Low-AHI Group ( n = 63)": "7.2 (3.4–11)",
+            "High-AHI Group ( n = 52)": "21 (11–31)",
+            "p Value": "< 0.0001∗∗∗"
+          },
+          {
+            "Clinical Variables": "ODI 3%",
+            "Low-AHI Group ( n = 63)": "7.7 (4.2–23)",
+            "High-AHI Group ( n = 52)": "42 (32–64)",
+            "p Value": "< 0.0001∗∗∗"
+          },
+          {
+            "Clinical Variables": "MinSpO2 (%)",
+            "Low-AHI Group ( n = 63)": "87 (83–91)",
+            "High-AHI Group ( n = 52)": "70 (59–81)",
+            "p Value": "< 0.0001∗∗∗"
+          },
+          {
+            "Clinical Variables": "Total cholesterol, mg/dL",
+            "Low-AHI Group ( n = 63)": "209 (37)",
+            "High-AHI Group ( n = 52)": "209 (37)",
+            "p Value": "0.98"
+          },
+          {
+            "Clinical Variables": "Triglycerides, mg/dL",
+            "Low-AHI Group ( n = 63)": "113 (81–230)",
+            "High-AHI Group ( n = 52)": "162 (112–266)",
+            "p Value": "0.009∗∗"
+          },
+          {
+            "Clinical Variables": "HDL-C, mg/dL",
+            "Low-AHI Group ( n = 63)": "48 (36–56)",
+            "High-AHI Group ( n = 52)": "47 (41–57)",
+            "p Value": "0.27"
+          },
+          {
+            "Clinical Variables": "ApoA-1, mg/dL",
+            "Low-AHI Group ( n = 63)": "145 (25)",
+            "High-AHI Group ( n = 52)": "137 (25)",
+            "p Value": "0.12"
+          },
+          {
+            "Clinical Variables": "Blood glucose, mg/dL",
+            "Low-AHI Group ( n = 63)": "103 (25)",
+            "High-AHI Group ( n = 52)": "101 (23)",
+            "p Value": "0.72"
+          },
+          {
+            "Clinical Variables": "Paraoxonase activity (IU)",
+            "Low-AHI Group ( n = 63)": "144 (102–200)",
+            "High-AHI Group ( n = 52)": "140 (94–178)",
+            "p Value": "0.46"
+          },
+          {
+            "Clinical Variables": "Arlyesterase activity (IU)",
+            "Low-AHI Group ( n = 63)": "971 (820–1144)",
+            "High-AHI Group ( n = 52)": "1001 (895–1282)",
+            "p Value": "0.17"
+          },
+          {
+            "Clinical Variables": "hs-CRP, mg/dL",
+            "Low-AHI Group ( n = 63)": "0.05 (0.02–0.13)",
+            "High-AHI Group ( n = 52)": "0.07 (0.04–0.32)",
+            "p Value": "0.04∗"
+          },
+          {
+            "Clinical Variables": "Cholesterol efflux capacity",
+            "Low-AHI Group ( n = 63)": "0.99 (0.15)",
+            "High-AHI Group ( n = 52)": "0.93 (0.13)",
+            "p Value": "0.04∗"
+          }
+        ],
+        "markdown": "| Clinical Variables             | Low-AHI Group ( n = 63)   | High-AHI Group ( n = 52)   | p Value     |\n|:-------------------------------|:--------------------------|:---------------------------|:------------|\n| Mean age, yrs                  | 47 (13)                   | 48 (11)                    | 0.84        |\n| Male (%)                       | 55 (87%)                  | 50 (96%)                   | 0.09        |\n| BMI, kg/m2                     | 25 (4)                    | 29 (6)                     | < 0.0001∗∗∗ |\n| SBP, mm Hg                     | 130 (16)                  | 135 (18)                   | 0.09        |\n| DBP, mm Hg                     | 81 (12)                   | 84 (12)                    | 0.23        |\n| Stroke (%)                     | 1 (1.6%)                  | 1 (1.9%)                   | 0.89        |\n| Hypertension (%)               | 9 (14%)                   | 17 (33%)                   | 0.02∗       |\n| Diabetes (%)                   | 3 (4.8%)                  | 3 (5.8%)                   | 0.81        |\n| Smoking                        | 15 (24%)                  | 9 (17%)                    | 0.39        |\n| Drinking alcohol               | 49 (78%)                  | 43 (83%)                   | 0.51        |\n| Statin (%)                     | 5 (7.9%)                  | 6 (12%)                    | 0.51        |\n| Anti-hypertensive medicine (%) | 9 (14%)                   | 17 (33%)                   | 0.02∗       |\n| Anti-diabetic medicine (%)     | 2 (3.2%)                  | 2 (3.9%)                   | 0.84        |\n| ESS                            | 8 (5–11)                  | 9 (5–13)                   | 0.35        |\n| AHI                            | 11 (7–15)                 | 45 (33–71)                 | < 0.0001∗∗∗ |\n| AI                             | 2.0 (0.9–5.3)             | 21 (13–37)                 | < 0.0001∗∗∗ |\n| HI                             | 7.2 (3.4–11)              | 21 (11–31)                 | < 0.0001∗∗∗ |\n| ODI 3%                         | 7.7 (4.2–23)              | 42 (32–64)                 | < 0.0001∗∗∗ |\n| MinSpO2 (%)                    | 87 (83–91)                | 70 (59–81)                 | < 0.0001∗∗∗ |\n| Total cholesterol, mg/dL       | 209 (37)                  | 209 (37)                   | 0.98        |\n| Triglycerides, mg/dL           | 113 (81–230)              | 162 (112–266)              | 0.009∗∗     |\n| HDL-C, mg/dL                   | 48 (36–56)                | 47 (41–57)                 | 0.27        |\n| ApoA-1, mg/dL                  | 145 (25)                  | 137 (25)                   | 0.12        |\n| Blood glucose, mg/dL           | 103 (25)                  | 101 (23)                   | 0.72        |\n| Paraoxonase activity (IU)      | 144 (102–200)             | 140 (94–178)               | 0.46        |\n| Arlyesterase activity (IU)     | 971 (820–1144)            | 1001 (895–1282)            | 0.17        |\n| hs-CRP, mg/dL                  | 0.05 (0.02–0.13)          | 0.07 (0.04–0.32)           | 0.04∗       |\n| Cholesterol efflux capacity    | 0.99 (0.15)               | 0.93 (0.13)                | 0.04∗       |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Data are presented as mean with standard deviation (SD) or median with interquartile range (IQR) or n (%). The p values for continuous variables were calculated using unpaired t -tests or Mann–Whitney U tests. ∗p < 0.05, ∗∗p < 0.01, ∗∗∗p < 0.001. Abbreviations: SAS, sleep apnea syndrome; BMI, body mass index; SBP, systolic blood pressure; DBP, diastolic blood pressure; ESS, Epworth sleepiness scale; AHI, apnea–hypopnea index; AI, apnea index; HI, hypoxia index; ODI, oxygen desaturation index; MinSpO2 , minimum oxygen saturation; HDL-C, high-density lipoprotein-cholesterol; ApoA-1, apolipoprotein A-1; hs-CRP, high-sensitivity C-reactive protein.",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 6,
+        "caption": "Table 2. Baseline characteristics of study participants presented for tertiles of cholesterol efflux capacity.",
+        "row_count": 17,
+        "column_count": 5,
+        "columns": [
+          "Clinical Variables",
+          "Tertile 1 ( N = 39)",
+          "Tertile 2 ( N = 38)",
+          "Tertile 3 ( N = 38)",
+          "p Value for Trend"
+        ],
+        "rows": [
+          {
+            "Clinical Variables": "Mean age, yrs",
+            "Tertile 1 ( N = 39)": "48 (11)",
+            "Tertile 2 ( N = 38)": "47 (12)",
+            "Tertile 3 ( N = 38)": "46 (13)",
+            "p Value for Trend": "0.59"
+          },
+          {
+            "Clinical Variables": "BMI, kg/m2",
+            "Tertile 1 ( N = 39)": "24.9 (3.8)",
+            "Tertile 2 ( N = 38)": "27.6 (5.2)",
+            "Tertile 3 ( N = 38)": "28.2 (6.2)",
+            "p Value for Trend": "0.01∗"
+          },
+          {
+            "Clinical Variables": "SBP, mm Hg",
+            "Tertile 1 ( N = 39)": "134 (16)",
+            "Tertile 2 ( N = 38)": "133 (17)",
+            "Tertile 3 ( N = 38)": "131 (18)",
+            "p Value for Trend": "0.73"
+          },
+          {
+            "Clinical Variables": "DBP, mm Hg",
+            "Tertile 1 ( N = 39)": "82 (11)",
+            "Tertile 2 ( N = 38)": "84 (13)",
+            "Tertile 3 ( N = 38)": "81 (13)",
+            "p Value for Trend": "0.68"
+          },
+          {
+            "Clinical Variables": "AHI",
+            "Tertile 1 ( N = 39)": "18 (8–35)",
+            "Tertile 2 ( N = 38)": "17 (10–46)",
+            "Tertile 3 ( N = 38)": "29 (10–67)",
+            "p Value for Trend": "0.13"
+          },
+          {
+            "Clinical Variables": "AI",
+            "Tertile 1 ( N = 39)": "7.4 (1.0–17)",
+            "Tertile 2 ( N = 38)": "5.4 (1.9 −14)",
+            "Tertile 3 ( N = 38)": "13 (3.1 −33)",
+            "p Value for Trend": "0.10"
+          },
+          {
+            "Clinical Variables": "HI",
+            "Tertile 1 ( N = 39)": "11 (3.8–18)",
+            "Tertile 2 ( N = 38)": "11 (6.6–19)",
+            "Tertile 3 ( N = 38)": "11 (6.0–22)",
+            "p Value for Trend": "0.76"
+          },
+          {
+            "Clinical Variables": "ODI 3%",
+            "Tertile 1 ( N = 39)": "16 (5–34)",
+            "Tertile 2 ( N = 38)": "14 (6–39)",
+            "Tertile 3 ( N = 38)": "29 (8–64)",
+            "p Value for Trend": "0.10"
+          },
+          {
+            "Clinical Variables": "MinSpO2 (%)",
+            "Tertile 1 ( N = 39)": "84 (79–89)",
+            "Tertile 2 ( N = 38)": "85 (71–89)",
+            "Tertile 3 ( N = 38)": "73 (59–85)",
+            "p Value for Trend": "0.01∗"
+          },
+          {
+            "Clinical Variables": "Total cholesterol, mg/dL",
+            "Tertile 1 ( N = 39)": "206 (27)",
+            "Tertile 2 ( N = 38)": "215 (42)",
+            "Tertile 3 ( N = 38)": "206 (40)",
+            "p Value for Trend": "0.46"
+          },
+          {
+            "Clinical Variables": "Triglycerides, mg/dL",
+            "Tertile 1 ( N = 39)": "97 (73–138)",
+            "Tertile 2 ( N = 38)": "192 (100–313)",
+            "Tertile 3 ( N = 38)": "159 (118–256)",
+            "p Value for Trend": "< 0.001∗∗∗"
+          },
+          {
+            "Clinical Variables": "HDL-C, mg/dL",
+            "Tertile 1 ( N = 39)": "66 (14)",
+            "Tertile 2 ( N = 38)": "50 (14)",
+            "Tertile 3 ( N = 38)": "49 (25)",
+            "p Value for Trend": "0.01∗"
+          },
+          {
+            "Clinical Variables": "ApoA-1, mg/dL",
+            "Tertile 1 ( N = 39)": "160 (23)",
+            "Tertile 2 ( N = 38)": "135 (23)",
+            "Tertile 3 ( N = 38)": "129 (20)",
+            "p Value for Trend": "0.26"
+          },
+          {
+            "Clinical Variables": "Paraoxonase activity (IU)",
+            "Tertile 1 ( N = 39)": "149 (108–224)",
+            "Tertile 2 ( N = 38)": "119 (90–165)",
+            "Tertile 3 ( N = 38)": "144 (95–190)",
+            "p Value for Trend": "0.11"
+          },
+          {
+            "Clinical Variables": "Arlyesterase activity (IU)",
+            "Tertile 1 ( N = 39)": "1012 (906–1143)",
+            "Tertile 2 ( N = 38)": "967 (837–1080)",
+            "Tertile 3 ( N = 38)": "1011 (783–1402)",
+            "p Value for Trend": "0.29"
+          },
+          {
+            "Clinical Variables": "hs-CRP, mg/dL",
+            "Tertile 1 ( N = 39)": "0.05 (0.02–0.19)",
+            "Tertile 2 ( N = 38)": "0.05 (0.03–0.13)",
+            "Tertile 3 ( N = 38)": "0.06 (0.04–0.33)",
+            "p Value for Trend": "0.22"
+          },
+          {
+            "Clinical Variables": "Cholesterol efflux capacity",
+            "Tertile 1 ( N = 39)": "1.13 (0.08)",
+            "Tertile 2 ( N = 38)": "0.95 (0.04)",
+            "Tertile 3 ( N = 38)": "0.82 (0.07)",
+            "p Value for Trend": "< 0.001∗∗∗"
+          }
+        ],
+        "markdown": "| Clinical Variables          | Tertile 1 ( N = 39)   | Tertile 2 ( N = 38)   | Tertile 3 ( N = 38)   | p Value for Trend   |\n|:----------------------------|:----------------------|:----------------------|:----------------------|:--------------------|\n| Mean age, yrs               | 48 (11)               | 47 (12)               | 46 (13)               | 0.59                |\n| BMI, kg/m2                  | 24.9 (3.8)            | 27.6 (5.2)            | 28.2 (6.2)            | 0.01∗               |\n| SBP, mm Hg                  | 134 (16)              | 133 (17)              | 131 (18)              | 0.73                |\n| DBP, mm Hg                  | 82 (11)               | 84 (13)               | 81 (13)               | 0.68                |\n| AHI                         | 18 (8–35)             | 17 (10–46)            | 29 (10–67)            | 0.13                |\n| AI                          | 7.4 (1.0–17)          | 5.4 (1.9 −14)         | 13 (3.1 −33)          | 0.10                |\n| HI                          | 11 (3.8–18)           | 11 (6.6–19)           | 11 (6.0–22)           | 0.76                |\n| ODI 3%                      | 16 (5–34)             | 14 (6–39)             | 29 (8–64)             | 0.10                |\n| MinSpO2 (%)                 | 84 (79–89)            | 85 (71–89)            | 73 (59–85)            | 0.01∗               |\n| Total cholesterol, mg/dL    | 206 (27)              | 215 (42)              | 206 (40)              | 0.46                |\n| Triglycerides, mg/dL        | 97 (73–138)           | 192 (100–313)         | 159 (118–256)         | < 0.001∗∗∗          |\n| HDL-C, mg/dL                | 66 (14)               | 50 (14)               | 49 (25)               | 0.01∗               |\n| ApoA-1, mg/dL               | 160 (23)              | 135 (23)              | 129 (20)              | 0.26                |\n| Paraoxonase activity (IU)   | 149 (108–224)         | 119 (90–165)          | 144 (95–190)          | 0.11                |\n| Arlyesterase activity (IU)  | 1012 (906–1143)       | 967 (837–1080)        | 1011 (783–1402)       | 0.29                |\n| hs-CRP, mg/dL               | 0.05 (0.02–0.19)      | 0.05 (0.03–0.13)      | 0.06 (0.04–0.33)      | 0.22                |\n| Cholesterol efflux capacity | 1.13 (0.08)           | 0.95 (0.04)           | 0.82 (0.07)           | < 0.001∗∗∗          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Data are presented as mean with standard deviation (SD) or median with interquartile range (IQR). The p values for linear trends were calculated using the Kruskal–Wallis test. ∗p < 0.05, ∗∗p < 0.01, ∗∗∗p < 0.001. Abbreviations: BMI, body mass index; SBP, systolic blood pressure; DBP, diastolic blood pressure; AHI, apnea-hypopnea index; AI, apnea index; HI, hy-poxia index; ODI, oxygen desaturation index; MinSpO2 , minimum oxygen saturation; HDL-C, high-density lipoprotein-cholesterol; ApoA-1, apolipoprotein A-1; hs-CRP, high-sensitivity C-reactive protein.",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 7,
+        "caption": "Table 3. Linear regression analysis for determinants of cholesterol efflux capacity.",
+        "row_count": 17,
+        "column_count": 7,
+        "columns": [
+          "",
+          "Estimates",
+          "SE",
+          "t Value",
+          "p Value",
+          "β",
+          "VIF"
+        ],
+        "rows": [
+          {
+            "Model 1 :: Age :: Estimates": "0.0010",
+            "Model 1 :: Age :: SE": "0.0010",
+            "Model 1 :: Age :: t Value": "0.94",
+            "Model 1 :: Age :: p Value": "0.35",
+            "Model 1 :: Age :: β": "0.080",
+            "Model 1 :: Age :: VIF": "1.04"
+          },
+          {
+            "Model 1 :: BMI :: Estimates": "0.0010",
+            "Model 1 :: BMI :: SE": "0.0030",
+            "Model 1 :: BMI :: t Value": "0.33",
+            "Model 1 :: BMI :: p Value": "0.74",
+            "Model 1 :: BMI :: β": "0.037",
+            "Model 1 :: BMI :: VIF": "1.82"
+          },
+          {
+            "Model 1 :: HDL-C :: Estimates": "0.0028",
+            "Model 1 :: HDL-C :: SE": "0.0007",
+            "Model 1 :: HDL-C :: t Value": "4.18",
+            "Model 1 :: HDL-C :: p Value": "< 0.0001∗∗∗",
+            "Model 1 :: HDL-C :: β": "0.40",
+            "Model 1 :: HDL-C :: VIF": "1.27"
+          },
+          {
+            "Model 1 :: MinSpO2 (%) :: Estimates": "0.0024",
+            "Model 1 :: MinSpO2 (%) :: SE": "0.0010",
+            "Model 1 :: MinSpO2 (%) :: t Value": "2.34",
+            "Model 1 :: MinSpO2 (%) :: p Value": "0.021∗",
+            "Model 1 :: MinSpO2 (%) :: β": "0.24",
+            "Model 1 :: MinSpO2 (%) :: VIF": "1.47"
+          },
+          {
+            "Model 2 :: Age :: Estimates": "0.0009",
+            "Model 2 :: Age :: SE": "0.0010",
+            "Model 2 :: Age :: t Value": "0.86",
+            "Model 2 :: Age :: p Value": "0.39",
+            "Model 2 :: Age :: β": "0.074",
+            "Model 2 :: Age :: VIF": "1.04"
+          },
+          {
+            "Model 2 :: BMI :: Estimates": "0.0012",
+            "Model 2 :: BMI :: SE": "0.0030",
+            "Model 2 :: BMI :: t Value": "0.40",
+            "Model 2 :: BMI :: p Value": "0.69",
+            "Model 2 :: BMI :: β": "0.045",
+            "Model 2 :: BMI :: VIF": "1.82"
+          },
+          {
+            "Model 2 :: HDL-C :: Estimates": "0.0029",
+            "Model 2 :: HDL-C :: SE": "0.0007",
+            "Model 2 :: HDL-C :: t Value": "4.26",
+            "Model 2 :: HDL-C :: p Value": "< 0.0001∗∗∗",
+            "Model 2 :: HDL-C :: β": "0.40",
+            "Model 2 :: HDL-C :: VIF": "1.28"
+          },
+          {
+            "Model 2 :: log (hs-CRP level) :: Estimates": "0.0096",
+            "Model 2 :: log (hs-CRP level) :: SE": "0.0088",
+            "Model 2 :: log (hs-CRP level) :: t Value": "1.09",
+            "Model 2 :: log (hs-CRP level) :: p Value": "0.28",
+            "Model 2 :: log (hs-CRP level) :: β": "0.094",
+            "Model 2 :: log (hs-CRP level) :: VIF": "1.05"
+          },
+          {
+            "Model 2 :: MinSpO2 (%) :: Estimates": "0.0026",
+            "Model 2 :: MinSpO2 (%) :: SE": "0.0010",
+            "Model 2 :: MinSpO2 (%) :: t Value": "2.52",
+            "Model 2 :: MinSpO2 (%) :: p Value": "0.013∗",
+            "Model 2 :: MinSpO2 (%) :: β": "0.26",
+            "Model 2 :: MinSpO2 (%) :: VIF": "1.53"
+          },
+          {
+            "Model 3 :: Age :: Estimates": "0.0010",
+            "Model 3 :: Age :: SE": "0.001",
+            "Model 3 :: Age :: t Value": "0.87",
+            "Model 3 :: Age :: p Value": "0.39",
+            "Model 3 :: Age :: β": "0.08",
+            "Model 3 :: Age :: VIF": "1.31"
+          },
+          {
+            "Model 3 :: BMI :: Estimates": "0.0021",
+            "Model 3 :: BMI :: SE": "0.003",
+            "Model 3 :: BMI :: t Value": "0.67",
+            "Model 3 :: BMI :: p Value": "0.51",
+            "Model 3 :: BMI :: β": "0.08",
+            "Model 3 :: BMI :: VIF": "2.03"
+          },
+          {
+            "Model 3 :: HDL-C :: Estimates": "0.0023",
+            "Model 3 :: HDL-C :: SE": "0.001",
+            "Model 3 :: HDL-C :: t Value": "3.09",
+            "Model 3 :: HDL-C :: p Value": "0.0025∗∗",
+            "Model 3 :: HDL-C :: β": "0.32",
+            "Model 3 :: HDL-C :: VIF": "1.54"
+          },
+          {
+            "Model 3 :: Smoking :: Estimates": "−0.010",
+            "Model 3 :: Smoking :: SE": "0.031",
+            "Model 3 :: Smoking :: t Value": "−0.33",
+            "Model 3 :: Smoking :: p Value": "0.74",
+            "Model 3 :: Smoking :: β": "−0.029",
+            "Model 3 :: Smoking :: VIF": "1.10"
+          },
+          {
+            "Model 3 :: HT :: Estimates": "0.0058",
+            "Model 3 :: HT :: SE": "0.032",
+            "Model 3 :: HT :: t Value": "0.18",
+            "Model 3 :: HT :: p Value": "0.86",
+            "Model 3 :: HT :: β": "0.02",
+            "Model 3 :: HT :: VIF": "1.29"
+          },
+          {
+            "Model 3 :: DM :: Estimates": "0.072",
+            "Model 3 :: DM :: SE": "0.055",
+            "Model 3 :: DM :: t Value": "1.32",
+            "Model 3 :: DM :: p Value": "0.19",
+            "Model 3 :: DM :: β": "0.11",
+            "Model 3 :: DM :: VIF": "1.05"
+          },
+          {
+            "Model 3 :: Log (TG level) :: Estimates": "−0.037",
+            "Model 3 :: Log (TG level) :: SE": "0.022",
+            "Model 3 :: Log (TG level) :: t Value": "−1.65",
+            "Model 3 :: Log (TG level) :: p Value": "0.10",
+            "Model 3 :: Log (TG level) :: β": "−0.17",
+            "Model 3 :: Log (TG level) :: VIF": "1.57"
+          },
+          {
+            "Model 3 :: MinSpO2 (%) :: Estimates": "0.0024",
+            "Model 3 :: MinSpO2 (%) :: SE": "0.001",
+            "Model 3 :: MinSpO2 (%) :: t Value": "2.32",
+            "Model 3 :: MinSpO2 (%) :: p Value": "0.022∗",
+            "Model 3 :: MinSpO2 (%) :: β": "0.24",
+            "Model 3 :: MinSpO2 (%) :: VIF": "1.50"
+          }
+        ],
+        "markdown": "| Model 1            | Estimates   | SE     | t Value   | p Value     | β      | VIF   |\n|:-------------------|:------------|:-------|:----------|:------------|:-------|:------|\n| Age                | 0.0010      | 0.0010 | 0.94      | 0.35        | 0.080  | 1.04  |\n| BMI                | 0.0010      | 0.0030 | 0.33      | 0.74        | 0.037  | 1.82  |\n| HDL-C              | 0.0028      | 0.0007 | 4.18      | < 0.0001∗∗∗ | 0.40   | 1.27  |\n| MinSpO2 (%)        | 0.0024      | 0.0010 | 2.34      | 0.021∗      | 0.24   | 1.47  |\n| Model 2            | Estimates   | SE     | t Value   | p Value     | β      | VIF   |\n| Age                | 0.0009      | 0.0010 | 0.86      | 0.39        | 0.074  | 1.04  |\n| BMI                | 0.0012      | 0.0030 | 0.40      | 0.69        | 0.045  | 1.82  |\n| HDL-C              | 0.0029      | 0.0007 | 4.26      | < 0.0001∗∗∗ | 0.40   | 1.28  |\n| log (hs-CRP level) | 0.0096      | 0.0088 | 1.09      | 0.28        | 0.094  | 1.05  |\n| MinSpO2 (%)        | 0.0026      | 0.0010 | 2.52      | 0.013∗      | 0.26   | 1.53  |\n| Model 3            | Estimates   | SE     | t Value   | p Value     | β      | VIF   |\n| Age                | 0.0010      | 0.001  | 0.87      | 0.39        | 0.08   | 1.31  |\n| BMI                | 0.0021      | 0.003  | 0.67      | 0.51        | 0.08   | 2.03  |\n| HDL-C              | 0.0023      | 0.001  | 3.09      | 0.0025∗∗    | 0.32   | 1.54  |\n| Smoking            | −0.010      | 0.031  | −0.33     | 0.74        | −0.029 | 1.10  |\n| HT                 | 0.0058      | 0.032  | 0.18      | 0.86        | 0.02   | 1.29  |\n| DM                 | 0.072       | 0.055  | 1.32      | 0.19        | 0.11   | 1.05  |\n| Log (TG level)     | −0.037      | 0.022  | −1.65     | 0.10        | −0.17  | 1.57  |\n| MinSpO2 (%)        | 0.0024      | 0.001  | 2.32      | 0.022∗      | 0.24   | 1.50  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Data are presented as estimates, SE, t values, p values, β coefficients, and VIF. Model 1: Adjusted for age, BMI, and HDL-C. Model 2: Adjusted for age, BMI, HDL-C, log (hs-CRP level). Model 3: Adjusted for age, BMI, HDL-C, smoking, HT, DM, log (TG level). ∗p < 0.05, ∗∗p < 0.01, ∗∗∗p < 0.001. Abbreviations: SE, standard error; VIF, variance inflation factor; BMI, body mass index; HDL-C, high-density lipoprotein cholesterol; MinSpO2 , minimum oxygen saturation; HT, hypertension; DM, diabetes mellitus; TG, triglyceride; hs-CRP, high-sensitivity C-reactive protein.",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "table_index": 4,
+        "page": 7,
+        "caption": "Table 4. Orosomucoid 1 and angiogenin in the validation study.",
+        "row_count": 4,
+        "column_count": 10,
+        "columns": [
+          "",
+          "Low-AHI group",
+          "High-AHI group",
+          "p value",
+          "",
+          "MinSpO2 :: Tertile 1 (T1)",
+          "MinSpO2 :: Tertile 2 (T2)",
+          "MinSpO2 :: Tertile 3 (T3)",
+          "p value (T1 vs T2)",
+          "p value (T1 vs T3)"
+        ],
+        "rows": [
+          {
+            "A) Protein :: Orosomucoid 1 :: Low-AHI group": "5.7 (4.6–7.0)",
+            "A) Protein :: Orosomucoid 1 :: High-AHI group": "6.7 (5.4–8.5)",
+            "A) Protein :: Orosomucoid 1 :: p value": "0.02∗"
+          },
+          {
+            "A) Protein :: Angiogenin :: Low-AHI group": "1066 (799–1323)",
+            "A) Protein :: Angiogenin :: High-AHI group": "1178 (965–1414)",
+            "A) Protein :: Angiogenin :: p value": "0.03∗"
+          },
+          {
+            "B) Protein :: Orosomucoid 1 :: MinSpO2 :: Tertile 1 (T1)": "5.5 (4.6–6.6)",
+            "B) Protein :: Orosomucoid 1 :: MinSpO2 :: Tertile 2 (T2)": "6.4 (5.1–8.4)",
+            "B) Protein :: Orosomucoid 1 :: MinSpO2 :: Tertile 3 (T3)": "6.9 (5.3–8.7)",
+            "B) Protein :: Orosomucoid 1 :: p value (T1 vs T2)": "0.13",
+            "B) Protein :: Orosomucoid 1 :: p value (T1 vs T3)": "0.03∗"
+          },
+          {
+            "B) Protein :: Angiogenin :: MinSpO2 :: Tertile 1 (T1)": "968 (766–1257)",
+            "B) Protein :: Angiogenin :: MinSpO2 :: Tertile 2 (T2)": "1129 (870–1377)",
+            "B) Protein :: Angiogenin :: MinSpO2 :: Tertile 3 (T3)": "1207 (999–1438)",
+            "B) Protein :: Angiogenin :: p value (T1 vs T2)": "0.36",
+            "B) Protein :: Angiogenin :: p value (T1 vs T3)": "0.01∗"
+          }
+        ],
+        "markdown": "| A) :: Protein   | Low-AHI group   | High-AHI group   | p value   |\n|:----------------|:----------------|:-----------------|:----------|\n| Orosomucoid 1   | 5.7 (4.6–7.0)   | 6.7 (5.4–8.5)    | 0.02∗     |\n| Angiogenin      | 1066 (799–1323) | 1178 (965–1414)  | 0.03∗     |\n\n| B) :: Protein   | MinSpO2 :: Tertile 1 (T1)   | MinSpO2 :: Tertile 2 (T2)   | MinSpO2 :: Tertile 3 (T3)   | p value (T1 vs T2)   | p value (T1 vs T3)   |\n|:----------------|:----------------------------|:----------------------------|:----------------------------|:---------------------|:---------------------|\n| Orosomucoid 1   | 5.5 (4.6–6.6)               | 6.4 (5.1–8.4)               | 6.9 (5.3–8.7)               | 0.13                 | 0.03∗                |\n| Angiogenin      | 968 (766–1257)              | 1129 (870–1377)             | 1207 (999–1438)             | 0.36                 | 0.01∗                |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Orosomucoid 1 and angiogenin concentrations are categorized into A) two groups based on AHI (AHI < 23) and B) three groups based on MinSpO2 . P values were determined using the Kruskal–Wallis test with Dunn’s multiple comparisons test (∗p < 0.05). Abbreviations: AHI, apnea-hypopnea index; MinSpO2 , minimum oxygen saturation.",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "table_index": 5,
+        "page": 8,
+        "caption": "Table 5. Association of orosomucoid 1 with cholesterol efflux capacity in the validation study.",
+        "row_count": 11,
+        "column_count": 7,
+        "columns": [
+          "",
+          "Estimates",
+          "SE",
+          "t value",
+          "p value",
+          "β",
+          "VIF"
+        ],
+        "rows": [
+          {
+            "Model 1 :: BMI :: Estimates": "−0.0020",
+            "Model 1 :: BMI :: SE": "0.0026",
+            "Model 1 :: BMI :: t value": "−0.78",
+            "Model 1 :: BMI :: p value": "0.44",
+            "Model 1 :: BMI :: β": "−0.074",
+            "Model 1 :: BMI :: VIF": "1.29"
+          },
+          {
+            "Model 1 :: HDL-C :: Estimates": "0.0025",
+            "Model 1 :: HDL-C :: SE": "0.00067",
+            "Model 1 :: HDL-C :: t value": "3.71",
+            "Model 1 :: HDL-C :: p value": "0.0003∗∗",
+            "Model 1 :: HDL-C :: β": "0.35",
+            "Model 1 :: HDL-C :: VIF": "1.24"
+          },
+          {
+            "Model 1 :: Orosomucoid 1 :: Estimates": "−0.0070",
+            "Model 1 :: Orosomucoid 1 :: SE": "0.0030",
+            "Model 1 :: Orosomucoid 1 :: t value": "−2.33",
+            "Model 1 :: Orosomucoid 1 :: p value": "0.021∗",
+            "Model 1 :: Orosomucoid 1 :: β": "−0.20",
+            "Model 1 :: Orosomucoid 1 :: VIF": "1.09"
+          },
+          {
+            "Model 2 :: BMI :: Estimates": "−0.00054",
+            "Model 2 :: BMI :: SE": "0.0027",
+            "Model 2 :: BMI :: t value": "−0.20",
+            "Model 2 :: BMI :: p value": "0.84",
+            "Model 2 :: BMI :: β": "−0.020",
+            "Model 2 :: BMI :: VIF": "1.45"
+          },
+          {
+            "Model 2 :: HDL-C :: Estimates": "0.0020",
+            "Model 2 :: HDL-C :: SE": "0.00072",
+            "Model 2 :: HDL-C :: t value": "2.84",
+            "Model 2 :: HDL-C :: p value": "0.0054∗∗",
+            "Model 2 :: HDL-C :: β": "0.28",
+            "Model 2 :: HDL-C :: VIF": "1.44"
+          },
+          {
+            "Model 2 :: Log (TG level) :: Estimates": "−0.036",
+            "Model 2 :: Log (TG level) :: SE": "0.021",
+            "Model 2 :: Log (TG level) :: t value": "−1.67",
+            "Model 2 :: Log (TG level) :: p value": "0.097",
+            "Model 2 :: Log (TG level) :: β": "−0.17",
+            "Model 2 :: Log (TG level) :: VIF": "1.49"
+          },
+          {
+            "Model 2 :: Orosomucoid 1 :: Estimates": "−0.0074",
+            "Model 2 :: Orosomucoid 1 :: SE": "0.0030",
+            "Model 2 :: Orosomucoid 1 :: t value": "−2.46",
+            "Model 2 :: Orosomucoid 1 :: p value": "0.015∗",
+            "Model 2 :: Orosomucoid 1 :: β": "−0.21",
+            "Model 2 :: Orosomucoid 1 :: VIF": "1.09"
+          },
+          {
+            "Model 3 :: BMI :: Estimates": "−0.0021",
+            "Model 3 :: BMI :: SE": "0.0026",
+            "Model 3 :: BMI :: t value": "−0.81",
+            "Model 3 :: BMI :: p value": "0.42",
+            "Model 3 :: BMI :: β": "−0.078",
+            "Model 3 :: BMI :: VIF": "1.30"
+          },
+          {
+            "Model 3 :: HDL-C :: Estimates": "0.0025",
+            "Model 3 :: HDL-C :: SE": "0.00067",
+            "Model 3 :: HDL-C :: t value": "3.71",
+            "Model 3 :: HDL-C :: p value": "0.0003∗∗",
+            "Model 3 :: HDL-C :: β": "0.35",
+            "Model 3 :: HDL-C :: VIF": "1.24"
+          },
+          {
+            "Model 3 :: Log (hs-CRP level) :: Estimates": "0.0040",
+            "Model 3 :: Log (hs-CRP level) :: SE": "0.0086",
+            "Model 3 :: Log (hs-CRP level) :: t value": "0.47",
+            "Model 3 :: Log (hs-CRP level) :: p value": "0.64",
+            "Model 3 :: Log (hs-CRP level) :: β": "0.04",
+            "Model 3 :: Log (hs-CRP level) :: VIF": "1.01"
+          },
+          {
+            "Model 3 :: Orosomucoid 1 :: Estimates": "−0.0070",
+            "Model 3 :: Orosomucoid 1 :: SE": "0.0030",
+            "Model 3 :: Orosomucoid 1 :: t value": "−2.28",
+            "Model 3 :: Orosomucoid 1 :: p value": "0.025∗",
+            "Model 3 :: Orosomucoid 1 :: β": "−0.20",
+            "Model 3 :: Orosomucoid 1 :: VIF": "1.09"
+          }
+        ],
+        "markdown": "| Model 1            | Estimates   | SE      | t value   | p value   | β      | VIF   |\n|:-------------------|:------------|:--------|:----------|:----------|:-------|:------|\n| BMI                | −0.0020     | 0.0026  | −0.78     | 0.44      | −0.074 | 1.29  |\n| HDL-C              | 0.0025      | 0.00067 | 3.71      | 0.0003∗∗  | 0.35   | 1.24  |\n| Orosomucoid 1      | −0.0070     | 0.0030  | −2.33     | 0.021∗    | −0.20  | 1.09  |\n| Model 2            | Estimates   | SE      | t value   | p value   | β      | VIF   |\n| BMI                | −0.00054    | 0.0027  | −0.20     | 0.84      | −0.020 | 1.45  |\n| HDL-C              | 0.0020      | 0.00072 | 2.84      | 0.0054∗∗  | 0.28   | 1.44  |\n| Log (TG level)     | −0.036      | 0.021   | −1.67     | 0.097     | −0.17  | 1.49  |\n| Orosomucoid 1      | −0.0074     | 0.0030  | −2.46     | 0.015∗    | −0.21  | 1.09  |\n| Model 3            | Estimates   | SE      | t value   | p value   | β      | VIF   |\n| BMI                | −0.0021     | 0.0026  | −0.81     | 0.42      | −0.078 | 1.30  |\n| HDL-C              | 0.0025      | 0.00067 | 3.71      | 0.0003∗∗  | 0.35   | 1.24  |\n| Log (hs-CRP level) | 0.0040      | 0.0086  | 0.47      | 0.64      | 0.04   | 1.01  |\n| Orosomucoid 1      | −0.0070     | 0.0030  | −2.28     | 0.025∗    | −0.20  | 1.09  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Data are presented as estimates, SE, t values, p values, β coefficients, and VIF. Model 1: Adjusted for BMI and HDL-C. Model 2: Adjusted for BMI, HDL-C, log (TG level). Model 3: Adjusted for BMI, HDL-C, log (hs-CRP level). ∗p < 0.05, ∗∗p < 0.01, ∗∗∗p < 0.001. Abbreviations: SE, standard error; VIF, variance inflation factor; BMI, body mass index; HDL-C, high-density lipoprotein cholesterol; hs-CRP, high-sensitivity C-reactive protein.",
+        "pages": [
+          8
+        ]
+      }
+    ]
+  }
+}

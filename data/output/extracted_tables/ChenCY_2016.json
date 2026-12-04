@@ -1,0 +1,833 @@
+{
+  "metadata": {
+    "paper_id": "ChenCY_2016",
+    "title": "Whole Genome DNA Methylation Analysis of Obstructive Sleep Apnea:IL1R2,NPR2,AR,SP140Methylation and Clinical Phenotype",
+    "authors": "Yung-Che Chen, Ting-Wen Chen, Mao-Chang Su, Chung-Jen Chen, Kuang-Den Chen, Chia-Wei Liou, Petrus Tang, Ting-Ya Wang, Jen-Chieh Chang, Chin-Chou Wang, Hsin-Ching Lin, Chien-Hung Chin, Kuo-Tung Huang, Meng-Chih Lin, Chang-Chun Hsiao",
+    "year": 2016,
+    "doi": "10.5665/sleep.5620",
+    "page_count": 13
+  },
+  "extraction": {
+    "paper_id": "ChenCY_2016",
+    "source_file": "ChenCY_2016.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1-Demographic, sleep, and biochemistry data for the participants in both the discovery and validation cohorts.",
+        "row_count": 21,
+        "column_count": 7,
+        "columns": [
+          "Characteristic",
+          "Discovery Cohort :: (n = 15)",
+          "Discovery Cohort :: (n = 6)",
+          "Discovery Cohort :: P value",
+          "Validation Cohort :: (n = 48)",
+          "Validation Cohort :: (n = 24)",
+          "Validation Cohort :: P value"
+        ],
+        "rows": [
+          {
+            "Characteristic": "Age, y",
+            "Discovery Cohort :: (n = 15)": "51.8 ± 8.9",
+            "Discovery Cohort :: (n = 6)": "51.0 ± 14.2",
+            "Discovery Cohort :: P value": "0.938",
+            "Validation Cohort :: (n = 48)": "48.8 ± 12.2",
+            "Validation Cohort :: (n = 24)": "47.8 ± 12.2",
+            "Validation Cohort :: P value": "0.679"
+          },
+          {
+            "Characteristic": "Male sex, n (%)",
+            "Discovery Cohort :: (n = 15)": "13 (86.7)",
+            "Discovery Cohort :: (n = 6)": "5 (83.3)",
+            "Discovery Cohort :: P value": "0.844",
+            "Validation Cohort :: (n = 48)": "40 (83.3)",
+            "Validation Cohort :: (n = 24)": "19 (79.2)",
+            "Validation Cohort :: P value": "0.665"
+          },
+          {
+            "Characteristic": "Duration of snoring, years",
+            "Discovery Cohort :: (n = 15)": "11.6 ± 7.6",
+            "Discovery Cohort :: (n = 6)": "NA",
+            "Discovery Cohort :: P value": "",
+            "Validation Cohort :: (n = 48)": "11.9 ± 7.9",
+            "Validation Cohort :: (n = 24)": "7.8 ± 5.4",
+            "Validation Cohort :: P value": "0.094"
+          },
+          {
+            "Characteristic": "BMI, kg/m²",
+            "Discovery Cohort :: (n = 15)": "26.7 ± 2.9",
+            "Discovery Cohort :: (n = 6)": "25.0 ± 1.0",
+            "Discovery Cohort :: P value": "0.119",
+            "Validation Cohort :: (n = 48)": "26.3 ± 3.7",
+            "Validation Cohort :: (n = 24)": "25.8 ± 3.1",
+            "Validation Cohort :: P value": "0.995"
+          },
+          {
+            "Characteristic": "AHI, events/h",
+            "Discovery Cohort :: (n = 15)": "49.9 ± 24.8",
+            "Discovery Cohort :: (n = 6)": "NA",
+            "Discovery Cohort :: P value": "",
+            "Validation Cohort :: (n = 48)": "53.8 ± 22.5",
+            "Validation Cohort :: (n = 24)": "2.8 ± 2.0",
+            "Validation Cohort :: P value": "< 0.001"
+          },
+          {
+            "Characteristic": "ODI, events/h",
+            "Discovery Cohort :: (n = 15)": "31.5 ± 25.6",
+            "Discovery Cohort :: (n = 6)": "3.2 ± 3.5",
+            "Discovery Cohort :: P value": "0.021",
+            "Validation Cohort :: (n = 48)": "40.9 ± 26.2",
+            "Validation Cohort :: (n = 24)": "2.3 ± 2.2",
+            "Validation Cohort :: P value": "< 0.001"
+          },
+          {
+            "Characteristic": "Mean SaO₂, %",
+            "Discovery Cohort :: (n = 15)": "95.8 ± 1.6",
+            "Discovery Cohort :: (n = 6)": "97.7 ± 0.5",
+            "Discovery Cohort :: P value": "0.024",
+            "Validation Cohort :: (n = 48)": "95.1 ± 1.9",
+            "Validation Cohort :: (n = 24)": "96.8 ± 1.2",
+            "Validation Cohort :: P value": "< 0.001"
+          },
+          {
+            "Characteristic": "Minimum SaO₂, %",
+            "Discovery Cohort :: (n = 15)": "79.5 ± 6.6",
+            "Discovery Cohort :: (n = 6)": "89.0 ± 4.4",
+            "Discovery Cohort :: P value": "0.044",
+            "Validation Cohort :: (n = 48)": "74.9 ± 10.4",
+            "Validation Cohort :: (n = 24)": "89.0 ± 5.3",
+            "Validation Cohort :: P value": "< 0.001"
+          },
+          {
+            "Characteristic": "Snoring index, counts/h",
+            "Discovery Cohort :: (n = 15)": "445.4 ± 218.2",
+            "Discovery Cohort :: (n = 6)": "NA",
+            "Discovery Cohort :: P value": "",
+            "Validation Cohort :: (n = 48)": "403.9 ± 219.4",
+            "Validation Cohort :: (n = 24)": "285.6 ± 258",
+            "Validation Cohort :: P value": "0.092"
+          },
+          {
+            "Characteristic": "ESS",
+            "Discovery Cohort :: (n = 15)": "9.4 ± 5.9",
+            "Discovery Cohort :: (n = 6)": "3.6 ± 5.7",
+            "Discovery Cohort :: P value": "0.036",
+            "Validation Cohort :: (n = 48)": "10.7 ± 6.0",
+            "Validation Cohort :: (n = 24)": "6.9 ± 6.2",
+            "Validation Cohort :: P value": "0.02"
+          },
+          {
+            "Characteristic": "EDS, n (%)",
+            "Discovery Cohort :: (n = 15)": "7 (46.6)",
+            "Discovery Cohort :: (n = 6)": "1 (16.6)",
+            "Discovery Cohort :: P value": "0.037",
+            "Validation Cohort :: (n = 48)": "26 (54.2)",
+            "Validation Cohort :: (n = 24)": "8 (33.3)",
+            "Validation Cohort :: P value": "0.095"
+          },
+          {
+            "Characteristic": "Current smoking, n (%)",
+            "Discovery Cohort :: (n = 15)": "6 (40)",
+            "Discovery Cohort :: (n = 6)": "2 (33.3)",
+            "Discovery Cohort :: P value": "0.417",
+            "Validation Cohort :: (n = 48)": "17 (35.4)",
+            "Validation Cohort :: (n = 24)": "5 (20.8)",
+            "Validation Cohort :: P value": "0.174"
+          },
+          {
+            "Characteristic": "Alcoholism, n (%)",
+            "Discovery Cohort :: (n = 15)": "3 (17.6)",
+            "Discovery Cohort :: (n = 6)": "0 (0)",
+            "Discovery Cohort :: P value": "0.193",
+            "Validation Cohort :: (n = 48)": "8 (16.7)",
+            "Validation Cohort :: (n = 24)": "1 (4.2)",
+            "Validation Cohort :: P value": "0.104"
+          },
+          {
+            "Characteristic": "Cholesterol, mg/dL",
+            "Discovery Cohort :: (n = 15)": "166.9 ± 64.3",
+            "Discovery Cohort :: (n = 6)": "212.2 ± 37.1",
+            "Discovery Cohort :: P value": "0.153",
+            "Validation Cohort :: (n = 48)": "184.7 ± 64.4",
+            "Validation Cohort :: (n = 24)": "178.2 ± 54.3",
+            "Validation Cohort :: P value": "0.735"
+          },
+          {
+            "Characteristic": "Triglycerides, mg/dL",
+            "Discovery Cohort :: (n = 15)": "219.6 ± 297.9",
+            "Discovery Cohort :: (n = 6)": "120.5 ± 44.3",
+            "Discovery Cohort :: P value": "0.364",
+            "Validation Cohort :: (n = 48)": "192.7 ± 184.4",
+            "Validation Cohort :: (n = 24)": "115.9 ± 48.0",
+            "Validation Cohort :: P value": "0.063"
+          },
+          {
+            "Characteristic": "Hypertension",
+            "Discovery Cohort :: (n = 15)": "8 (53.3)",
+            "Discovery Cohort :: (n = 6)": "1 (16.7)",
+            "Discovery Cohort :: P value": "0.125",
+            "Validation Cohort :: (n = 48)": "22 (45.8)",
+            "Validation Cohort :: (n = 24)": "4 (16.7)",
+            "Validation Cohort :: P value": "0.015"
+          },
+          {
+            "Characteristic": "Diabetes mellitus",
+            "Discovery Cohort :: (n = 15)": "1 (5.9)",
+            "Discovery Cohort :: (n = 6)": "0 (0)",
+            "Discovery Cohort :: P value": "0.458",
+            "Validation Cohort :: (n = 48)": "2 (4.2)",
+            "Validation Cohort :: (n = 24)": "0 (0)",
+            "Validation Cohort :: P value": "0.310"
+          },
+          {
+            "Characteristic": "Heart disease",
+            "Discovery Cohort :: (n = 15)": "2 (13.3)",
+            "Discovery Cohort :: (n = 6)": "0 (0)",
+            "Discovery Cohort :: P value": "0.347",
+            "Validation Cohort :: (n = 48)": "5 (10.4)",
+            "Validation Cohort :: (n = 24)": "1 (4.2)",
+            "Validation Cohort :: P value": "0.366"
+          },
+          {
+            "Characteristic": "Stroke",
+            "Discovery Cohort :: (n = 15)": "0 (0)",
+            "Discovery Cohort :: (n = 6)": "0 (0)",
+            "Discovery Cohort :: P value": "1.0",
+            "Validation Cohort :: (n = 48)": "0 (0)",
+            "Validation Cohort :: (n = 24)": "0 (0)",
+            "Validation Cohort :: P value": "1.0"
+          },
+          {
+            "Characteristic": "COPD/Asthma",
+            "Discovery Cohort :: (n = 15)": "2 (13.3)",
+            "Discovery Cohort :: (n = 6)": "1 (16.7)",
+            "Discovery Cohort :: P value": "0.778",
+            "Validation Cohort :: (n = 48)": "3 (12.5)",
+            "Validation Cohort :: (n = 24)": "6 (12.5)",
+            "Validation Cohort :: P value": "1.0"
+          },
+          {
+            "Characteristic": "CKD",
+            "Discovery Cohort :: (n = 15)": "2 (13.3)",
+            "Discovery Cohort :: (n = 6)": "1 (16.7)",
+            "Discovery Cohort :: P value": "0.778",
+            "Validation Cohort :: (n = 48)": "4 (8.3)",
+            "Validation Cohort :: (n = 24)": "4 (16.7)",
+            "Validation Cohort :: P value": "0.289"
+          }
+        ],
+        "markdown": "| Discovery Cohort :: (n = 15)   | Discovery Cohort :: (n = 6)   |   Discovery Cohort :: P value | Validation Cohort :: (n = 48)   | Validation Cohort :: (n = 24)   | Validation Cohort :: P value   |\n|:-------------------------------|:------------------------------|------------------------------:|:--------------------------------|:--------------------------------|:-------------------------------|\n| 51.8 ± 8.9                     | 51.0 ± 14.2                   |                         0.938 | 48.8 ± 12.2                     | 47.8 ± 12.2                     | 0.679                          |\n| 13 (86.7)                      | 5 (83.3)                      |                         0.844 | 40 (83.3)                       | 19 (79.2)                       | 0.665                          |\n| 11.6 ± 7.6                     | NA                            |                       nan     | 11.9 ± 7.9                      | 7.8 ± 5.4                       | 0.094                          |\n| 26.7 ± 2.9                     | 25.0 ± 1.0                    |                         0.119 | 26.3 ± 3.7                      | 25.8 ± 3.1                      | 0.995                          |\n| 49.9 ± 24.8                    | NA                            |                       nan     | 53.8 ± 22.5                     | 2.8 ± 2.0                       | < 0.001                        |\n| 31.5 ± 25.6                    | 3.2 ± 3.5                     |                         0.021 | 40.9 ± 26.2                     | 2.3 ± 2.2                       | < 0.001                        |\n| 95.8 ± 1.6                     | 97.7 ± 0.5                    |                         0.024 | 95.1 ± 1.9                      | 96.8 ± 1.2                      | < 0.001                        |\n| 79.5 ± 6.6                     | 89.0 ± 4.4                    |                         0.044 | 74.9 ± 10.4                     | 89.0 ± 5.3                      | < 0.001                        |\n| 445.4 ± 218.2                  | NA                            |                       nan     | 403.9 ± 219.4                   | 285.6 ± 258                     | 0.092                          |\n| 9.4 ± 5.9                      | 3.6 ± 5.7                     |                         0.036 | 10.7 ± 6.0                      | 6.9 ± 6.2                       | 0.02                           |\n| 7 (46.6)                       | 1 (16.6)                      |                         0.037 | 26 (54.2)                       | 8 (33.3)                        | 0.095                          |\n| 6 (40)                         | 2 (33.3)                      |                         0.417 | 17 (35.4)                       | 5 (20.8)                        | 0.174                          |\n| 3 (17.6)                       | 0 (0)                         |                         0.193 | 8 (16.7)                        | 1 (4.2)                         | 0.104                          |\n| 166.9 ± 64.3                   | 212.2 ± 37.1                  |                         0.153 | 184.7 ± 64.4                    | 178.2 ± 54.3                    | 0.735                          |\n| 219.6 ± 297.9                  | 120.5 ± 44.3                  |                         0.364 | 192.7 ± 184.4                   | 115.9 ± 48.0                    | 0.063                          |\n| 8 (53.3)                       | 1 (16.7)                      |                         0.125 | 22 (45.8)                       | 4 (16.7)                        | 0.015                          |\n| 1 (5.9)                        | 0 (0)                         |                         0.458 | 2 (4.2)                         | 0 (0)                           | 0.310                          |\n| 2 (13.3)                       | 0 (0)                         |                         0.347 | 5 (10.4)                        | 1 (4.2)                         | 0.366                          |\n| 0 (0)                          | 0 (0)                         |                         1     | 0 (0)                           | 0 (0)                           | 1.0                            |\n| 2 (13.3)                       | 1 (16.7)                      |                         0.778 | 3 (12.5)                        | 6 (12.5)                        | 1.0                            |\n| 2 (13.3)                       | 1 (16.7)                      |                         0.778 | 4 (8.3)                         | 4 (16.7)                        | 0.289                          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "body mass index; CKD, chronic kidney disease; COPD, chronic obstructive pulmonary disease; EDS, excessive Scale; ODI, oxygen desaturation index.",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2-Top 10 pathways enriched in the comparison between patients with OSA and healthy subjects without habitual snoring (comparison I).",
+        "row_count": 10,
+        "column_count": 5,
+        "columns": [
+          "Pathway Maps",
+          "Number in Data/Total",
+          "P value",
+          "q value",
+          "Differentially Methylated Loci Involved in the Pathway"
+        ],
+        "rows": [
+          {
+            "Pathway Maps": "Protein folding_membrane trafficking and signal transduction of G-α (i) heterotrimeric G-protein",
+            "Number in Data/Total": "6/19",
+            "P value": "5.193 E-06",
+            "q value": "2.970 E-03",
+            "Differentially Methylated Loci Involved in the Pathway": "RGS7, G-protein beta, RGS18, G-protein beta/gamma, RGS13, G-protein gamma"
+          },
+          {
+            "Pathway Maps": "Development_transcription regulation of granulocyte development",
+            "Number in Data/Total": "7/32",
+            "P value": "1.223 E-05",
+            "q value": "3.498 E-03",
+            "Differentially Methylated Loci Involved in the Pathway": "JAK1, JAK2, Myeloblastin, C/EBPepsilon, CD45, gp91-phox, PKC"
+          },
+          {
+            "Pathway Maps": "G-protein signaling_G-protein α-i signaling cascades",
+            "Number in Data/Total": "6/27",
+            "P value": "4.778 E-05",
+            "q value": "9.109 E-03",
+            "Differentially Methylated Loci Involved in the Pathway": "RGS7, RGS18, G-protein beta/gamma, c-Src, RGS14, PKA-cat (cAMP-dependent)"
+          },
+          {
+            "Pathway Maps": "Apoptosis and survival_HTR1A signaling",
+            "Number in Data/Total": "7/50",
+            "P value": "2.461 E-04",
+            "q value": "3.519 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "G-protein beta/gamma, JAK2, c-Src, PP2A regulatory, PKA-cat (cAMP-dependent), XIAP, AKT(PKB)"
+          },
+          {
+            "Pathway Maps": "Signal transduction_cAMP signaling",
+            "Number in Data/Total": "6/38",
+            "P value": "3.528 E-04",
+            "q value": "4.036 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "PKC-zeta, G-protein beta/gamma, PKA-cat (cAMP-dependent), G-protein alpha-s, PHK gamma, PKC"
+          },
+          {
+            "Pathway Maps": "Chemotaxis_leukocyte chemotaxis",
+            "Number in Data/Total": "8/75",
+            "P value": "5.997 E-04",
+            "q value": "5.011 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "PKC-zeta, Fibronectin, G-protein beta/gamma, MIG, ICAM2, CCL19, CCR7, IP10"
+          },
+          {
+            "Pathway Maps": "Apoptosis and survival_BAD phosphorylation",
+            "Number in Data/Total": "6/42",
+            "P value": "6.160 E-04",
+            "q value": "5.011 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "G-protein beta/gamma, p70 S6 kinase1, PKA-cat (cAMP-dependent), G-protein alpha-s, Beclin 1, AKT(PKB)"
+          },
+          {
+            "Pathway Maps": "Development_VEGF signaling and activation",
+            "Number in Data/Total": "6/43",
+            "P value": "7.009 E-04",
+            "q value": "5.011 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "ESR1 (nuclear), c-Src, Brca1, PKC, E-selectin, AKT(PKB)"
+          },
+          {
+            "Pathway Maps": "Development_G-CSF-induced myeloid differentiation",
+            "Number in Data/Total": "5/30",
+            "P value": "8.615 E-04",
+            "q value": "5.475 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "JAK1, ITGAM, JAK2, Myeloblastin, C/EBPepsilon"
+          },
+          {
+            "Pathway Maps": "Transport_α-2 adrenergic receptor regulation of ion channels",
+            "Number in Data/Total": "6/47",
+            "P value": "1.134 E-03",
+            "q value": "5.634 E-02",
+            "Differentially Methylated Loci Involved in the Pathway": "PKC-zeta, G-protein beta/gamma, PKA-cat (cAMP-dependent), G-protein alpha-s, PKC, AKT(PKB)"
+          }
+        ],
+        "markdown": "| Protein folding_membrane trafficking and signal                 | Column_2   | Column_3   | Column_4   | RGS7, G-protein beta, RGS18, G-protein beta/gamma,                                                                            |\n|:----------------------------------------------------------------|:-----------|:-----------|:-----------|:------------------------------------------------------------------------------------------------------------------------------|\n| transduction of G-α (i) heterotrimeric G-protein                | 6/19       | 5.193 E-06 | 2.970 E-03 | RGS13, G-protein gamma                                                                                                        |\n| Development_transcription regulation of granulocyte development | 7/32       | 1.223 E-05 | 3.498 E-03 | JAK1, JAK2, Myeloblastin, C/EBPepsilon, CD45, gp91-phox, PKC                                                                  |\n| G-protein signaling_G-protein α-i signaling cascades            | 6/27       | 4.778 E-05 | 9.109 E-03 | RGS7, RGS18, G-protein beta/gamma, c-Src, RGS14, PKA-cat (cAMP-dependent) G-protein beta/gamma, JAK2, c-Src, PP2A regulatory, |\n| Apoptosis and survival_HTR1A signaling                          | 7/50       | 2.461 E-04 | 3.519 E-02 | PKA-cat (cAMP-dependent), XIAP, AKT(PKB) PKC-zeta, G-protein beta/gamma, PKA-cat (cAMP-                                       |\n| Signal transduction_cAMP signaling                              | 6/38       | 3.528 E-04 | 4.036 E-02 | dependent), G-protein alpha-s, PHK gamma, PKC PKC-zeta, Fibronectin, G-protein beta/gamma, MIG,                               |\n| Chemotaxis_leukocyte chemotaxis                                 | 8/75       | 5.997 E-04 | 5.011 E-02 | ICAM2, CCL19, CCR7, IP10 G-protein beta/gamma, p70 S6 kinase1, PKA-cat (cAMP-                                                 |\n| Apoptosis and survival_BAD phosphorylation                      | 6/42       | 6.160 E-04 | 5.011 E-02 | dependent), G-protein alpha-s, Beclin 1, AKT(PKB)                                                                             |\n| Development_VEGF signaling and activation                       | 6/43       | 7.009 E-04 | 5.011 E-02 | ESR1 (nuclear), c-Src, Brca1, PKC, E-selectin, AKT(PKB)                                                                       |\n| Development_G-CSF-induced myeloid differentiation               | 5/30       | 8.615 E-04 | 5.475 E-02 | JAK1, ITGAM, JAK2, Myeloblastin, C/EBPepsilon                                                                                 |\n| Transport_α-2 adrenergic receptor regulation of ion channels    | 6/47       | 1.134 E-03 | 5.634 E-02 | PKC-zeta, G-protein beta/gamma, PKA-cat (cAMP-dependent), G-protein alpha-s, PKC, AKT(PKB)                                    |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "cAMP, cyclic adenosine monophosphate; G-CSF, granulocyte colony-stimulating factor; VEGF, vascular endothelial growth factor.",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 6,
+        "caption": "Table 3—Top differentially methylated loci in the comparison between patients with OSA and healthy subjects without habitual snoring (comparison I).",
+        "row_count": 61,
+        "column_count": 6,
+        "columns": [
+          "Column_1",
+          "Column ID",
+          "Gene Symbol",
+          "Chromosome P value",
+          "q value",
+          "Difference in β value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg04451770",
+            "Gene Symbol": "ENTPD1",
+            "Chromosome P value": "10 0.004848",
+            "q value": "0.158802",
+            "Difference in β value": "−0.2001"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg13053608",
+            "Gene Symbol": "LGP1",
+            "Chromosome P value": "17 0.000646",
+            "q value": "0.144578",
+            "Difference in β value": "−0.18032"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg12876594",
+            "Gene Symbol": "NPR2",
+            "Chromosome P value": "9 0.001939",
+            "q value": "0.145321",
+            "Difference in β value": "−0.17586"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg04230060",
+            "Gene Symbol": "SUSD1",
+            "Chromosome P value": "9 0.00307",
+            "q value": "0.154506",
+            "Difference in β value": "−0.17144"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg02656594",
+            "Gene Symbol": "IL21R",
+            "Chromosome P value": "16 0.000646",
+            "q value": "0.144578",
+            "Difference in β value": "−0.16261"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg00995520",
+            "Gene Symbol": "KCNA3",
+            "Chromosome P value": "1 0.004848",
+            "q value": "0.158802",
+            "Difference in β value": "−0.16004"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg10266490",
+            "Gene Symbol": "ACOT11",
+            "Chromosome P value": "1 0.000162",
+            "q value": "0.144578",
+            "Difference in β value": "−0.15253"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg26372517",
+            "Gene Symbol": "TFAP2E",
+            "Chromosome P value": "1 0.000323",
+            "q value": "0.144578",
+            "Difference in β value": "−0.15115"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg21237418",
+            "Gene Symbol": "RAB34",
+            "Chromosome P value": "17 0.001131",
+            "q value": "0.144578",
+            "Difference in β value": "−0.14756"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg24194775",
+            "Gene Symbol": "NPR2",
+            "Chromosome P value": "9 0.001131",
+            "q value": "0.144578",
+            "Difference in β value": "−0.14384"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg14380517",
+            "Gene Symbol": "BTG3",
+            "Chromosome P value": "21 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "−0.13952"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg20394284",
+            "Gene Symbol": "JAK2",
+            "Chromosome P value": "9 0.0011312",
+            "q value": "0.144578",
+            "Difference in β value": "−0.13575"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg18084554",
+            "Gene Symbol": "ARID3A",
+            "Chromosome P value": "19 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "−0.13375"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg08519905",
+            "Gene Symbol": "CD9",
+            "Chromosome P value": "12 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "−0.12969"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg04784315",
+            "Gene Symbol": "GPR21",
+            "Chromosome P value": "9 0.0003232",
+            "q value": "0.144578",
+            "Difference in β value": "−0.12815"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg08176694",
+            "Gene Symbol": "PITPNM2",
+            "Chromosome P value": "12 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "−0.12447"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg22825487",
+            "Gene Symbol": "VNN3",
+            "Chromosome P value": "6 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "−0.12201"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg13044277",
+            "Gene Symbol": "NRG4",
+            "Chromosome P value": "15 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "−0.12119"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg11618577",
+            "Gene Symbol": "KRTCAP3",
+            "Chromosome P value": "2 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "−0.12106"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg20831708",
+            "Gene Symbol": "SEC31L2",
+            "Chromosome P value": "10 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "−0.12053"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg24427660",
+            "Gene Symbol": "PNPLA2",
+            "Chromosome P value": "11 0.0003232",
+            "q value": "0.144578",
+            "Difference in β value": "−0.11979"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg19963522",
+            "Gene Symbol": "PIP3-E",
+            "Chromosome P value": "6 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "−0.11743"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg14913610",
+            "Gene Symbol": "KLRG1",
+            "Chromosome P value": "12 0.0006464",
+            "q value": "0.144578",
+            "Difference in β value": "−0.11353"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg15528736",
+            "Gene Symbol": "FCGRT",
+            "Chromosome P value": "19 0.0011312",
+            "q value": "0.144578",
+            "Difference in β value": "−0.11201"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg02849695",
+            "Gene Symbol": "CCDC19",
+            "Chromosome P value": "1 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "−0.11141"
+          },
+          {
+            "Column_1": "Hypomethylated",
+            "Column ID": "cg12091331",
+            "Gene Symbol": "PLAT",
+            "Chromosome P value": "8 0.0003232",
+            "q value": "0.144578",
+            "Difference in β value": "−0.1109"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg12044210",
+            "Gene Symbol": "APBA2",
+            "Chromosome P value": "15 0.004848",
+            "q value": "0.158802",
+            "Difference in β value": "0.147012"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg22442090",
+            "Gene Symbol": "GIMAP5",
+            "Chromosome P value": "7 0.00307",
+            "q value": "0.154506",
+            "Difference in β value": "0.147149"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg12940073",
+            "Gene Symbol": "ABCC12",
+            "Chromosome P value": "16 0.004848",
+            "q value": "0.158802",
+            "Difference in β value": "0.147251"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg10634424",
+            "Gene Symbol": "LUM",
+            "Chromosome P value": "12 0.000999",
+            "q value": "0.144578",
+            "Difference in β value": "0.148754"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg10977115",
+            "Gene Symbol": "CRTAM",
+            "Chromosome P value": "11 0.000999",
+            "q value": "0.144578",
+            "Difference in β value": "0.150091"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg26328611",
+            "Gene Symbol": "EDA2R",
+            "Chromosome P value": "X 0.00307",
+            "q value": "0.154506",
+            "Difference in β value": "0.15828"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg18236297",
+            "Gene Symbol": "CYSLTR2",
+            "Chromosome P value": "13 0.004848",
+            "q value": "0.158802",
+            "Difference in β value": "0.158346"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg14178991",
+            "Gene Symbol": "RCHY1",
+            "Chromosome P value": "4 0.00307",
+            "q value": "0.154506",
+            "Difference in β value": "0.159808"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg10517312",
+            "Gene Symbol": "RNF36",
+            "Chromosome P value": "15 0.000646",
+            "q value": "0.144578",
+            "Difference in β value": "0.160739"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg19740969",
+            "Gene Symbol": "CXCL9",
+            "Chromosome P value": "4 0.004848",
+            "q value": "0.158802",
+            "Difference in β value": "0.162961"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg06796611",
+            "Gene Symbol": "IL24",
+            "Chromosome P value": "1 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "0.145306"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg16729794",
+            "Gene Symbol": "MOBP",
+            "Chromosome P value": "3 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "0.142604"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg21171615",
+            "Gene Symbol": "PTPRC",
+            "Chromosome P value": "1 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "0.140839"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg17767931",
+            "Gene Symbol": "SLC25A26",
+            "Chromosome P value": "3 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.137482"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg18582689",
+            "Gene Symbol": "UNQ9356",
+            "Chromosome P value": "6 0.0003232",
+            "q value": "0.144578",
+            "Difference in β value": "0.136556"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg13676215",
+            "Gene Symbol": "AHR",
+            "Chromosome P value": "7 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.136405"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg10161121",
+            "Gene Symbol": "FASLG",
+            "Chromosome P value": "1 0.0001616",
+            "q value": "0.144578",
+            "Difference in β value": "0.135666"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg00134539",
+            "Gene Symbol": "UBASH3A",
+            "Chromosome P value": "21 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.135056"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg21105318",
+            "Gene Symbol": "ITGB6",
+            "Chromosome P value": "2 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.132861"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg19984039",
+            "Gene Symbol": "RGS13",
+            "Chromosome P value": "1 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.130671"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg12611860",
+            "Gene Symbol": "PIK3C2A",
+            "Chromosome P value": "11 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.125741"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg04394101",
+            "Gene Symbol": "CYBB",
+            "Chromosome P value": "X 0.0006464",
+            "q value": "0.144578",
+            "Difference in β value": "0.122155"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg05246522",
+            "Gene Symbol": "KSR1",
+            "Chromosome P value": "17 0.0003232",
+            "q value": "0.144578",
+            "Difference in β value": "0.121762"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg17503750",
+            "Gene Symbol": "KRTAP19-6",
+            "Chromosome P value": "21 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "0.119504"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg09432154",
+            "Gene Symbol": "GPR87",
+            "Chromosome P value": "3 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.119395"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg20430101",
+            "Gene Symbol": "RBM10",
+            "Chromosome P value": "X 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.116503"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg02519218",
+            "Gene Symbol": "CHFR",
+            "Chromosome P value": "12 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.116038"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg10094277",
+            "Gene Symbol": "KERA",
+            "Chromosome P value": "12 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.11572"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg07465609",
+            "Gene Symbol": "EGFL11",
+            "Chromosome P value": "6 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.11171"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg05564251",
+            "Gene Symbol": "SP140",
+            "Chromosome P value": "2 0.0019392",
+            "q value": "0.145321",
+            "Difference in β value": "0.111432"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg10569616",
+            "Gene Symbol": "POT1",
+            "Chromosome P value": "7 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.110098"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg17078393",
+            "Gene Symbol": "LCK",
+            "Chromosome P value": "1 0.0030705",
+            "q value": "0.154506",
+            "Difference in β value": "0.109777"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg18275124",
+            "Gene Symbol": "SIAE",
+            "Chromosome P value": "11 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.108323"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg09873510",
+            "Gene Symbol": "NLN",
+            "Chromosome P value": "5 0.0048481",
+            "q value": "0.158802",
+            "Difference in β value": "0.107151"
+          },
+          {
+            "Column_1": "Hypermethylated",
+            "Column ID": "cg06501084",
+            "Gene Symbol": "KCNH5",
+            "Chromosome P value": "14 0.0001616",
+            "q value": "0.144578",
+            "Difference in β value": "0.106958"
+          }
+        ],
+        "markdown": "| Column_1        | Column ID   | Gene Symbol   | Chromosome P value   |   q value | Difference in β value   |\n|:----------------|:------------|:--------------|:---------------------|----------:|:------------------------|\n| Hypomethylated  | cg04451770  | ENTPD1        | 10 0.004848          |  0.158802 | −0.2001                 |\n| nan             | cg13053608  | LGP1          | 17 0.000646          |  0.144578 | −0.18032                |\n| nan             | cg12876594  | NPR2          | 9 0.001939           |  0.145321 | −0.17586                |\n| nan             | cg04230060  | SUSD1         | 9 0.00307            |  0.154506 | −0.17144                |\n| nan             | cg02656594  | IL21R         | 16 0.000646          |  0.144578 | −0.16261                |\n| nan             | cg00995520  | KCNA3         | 1 0.004848           |  0.158802 | −0.16004                |\n| nan             | cg10266490  | ACOT11        | 1 0.000162           |  0.144578 | −0.15253                |\n| nan             | cg26372517  | TFAP2E        | 1 0.000323           |  0.144578 | −0.15115                |\n| nan             | cg21237418  | RAB34         | 17 0.001131          |  0.144578 | −0.14756                |\n| nan             | cg24194775  | NPR2          | 9 0.001131           |  0.144578 | −0.14384                |\n| nan             | cg14380517  | BTG3          | 21 0.0030705         |  0.154506 | −0.13952                |\n| nan             | cg20394284  | JAK2          | 9 0.0011312          |  0.144578 | −0.13575                |\n| nan             | cg18084554  | ARID3A        | 19 0.0048481         |  0.158802 | −0.13375                |\n| nan             | cg08519905  | CD9           | 12 0.0048481         |  0.158802 | −0.12969                |\n| nan             | cg04784315  | GPR21         | 9 0.0003232          |  0.144578 | −0.12815                |\n| nan             | cg08176694  | PITPNM2       | 12 0.0019392         |  0.145321 | −0.12447                |\n| nan             | cg22825487  | VNN3          | 6 0.0030705          |  0.154506 | −0.12201                |\n| nan             | cg13044277  | NRG4          | 15 0.0019392         |  0.145321 | −0.12119                |\n| nan             | cg11618577  | KRTCAP3       | 2 0.0048481          |  0.158802 | −0.12106                |\n| nan             | cg20831708  | SEC31L2       | 10 0.0048481         |  0.158802 | −0.12053                |\n| nan             | cg24427660  | PNPLA2        | 11 0.0003232         |  0.144578 | −0.11979                |\n| nan             | cg19963522  | PIP3-E        | 6 0.0048481          |  0.158802 | −0.11743                |\n| nan             | cg14913610  | KLRG1         | 12 0.0006464         |  0.144578 | −0.11353                |\n| nan             | cg15528736  | FCGRT         | 19 0.0011312         |  0.144578 | −0.11201                |\n| nan             | cg02849695  | CCDC19        | 1 0.0019392          |  0.145321 | −0.11141                |\n| nan             | cg12091331  | PLAT          | 8 0.0003232          |  0.144578 | −0.1109                 |\n| Hypermethylated | cg12044210  | APBA2         | 15 0.004848          |  0.158802 | 0.147012                |\n| nan             | cg22442090  | GIMAP5        | 7 0.00307            |  0.154506 | 0.147149                |\n| nan             | cg12940073  | ABCC12        | 16 0.004848          |  0.158802 | 0.147251                |\n| nan             | cg10634424  | LUM           | 12 0.000999          |  0.144578 | 0.148754                |\n| nan             | cg10977115  | CRTAM         | 11 0.000999          |  0.144578 | 0.150091                |\n| nan             | cg26328611  | EDA2R         | X 0.00307            |  0.154506 | 0.15828                 |\n| nan             | cg18236297  | CYSLTR2       | 13 0.004848          |  0.158802 | 0.158346                |\n| nan             | cg14178991  | RCHY1         | 4 0.00307            |  0.154506 | 0.159808                |\n| nan             | cg10517312  | RNF36         | 15 0.000646          |  0.144578 | 0.160739                |\n| nan             | cg19740969  | CXCL9         | 4 0.004848           |  0.158802 | 0.162961                |\n| nan             | cg06796611  | IL24          | 1 0.0019392          |  0.145321 | 0.145306                |\n| nan             | cg16729794  | MOBP          | 3 0.0019392          |  0.145321 | 0.142604                |\n| nan             | cg21171615  | PTPRC         | 1 0.0019392          |  0.145321 | 0.140839                |\n| nan             | cg17767931  | SLC25A26      | 3 0.0030705          |  0.154506 | 0.137482                |\n| nan             | cg18582689  | UNQ9356       | 6 0.0003232          |  0.144578 | 0.136556                |\n| nan             | cg13676215  | AHR           | 7 0.0048481          |  0.158802 | 0.136405                |\n| nan             | cg10161121  | FASLG         | 1 0.0001616          |  0.144578 | 0.135666                |\n| nan             | cg00134539  | UBASH3A       | 21 0.0048481         |  0.158802 | 0.135056                |\n| nan             | cg21105318  | ITGB6         | 2 0.0030705          |  0.154506 | 0.132861                |\n| nan             | cg19984039  | RGS13         | 1 0.0030705          |  0.154506 | 0.130671                |\n| nan             | cg12611860  | PIK3C2A       | 11 0.0048481         |  0.158802 | 0.125741                |\n| nan             | cg04394101  | CYBB          | X 0.0006464          |  0.144578 | 0.122155                |\n| nan             | cg05246522  | KSR1          | 17 0.0003232         |  0.144578 | 0.121762                |\n| nan             | cg17503750  | KRTAP19-6     | 21 0.0019392         |  0.145321 | 0.119504                |\n| nan             | cg09432154  | GPR87         | 3 0.0030705          |  0.154506 | 0.119395                |\n| nan             | cg20430101  | RBM10         | X 0.0030705          |  0.154506 | 0.116503                |\n| nan             | cg02519218  | CHFR          | 12 0.0048481         |  0.158802 | 0.116038                |\n| nan             | cg10094277  | KERA          | 12 0.0048481         |  0.158802 | 0.11572                 |\n| nan             | cg07465609  | EGFL11        | 6 0.0048481          |  0.158802 | 0.11171                 |\n| nan             | cg05564251  | SP140         | 2 0.0019392          |  0.145321 | 0.111432                |\n| nan             | cg10569616  | POT1          | 7 0.0030705          |  0.154506 | 0.110098                |\n| nan             | cg17078393  | LCK           | 1 0.0030705          |  0.154506 | 0.109777                |\n| nan             | cg18275124  | SIAE          | 11 0.0048481         |  0.158802 | 0.108323                |\n| nan             | cg09873510  | NLN           | 5 0.0048481          |  0.158802 | 0.107151                |\n| nan             | cg06501084  | KCNH5         | 14 0.0001616         |  0.144578 | 0.106958                |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          6
+        ]
+      }
+    ]
+  }
+}

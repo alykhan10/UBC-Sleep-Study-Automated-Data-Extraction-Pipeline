@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "paper_id": "Cao_2021",
+    "title": "Screening and identification of potential biomarkers for obstructive sleep apnea via microarray analysis",
+    "authors": "Yuanyuan Cao, Xintian Cai, Qing Zhu, Nanfang Li",
+    "year": 2021,
+    "doi": "10.1097/MD.0000000000024435",
+    "page_count": 10
+  },
+  "extraction": {
+    "paper_id": "Cao_2021",
+    "source_file": "Cao_2021.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 6,
+        "caption": "Table 1 Top 10 genes by nine ranked methods respectively in cytoHubba.",
+        "row_count": 10,
+        "column_count": 10,
+        "columns": [
+          "Column_1",
+          "Rank methods in cytoHubba :: MCC",
+          "Rank methods in cytoHubba :: Betweens",
+          "Rank methods in cytoHubba :: Degree",
+          "Rank methods in cytoHubba :: Stress",
+          "Rank methods in cytoHubba :: Eccentricity",
+          "Rank methods in cytoHubba :: Bottleneck",
+          "Rank methods in cytoHubba :: Radiality",
+          "Rank methods in cytoHubba :: Closeness",
+          "Rank methods in cytoHubba :: EPC"
+        ],
+        "rows": [
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "SST",
+            "Rank methods in cytoHubba :: Betweens": "SST",
+            "Rank methods in cytoHubba :: Degree": "SST",
+            "Rank methods in cytoHubba :: Stress": "SST",
+            "Rank methods in cytoHubba :: Eccentricity": "PRL",
+            "Rank methods in cytoHubba :: Bottleneck": "SST",
+            "Rank methods in cytoHubba :: Radiality": "SST",
+            "Rank methods in cytoHubba :: Closeness": "SST",
+            "Rank methods in cytoHubba :: EPC": "SST"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "PRL",
+            "Rank methods in cytoHubba :: Betweens": "EYA1",
+            "Rank methods in cytoHubba :: Degree": "PRL",
+            "Rank methods in cytoHubba :: Stress": "EYA1",
+            "Rank methods in cytoHubba :: Eccentricity": "GDNF",
+            "Rank methods in cytoHubba :: Bottleneck": "GDNF",
+            "Rank methods in cytoHubba :: Radiality": "PRL",
+            "Rank methods in cytoHubba :: Closeness": "PRL",
+            "Rank methods in cytoHubba :: EPC": "PRL"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "KRTAP20-3",
+            "Rank methods in cytoHubba :: Betweens": "GDNF",
+            "Rank methods in cytoHubba :: Degree": "SLC2A2",
+            "Rank methods in cytoHubba :: Stress": "GDNF",
+            "Rank methods in cytoHubba :: Eccentricity": "SST",
+            "Rank methods in cytoHubba :: Bottleneck": "PRL",
+            "Rank methods in cytoHubba :: Radiality": "GDNF",
+            "Rank methods in cytoHubba :: Closeness": "GDNF",
+            "Rank methods in cytoHubba :: EPC": "VIP"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "KRTAP19-7",
+            "Rank methods in cytoHubba :: Betweens": "PRL",
+            "Rank methods in cytoHubba :: Degree": "GDNF",
+            "Rank methods in cytoHubba :: Stress": "PRL",
+            "Rank methods in cytoHubba :: Eccentricity": "SLC2A2",
+            "Rank methods in cytoHubba :: Bottleneck": "RAD21L1",
+            "Rank methods in cytoHubba :: Radiality": "VIP",
+            "Rank methods in cytoHubba :: Closeness": "VIP",
+            "Rank methods in cytoHubba :: EPC": "BRS3"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "KRTAP19-6",
+            "Rank methods in cytoHubba :: Betweens": "SLC2A2",
+            "Rank methods in cytoHubba :: Degree": "EYA1",
+            "Rank methods in cytoHubba :: Stress": "SLC2A2",
+            "Rank methods in cytoHubba :: Eccentricity": "EYA1",
+            "Rank methods in cytoHubba :: Bottleneck": "SMC1B",
+            "Rank methods in cytoHubba :: Radiality": "SLC2A2",
+            "Rank methods in cytoHubba :: Closeness": "SLC2A2",
+            "Rank methods in cytoHubba :: EPC": "SLC2A2"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "KRTAP3-2",
+            "Rank methods in cytoHubba :: Betweens": "VIP",
+            "Rank methods in cytoHubba :: Degree": "CHRM2",
+            "Rank methods in cytoHubba :: Stress": "VIP",
+            "Rank methods in cytoHubba :: Eccentricity": "GFRAL",
+            "Rank methods in cytoHubba :: Bottleneck": "EYA1",
+            "Rank methods in cytoHubba :: Radiality": "HOXA11",
+            "Rank methods in cytoHubba :: Closeness": "BRS3",
+            "Rank methods in cytoHubba :: EPC": "AVPR1B"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "HRG",
+            "Rank methods in cytoHubba :: Betweens": "CHRM2",
+            "Rank methods in cytoHubba :: Degree": "BRS3",
+            "Rank methods in cytoHubba :: Stress": "TAAR9",
+            "Rank methods in cytoHubba :: Eccentricity": "NPVF",
+            "Rank methods in cytoHubba :: Bottleneck": "HOXA11",
+            "Rank methods in cytoHubba :: Radiality": "EYA1",
+            "Rank methods in cytoHubba :: Closeness": "EYA1",
+            "Rank methods in cytoHubba :: EPC": "GDNF"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "SLC2A2",
+            "Rank methods in cytoHubba :: Betweens": "MYF5",
+            "Rank methods in cytoHubba :: Degree": "VIP",
+            "Rank methods in cytoHubba :: Stress": "MYF5",
+            "Rank methods in cytoHubba :: Eccentricity": "UCN3",
+            "Rank methods in cytoHubba :: Bottleneck": "TRIML1",
+            "Rank methods in cytoHubba :: Radiality": "BRS3",
+            "Rank methods in cytoHubba :: Closeness": "CHRM2",
+            "Rank methods in cytoHubba :: EPC": "CHRM2"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "GDNF",
+            "Rank methods in cytoHubba :: Betweens": "SPAG6",
+            "Rank methods in cytoHubba :: Degree": "TEX11",
+            "Rank methods in cytoHubba :: Stress": "SPAG6",
+            "Rank methods in cytoHubba :: Eccentricity": "HOXA11",
+            "Rank methods in cytoHubba :: Bottleneck": "ASB5",
+            "Rank methods in cytoHubba :: Radiality": "UCN3",
+            "Rank methods in cytoHubba :: Closeness": "HOXA11",
+            "Rank methods in cytoHubba :: EPC": "UCN3"
+          },
+          {
+            "Column_1": "",
+            "Rank methods in cytoHubba :: MCC": "EYA1",
+            "Rank methods in cytoHubba :: Betweens": "TAAR9",
+            "Rank methods in cytoHubba :: Degree": "PROZ",
+            "Rank methods in cytoHubba :: Stress": "HOXA11",
+            "Rank methods in cytoHubba :: Eccentricity": "DCX",
+            "Rank methods in cytoHubba :: Bottleneck": "SLC2A2",
+            "Rank methods in cytoHubba :: Radiality": "CHRM2",
+            "Rank methods in cytoHubba :: Closeness": "UCN3",
+            "Rank methods in cytoHubba :: EPC": "HRH4"
+          }
+        ],
+        "markdown": "| Column_1    | Rank methods in cytoHubba :: MCC   | Rank methods in cytoHubba :: Betweens   | Rank methods in cytoHubba :: Degree   | Rank methods in cytoHubba :: Stress   | Rank methods in cytoHubba :: Eccentricity   | Rank methods in cytoHubba :: Bottleneck   | Rank methods in cytoHubba :: Radiality   | Rank methods in cytoHubba :: Closeness   | Rank methods in cytoHubba :: EPC   |\n|:------------|:-----------------------------------|:----------------------------------------|:--------------------------------------|:--------------------------------------|:--------------------------------------------|:------------------------------------------|:-----------------------------------------|:-----------------------------------------|:-----------------------------------|\n| TOP 10 gene | SST PRL                            | SST EYA1                                | SST PRL                               | SST EYA1                              | PRL GDNF                                    | SST GDNF                                  | SST PRL                                  | SST PRL                                  | SST PRL                            |\n| nan         | KRTAP20-3                          | GDNF                                    | SLC2A2                                | GDNF                                  | SST                                         | PRL                                       | GDNF                                     | GDNF                                     | VIP                                |\n| nan         | KRTAP19-7                          | PRL                                     | GDNF                                  | PRL                                   | SLC2A2                                      | RAD21L1                                   | VIP                                      | VIP                                      | BRS3                               |\n| nan         | KRTAP19-6                          | SLC2A2                                  | EYA1                                  | SLC2A2                                | EYA1                                        | SMC1B                                     | SLC2A2                                   | SLC2A2                                   | SLC2A2                             |\n| nan         | KRTAP3-2 HRG SLC2A2 GDNF EYA1      | VIP CHRM2 MYF5 SPAG6 TAAR9              | CHRM2 BRS3 VIP TEX11 PROZ             | VIP TAAR9 MYF5 SPAG6 HOXA11           | GFRAL NPVF UCN3 HOXA11 DCX                  | EYA1 HOXA11 TRIML1 ASB5 SLC2A2            | HOXA11 EYA1 BRS3 UCN3 CHRM2              | BRS3 EYA1 CHRM2 HOXA11 UCN3              | AVPR1B GDNF CHRM2 UCN3 HRH4        |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "MCC, Between, Degree, Stress, Eccentricity, Bottleneck, Radiality, Closeness and EPC are different algorithm names.",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 7,
+        "caption": "Table 2 Functional roles of 4 hub genes.",
+        "row_count": 4,
+        "column_count": 3,
+        "columns": [
+          "Gene symbol",
+          "Full name",
+          "Function"
+        ],
+        "rows": [
+          {
+            "Gene symbol": "GDNF",
+            "Full name": "Glial cell derived neurotrophic factor",
+            "Function": "Neurotrophic factor that enhances survival and morphological differentiation of dopaminergic neurons and increases their high-affinity dopamine uptake"
+          },
+          {
+            "Gene symbol": "SLC2A2",
+            "Full name": "Solute carrier family 2 member 2",
+            "Function": "Facilitative glucose transporter"
+          },
+          {
+            "Gene symbol": "PRL",
+            "Full name": "Prolactin",
+            "Function": "Prolactin acts primarily on the mammary gland by promoting lactation"
+          },
+          {
+            "Gene symbol": "SST",
+            "Full name": "Somatostatin",
+            "Function": "Somatostatin inhibits the release of somatotropin"
+          }
+        ],
+        "markdown": "| Gene symbol         | Full name                                  | Function                                                                                                                                               |\n|:--------------------|:-------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------|\n| GDNF                | Glial cell derived neurotrophic factor     | Neurotrophic factor that enhances survival and morphological differentiation of dopaminergic neurons and increases their high-affinity dopamine uptake |\n| SLC2A2              | Solute carrier family 2 member 2           | Facilitative glucose transporter                                                                                                                       |\n| PRL                 | Prolactin                                  | Prolactin acts primarily on the mammary gland by promoting lactation                                                                                   |\n| SST                 | Somatostatin                               | Somatostatin inhibits the release of somatotropin                                                                                                      |\n| GDNF, glial         | cell-derived neurotrophic factor,          | belongs to the afferent neurons in the carotid body, which may be important in                                                                         |\n| transforming        | growth factor family, which is crucial     | for motor development of hypoxic responses. Finally, knockout of GDNF                                                                                  |\n| neurons,            | dopaminergic and peripheral neurons.[20]   | A large gene results in abnormal central respiratory output, and severe                                                                                |\n| candidate gene      | study for OSA[8] supported a potential     | pathogenic mutations in GDNF are associated with the central congenital                                                                                |\n| role for            | polymorphisms in GDNF gene in European     | Americans. hypoventilation syndrome. Likewise, as shown in our present                                                                                 |\n| The associations    | of GDNF with OSA still                     | remained after study, the GDNF expression was decreased in OSA samples, and                                                                            |\n| adjustment for      | BMI, implying that these                   | genetic variants had the highest AUC for predicting OSA. Notably, Larkin et al                                                                         |\n| influence OSA       | susceptibility through obesity-independent | path- results were not successfully replicated in a large Icelandic OSA                                                                                |\n| ways. Larkin et     | al[8] argued that GDNF variants are        | related to the cohort,[21] probably because they had different study population                                                                        |\n| pathogenesis of     | OSA via ventilatory control                | abnormalities for the or environmental factors. So the association between GDNF and                                                                    |\n| following reasons.  | First, ventilatory control                 | abnormalities may OSA remains controversial and warrants further research.                                                                             |\n| predispose to       | OSA by worsening ventilatory               | instability, impair- SLC2A2 (solute carrier family 2 subfamily A member 2)                                                                             |\n| ing the arousal     | response to airway obstruction, or         | contributing to encodes the facilitative glucose transporter isoform GLUT2,                                                                            |\n| imbalanced          | activation of upper airway muscles         | compared with which is expressed in liver, kidney, intestine, pancreatic islet beta                                                                    |\n| chest wall muscles. | Additionally, GDNF plays a                 | critical role in the cells and the central nervous system.[22] GLUT2 facilitates the                                                                   |\n| development         | of neural pathways (e.g., noradrenergic    | neurons passive transport of glucose across plasma membranes, which is                                                                                 |\n| development         | and differentiation) vital for normal      | respiration. important for the basis of an integrated inter-organ communica-                                                                           |\n| Moreover,           | GDNF seems to play a trophic role          | for sensory tion system to control glucose homeostasis, including the control                                                                          |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 8,
+        "caption": "Table 3 ROC curve analysis of hub gene expression for OSA.",
+        "row_count": 4,
+        "column_count": 6,
+        "columns": [
+          "Gene",
+          "Cut-off value",
+          "Specificity,%",
+          "Sensitivity,%",
+          "AUC",
+          "AUC 95%CI"
+        ],
+        "rows": [
+          {
+            "Gene": "GDNF",
+            "Cut-off value": "5.573",
+            "Specificity,%": "100.0",
+            "Sensitivity,%": "100.0",
+            "AUC": "1.00",
+            "AUC 95%CI": "1.000–1.000"
+          },
+          {
+            "Gene": "SLC2A2",
+            "Cut-off value": "4.402",
+            "Specificity,%": "93.8",
+            "Sensitivity,%": "90.0",
+            "AUC": "0.9594",
+            "AUC 95%CI": "0.9019–1.000"
+          },
+          {
+            "Gene": "PRL",
+            "Cut-off value": "5.216",
+            "Specificity,%": "93.8",
+            "Sensitivity,%": "95.0",
+            "AUC": "0.9688",
+            "AUC 95%CI": "0.9189–1.000"
+          },
+          {
+            "Gene": "SST",
+            "Cut-off value": "6.176",
+            "Specificity,%": "75.0",
+            "Sensitivity,%": "85.0",
+            "AUC": "0.8438",
+            "AUC 95%CI": "0.7152–0.9723"
+          }
+        ],
+        "markdown": "| Gene   |   Cut-off value |   Specificity,% |   Sensitivity,% |    AUC | AUC 95%CI     |\n|:-------|----------------:|----------------:|----------------:|-------:|:--------------|\n| GDNF   |           5.573 |           100   |             100 | 1      | 1.000–1.000   |\n| SLC2A2 |           4.402 |            93.8 |              90 | 0.9594 | 0.9019–1.000  |\n| PRL    |           5.216 |            93.8 |              95 | 0.9688 | 0.9189–1.000  |\n| SST    |           6.176 |            75   |              85 | 0.8438 | 0.7152–0.9723 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "OSA = obstructive sleep apnea, ROC = receiver operating characteristic, AUC = area under curve, CI = confidence interval, GDNF = glial cell derived neurotrophic factor, SLC2A2 = solute carrier family 2 member 2, PRL = prolactin, SST = somatostatin.",
+        "pages": [
+          8
+        ]
+      }
+    ]
+  }
+}

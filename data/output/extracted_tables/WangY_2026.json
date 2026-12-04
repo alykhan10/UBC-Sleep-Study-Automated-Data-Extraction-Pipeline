@@ -1,0 +1,657 @@
+{
+  "metadata": {
+    "paper_id": "WangY_2026",
+    "title": "Association of accelerated biological aging with obstructive sleep apnea symptoms and identification of a candidate biomarker gene signature",
+    "authors": "Yixuan Wang, Yuhan Wang, Qingfeng Zhang, Jiali Xiong, Beini Zhou, Mengcan Wang, Shujuan Wu, Ke Hu",
+    "year": 2026,
+    "doi": "10.1186/s13148-026-02108-x",
+    "page_count": 17
+  },
+  "extraction": {
+    "paper_id": "WangY_2026",
+    "source_file": "WangY_2026.pdf",
+    "table_count": 3,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 6,
+        "caption": "Table 1 Baseline characteristics of participants by symptom-based OSA risk status",
+        "row_count": 45,
+        "column_count": 5,
+        "columns": [
+          "Variable",
+          "Total",
+          "Low-risk group",
+          "High-risk group",
+          "P - value"
+        ],
+        "rows": [
+          {
+            "Variable": "N %",
+            "Total": "NA",
+            "Low-risk group": "47.66(41.06,54.26)",
+            "High-risk group": "52.34(42.42,62.25)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Age, years",
+            "Total": "54.81(0.34)",
+            "Low-risk group": "54.25(0.47)",
+            "High-risk group": "55.31(0.32)",
+            "P - value": "0.03"
+          },
+          {
+            "Variable": "BMI, kg/m2",
+            "Total": "29.17(0.21)",
+            "Low-risk group": "27.05(0.22)",
+            "High-risk group": "31.10(0.33)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "KDM-Age",
+            "Total": "56.58(0.56)",
+            "Low-risk group": "53.52(0.76)",
+            "High-risk group": "59.36(0.56)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "PhenoAge",
+            "Total": "57.26(0.44)",
+            "Low-risk group": "55.50(0.52)",
+            "High-risk group": "58.87(0.43)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "KDM-Age advance",
+            "Total": "1.77(0.31)",
+            "Low-risk group": "− 0.73(0.40)",
+            "High-risk group": "4.05(0.37)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "Phenoage advance",
+            "Total": "2.45(0.20)",
+            "Low-risk group": "1.24(0.21)",
+            "High-risk group": "3.56(0.27)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "KDM-Age acceleration",
+            "Total": "− 1.85(0.33)",
+            "Low-risk group": "− 4.40(0.42)",
+            "High-risk group": "0.46(0.38)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "Phenoage acceleration",
+            "Total": "− 0.55(0.20)",
+            "Low-risk group": "− 1.74(0.21)",
+            "High-risk group": "0.53(0.27)",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "BMI group, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "Normal/underweight",
+            "Total": "26.46(21.30,31.62)",
+            "Low-risk group": "36.04(31.54,40.54)",
+            "High-risk group": "17.74(13.85,21.62)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Overweight",
+            "Total": "37.07(31.53,42.60)",
+            "Low-risk group": "41.07(37.27,44.87)",
+            "High-risk group": "33.42(29.61,37.22)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Obesity",
+            "Total": "36.47(29.59,43.35)",
+            "Low-risk group": "22.89(19.69,26.09)",
+            "High-risk group": "48.85(42.88,54.81)",
+            "P - value": ""
+          },
+          {
+            "Variable": "PIR ratio, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.86"
+          },
+          {
+            "Variable": "< 1",
+            "Total": "9.24(7.39,11.08)",
+            "Low-risk group": "9.27(6.99,11.55)",
+            "High-risk group": "9.20(6.48,11.93)",
+            "P - value": ""
+          },
+          {
+            "Variable": "1- < 3",
+            "Total": "31.27(23.87,38.68)",
+            "Low-risk group": "30.59(23.67,37.52)",
+            "High-risk group": "31.90(25.74,38.06)",
+            "P - value": ""
+          },
+          {
+            "Variable": "> = 3",
+            "Total": "59.49(47.75,71.22)",
+            "Low-risk group": "60.14(52.10,68.17)",
+            "High-risk group": "58.90(51.50,66.31)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Gender, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.02"
+          },
+          {
+            "Variable": "Female",
+            "Total": "51.02(43.46,58.57)",
+            "Low-risk group": "54.27(51.18,57.37)",
+            "High-risk group": "48.06(44.69,51.42)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Male",
+            "Total": "48.98(41.00,56.96)",
+            "Low-risk group": "45.73(42.63,48.82)",
+            "High-risk group": "51.94(48.58,55.31)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Race, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.21"
+          },
+          {
+            "Variable": "Mexican american",
+            "Total": "5.73(3.68, 7.78)",
+            "Low-risk group": "6.42(4.07,8.77)",
+            "High-risk group": "5.10(2.79,7.42)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Non-hispanic black",
+            "Total": "8.78(6.06,11.50)",
+            "Low-risk group": "8.28(5.21,11.35)",
+            "High-risk group": "9.24(4.98,13.50)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Non-hispanic white",
+            "Total": "76.98(60.66,93.30)",
+            "Low-risk group": "75.71(69.82,81.60)",
+            "High-risk group": "78.15(71.02,85.27)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Other hispanic",
+            "Total": "3.63(1.95, 5.30)",
+            "Low-risk group": "3.79(1.89,5.68)",
+            "High-risk group": "3.48(1.70,5.27)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Other race—including multi-racial",
+            "Total": "4.87(2.85, 6.90)",
+            "Low-risk group": "5.80(2.85,8.76)",
+            "High-risk group": "4.03(2.37,5.69)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Smoking status, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.97"
+          },
+          {
+            "Variable": "No",
+            "Total": "49.83(41.91,57.76)",
+            "Low-risk group": "49.75(43.48,56.02)",
+            "High-risk group": "49.91(45.92,53.89)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Yes",
+            "Total": "50.17(41.37,58.97)",
+            "Low-risk group": "50.25(43.98,56.52)",
+            "High-risk group": "50.09(46.11,54.08)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Alcohol user, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.65"
+          },
+          {
+            "Variable": "No",
+            "Total": "25.03(19.95,30.11)",
+            "Low-risk group": "24.41(19.48,29.34)",
+            "High-risk group": "25.59(22.45,28.73)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Yes",
+            "Total": "74.97(63.49,86.45)",
+            "Low-risk group": "75.59(70.66,80.52)",
+            "High-risk group": "74.41(71.27,77.55)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Hypertension, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "No",
+            "Total": "60.96(52.20,69.73)",
+            "Low-risk group": "82.92(79.86,85.99)",
+            "High-risk group": "40.97(37.60,44.34)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Yes",
+            "Total": "39.04(31.51,46.56)",
+            "Low-risk group": "17.08(14.01,20.14)",
+            "High-risk group": "59.03(55.66,62.40)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Diabetes mellitus, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "< 0.001"
+          },
+          {
+            "Variable": "No",
+            "Total": "87.49(73.93,101.05)",
+            "Low-risk group": "91.58(89.31,93.85)",
+            "High-risk group": "83.76(80.21,87.32)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Borderline",
+            "Total": "1.97(1.31, 2.64)",
+            "Low-risk group": "1.72(0.82,2.63)",
+            "High-risk group": "2.20(1.34,3.06)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Yes",
+            "Total": "10.54(7.78, 13.29)",
+            "Low-risk group": "6.69(4.82, 8.56)",
+            "High-risk group": "14.04(10.65,17.42)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Hyperlipidemia, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.07"
+          },
+          {
+            "Variable": "No",
+            "Total": "17.67(15.59,19.76)",
+            "Low-risk group": "20.38(16.62,24.14)",
+            "High-risk group": "15.21(12.90,17.51)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Yes",
+            "Total": "82.33(69.01,95.64)",
+            "Low-risk group": "79.62(75.86,83.38)",
+            "High-risk group": "84.79(82.49,87.10)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Education level, n%",
+            "Total": "",
+            "Low-risk group": "",
+            "High-risk group": "",
+            "P - value": "0.004"
+          },
+          {
+            "Variable": "College graduate",
+            "Total": "28.78(22.86,34.70)",
+            "Low-risk group": "33.94(29.07,38.82)",
+            "High-risk group": "24.07(18.56,29.58)",
+            "P - value": ""
+          },
+          {
+            "Variable": "Less than college",
+            "Total": "71.22(59.10,83.35)",
+            "Low-risk group": "66.06(61.18,70.93)",
+            "High-risk group": "75.93(70.42,81.44)",
+            "P - value": ""
+          }
+        ],
+        "markdown": "| Variable                          | Total               | Low-risk group     | High-risk group    | P - value   |\n|:----------------------------------|:--------------------|:-------------------|:-------------------|:------------|\n| N %                               | NA                  | 47.66(41.06,54.26) | 52.34(42.42,62.25) |             |\n| Age, years                        | 54.81(0.34)         | 54.25(0.47)        | 55.31(0.32)        | 0.03        |\n| BMI, kg/m2                        | 29.17(0.21)         | 27.05(0.22)        | 31.10(0.33)        | < 0.001     |\n| KDM-Age                           | 56.58(0.56)         | 53.52(0.76)        | 59.36(0.56)        | < 0.001     |\n| PhenoAge                          | 57.26(0.44)         | 55.50(0.52)        | 58.87(0.43)        | < 0.001     |\n| KDM-Age advance                   | 1.77(0.31)          | − 0.73(0.40)       | 4.05(0.37)         | < 0.001     |\n| Phenoage advance                  | 2.45(0.20)          | 1.24(0.21)         | 3.56(0.27)         | < 0.001     |\n| KDM-Age acceleration              | − 1.85(0.33)        | − 4.40(0.42)       | 0.46(0.38)         | < 0.001     |\n| Phenoage acceleration             | − 0.55(0.20)        | − 1.74(0.21)       | 0.53(0.27)         | < 0.001     |\n| BMI group, n%                     |                     |                    |                    | < 0.001     |\n| Normal/underweight                | 26.46(21.30,31.62)  | 36.04(31.54,40.54) | 17.74(13.85,21.62) |             |\n| Overweight                        | 37.07(31.53,42.60)  | 41.07(37.27,44.87) | 33.42(29.61,37.22) |             |\n| Obesity                           | 36.47(29.59,43.35)  | 22.89(19.69,26.09) | 48.85(42.88,54.81) |             |\n| PIR ratio, n%                     |                     |                    |                    | 0.86        |\n| < 1                               | 9.24(7.39,11.08)    | 9.27(6.99,11.55)   | 9.20(6.48,11.93)   |             |\n| 1- < 3                            | 31.27(23.87,38.68)  | 30.59(23.67,37.52) | 31.90(25.74,38.06) |             |\n| > = 3                             | 59.49(47.75,71.22)  | 60.14(52.10,68.17) | 58.90(51.50,66.31) |             |\n| Gender, n%                        |                     |                    |                    | 0.02        |\n| Female                            | 51.02(43.46,58.57)  | 54.27(51.18,57.37) | 48.06(44.69,51.42) |             |\n| Male                              | 48.98(41.00,56.96)  | 45.73(42.63,48.82) | 51.94(48.58,55.31) |             |\n| Race, n%                          |                     |                    |                    | 0.21        |\n| Mexican american                  | 5.73(3.68, 7.78)    | 6.42(4.07,8.77)    | 5.10(2.79,7.42)    |             |\n| Non-hispanic black                | 8.78(6.06,11.50)    | 8.28(5.21,11.35)   | 9.24(4.98,13.50)   |             |\n| Non-hispanic white                | 76.98(60.66,93.30)  | 75.71(69.82,81.60) | 78.15(71.02,85.27) |             |\n| Other hispanic                    | 3.63(1.95, 5.30)    | 3.79(1.89,5.68)    | 3.48(1.70,5.27)    |             |\n| Other race—including multi-racial | 4.87(2.85, 6.90)    | 5.80(2.85,8.76)    | 4.03(2.37,5.69)    |             |\n| Smoking status, n%                |                     |                    |                    | 0.97        |\n| No                                | 49.83(41.91,57.76)  | 49.75(43.48,56.02) | 49.91(45.92,53.89) |             |\n| Yes                               | 50.17(41.37,58.97)  | 50.25(43.98,56.52) | 50.09(46.11,54.08) |             |\n| Alcohol user, n%                  |                     |                    |                    | 0.65        |\n| No                                | 25.03(19.95,30.11)  | 24.41(19.48,29.34) | 25.59(22.45,28.73) |             |\n| Yes                               | 74.97(63.49,86.45)  | 75.59(70.66,80.52) | 74.41(71.27,77.55) |             |\n| Hypertension, n%                  |                     |                    |                    | < 0.001     |\n| No                                | 60.96(52.20,69.73)  | 82.92(79.86,85.99) | 40.97(37.60,44.34) |             |\n| Yes                               | 39.04(31.51,46.56)  | 17.08(14.01,20.14) | 59.03(55.66,62.40) |             |\n| Diabetes mellitus, n%             |                     |                    |                    | < 0.001     |\n| No                                | 87.49(73.93,101.05) | 91.58(89.31,93.85) | 83.76(80.21,87.32) |             |\n| Borderline                        | 1.97(1.31, 2.64)    | 1.72(0.82,2.63)    | 2.20(1.34,3.06)    |             |\n| Yes                               | 10.54(7.78, 13.29)  | 6.69(4.82, 8.56)   | 14.04(10.65,17.42) |             |\n| Hyperlipidemia, n%                |                     |                    |                    | 0.07        |\n| No                                | 17.67(15.59,19.76)  | 20.38(16.62,24.14) | 15.21(12.90,17.51) |             |\n| Yes                               | 82.33(69.01,95.64)  | 79.62(75.86,83.38) | 84.79(82.49,87.10) |             |\n| Education level, n%               |                     |                    |                    | 0.004       |\n| College graduate                  | 28.78(22.86,34.70)  | 33.94(29.07,38.82) | 24.07(18.56,29.58) |             |\n| Less than college                 | 71.22(59.10,83.35)  | 66.06(61.18,70.93) | 75.93(70.42,81.44) |             |"
+      },
+      {
+        "table_index": 2,
+        "page": 7,
+        "caption": "Table 2 Association of KDM-Age measures with high symptom-based OSA risk",
+        "row_count": 15,
+        "column_count": 7,
+        "columns": [
+          "Variables",
+          "Model 1 :: OR (95% CI)",
+          "Model 1 :: P - value",
+          "Model 2 :: OR (95% CI)",
+          "Model 2 :: P - value",
+          "Model 3 :: OR (95% CI)",
+          "Model 3 :: P - value"
+        ],
+        "rows": [
+          {
+            "Variables": "KDM-Age advance",
+            "Model 1 :: OR (95% CI)": "1.04(1.03,1.05)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "1.04(1.02,1.07)",
+            "Model 2 :: P - value": "0.02",
+            "Model 3 :: OR (95% CI)": "1.03(1.02,1.04)",
+            "Model 3 :: P - value": "< 0.001"
+          },
+          {
+            "Variables": "*KDM-Age advance",
+            "Model 1 :: OR (95% CI)": "",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "< 0",
+            "Model 1 :: OR (95% CI)": "Ref",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "Ref",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "Ref",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "> 0",
+            "Model 1 :: OR (95% CI)": "2.22(1.67,2.95)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.25(1.17,4.32)",
+            "Model 2 :: P - value": "0.03",
+            "Model 3 :: OR (95% CI)": "1.75(1.30,2.35)",
+            "Model 3 :: P - value": "0.001"
+          },
+          {
+            "Variables": "KDM-Age advance quartile",
+            "Model 1 :: OR (95% CI)": "",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q1",
+            "Model 1 :: OR (95% CI)": "Ref",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "Ref",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "Ref",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q2",
+            "Model 1 :: OR (95% CI)": "1.62(1.13,2.32)",
+            "Model 1 :: P - value": "0.01",
+            "Model 2 :: OR (95% CI)": "1.63(1.13,2.35)",
+            "Model 2 :: P - value": "0.01",
+            "Model 3 :: OR (95% CI)": "1.36(0.99,1.87)",
+            "Model 3 :: P - value": "0.06"
+          },
+          {
+            "Variables": "Q3",
+            "Model 1 :: OR (95% CI)": "2.45(1.66,3.62)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.56(1.65,3.97)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.90(1.26,2.85)",
+            "Model 3 :: P - value": "0.004"
+          },
+          {
+            "Variables": "Q4",
+            "Model 1 :: OR (95% CI)": "2.64(1.88,3.72)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.78(1.89,4.09)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.84(1.28,2.64)",
+            "Model 3 :: P - value": "0.002"
+          },
+          {
+            "Variables": "KDM-Age acceleration",
+            "Model 1 :: OR (95% CI)": "1.04(1.03,1.05)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "1.04(1.02,1.07)",
+            "Model 2 :: P - value": "0.02",
+            "Model 3 :: OR (95% CI)": "1.03(1.02,1.04)",
+            "Model 3 :: P - value": "< 0.001"
+          },
+          {
+            "Variables": "KDM-Age acceleration quartile",
+            "Model 1 :: OR (95% CI)": "",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q1",
+            "Model 1 :: OR (95% CI)": "Ref",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "Ref",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "Ref",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q2",
+            "Model 1 :: OR (95% CI)": "1.70(1.28,2.26)",
+            "Model 1 :: P - value": "0.001",
+            "Model 2 :: OR (95% CI)": "1.70(1.27,2.27)",
+            "Model 2 :: P - value": "0.001",
+            "Model 3 :: OR (95% CI)": "1.47(1.14,1.90)",
+            "Model 3 :: P - value": "0.01"
+          },
+          {
+            "Variables": "Q3",
+            "Model 1 :: OR (95% CI)": "2.36(1.57,3.55)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.44(1.56,3.81)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.85(1.21,2.83)",
+            "Model 3 :: P - value": "0.01"
+          },
+          {
+            "Variables": "Q4",
+            "Model 1 :: OR (95% CI)": "2.70(1.88,3.88)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.79(1.91,4.07)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.86(1.27,2.72)",
+            "Model 3 :: P - value": "0.003"
+          }
+        ],
+        "markdown": "| Variables                     | Model 1 :: OR (95% CI)   | Model 1 :: P - value   | Model 2 :: OR (95% CI)   | Model 2 :: P - value   | Model 3 :: OR (95% CI)   | Model 3 :: P - value   |\n|:------------------------------|:-------------------------|:-----------------------|:-------------------------|:-----------------------|:-------------------------|:-----------------------|\n| KDM-Age advance               | 1.04(1.03,1.05)          | < 0.001                | 1.04(1.02,1.07)          | 0.02                   | 1.03(1.02,1.04)          | < 0.001                |\n| *KDM-Age advance              |                          |                        |                          |                        |                          |                        |\n| < 0                           | Ref                      |                        | Ref                      |                        | Ref                      |                        |\n| > 0                           | 2.22(1.67,2.95)          | < 0.001                | 2.25(1.17,4.32)          | 0.03                   | 1.75(1.30,2.35)          | 0.001                  |\n| KDM-Age advance quartile      |                          |                        |                          |                        |                          |                        |\n| Q1                            | Ref                      |                        | Ref                      |                        | Ref                      |                        |\n| Q2                            | 1.62(1.13,2.32)          | 0.01                   | 1.63(1.13,2.35)          | 0.01                   | 1.36(0.99,1.87)          | 0.06                   |\n| Q3                            | 2.45(1.66,3.62)          | < 0.001                | 2.56(1.65,3.97)          | < 0.001                | 1.90(1.26,2.85)          | 0.004                  |\n| Q4                            | 2.64(1.88,3.72)          | < 0.001                | 2.78(1.89,4.09)          | < 0.001                | 1.84(1.28,2.64)          | 0.002                  |\n| KDM-Age acceleration          | 1.04(1.03,1.05)          | < 0.001                | 1.04(1.02,1.07)          | 0.02                   | 1.03(1.02,1.04)          | < 0.001                |\n| KDM-Age acceleration quartile |                          |                        |                          |                        |                          |                        |\n| Q1                            | Ref                      |                        | Ref                      |                        | Ref                      |                        |\n| Q2                            | 1.70(1.28,2.26)          | 0.001                  | 1.70(1.27,2.27)          | 0.001                  | 1.47(1.14,1.90)          | 0.01                   |\n| Q3                            | 2.36(1.57,3.55)          | < 0.001                | 2.44(1.56,3.81)          | < 0.001                | 1.85(1.21,2.83)          | 0.01                   |\n| Q4                            | 2.70(1.88,3.88)          | < 0.001                | 2.79(1.91,4.07)          | < 0.001                | 1.86(1.27,2.72)          | 0.003                  |"
+      },
+      {
+        "table_index": 3,
+        "page": 8,
+        "caption": "Table 3 Association of PhenoAge measures with high symptom-based OSA risk",
+        "row_count": 15,
+        "column_count": 7,
+        "columns": [
+          "Variables",
+          "Model 1 :: OR (95% CI)",
+          "Model 1 :: P - value",
+          "Model 2 :: OR (95% CI)",
+          "Model 2 :: P - value",
+          "Model 3 :: OR (95% CI)",
+          "Model 3 :: P - value"
+        ],
+        "rows": [
+          {
+            "Variables": "PhenoAge advance",
+            "Model 1 :: OR (95% CI)": "1.07(1.05,1.09)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "1.07(1.02,1.11)",
+            "Model 2 :: P - value": "0.02",
+            "Model 3 :: OR (95% CI)": "1.03(1.02,1.05)",
+            "Model 3 :: P - value": "< 0.001"
+          },
+          {
+            "Variables": "#PhenoAge advance",
+            "Model 1 :: OR (95% CI)": "",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "< 0",
+            "Model 1 :: OR (95% CI)": "Ref",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "Ref",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "Ref",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "> 0",
+            "Model 1 :: OR (95% CI)": "2.15(1.72,2.69)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.06(1.25,3.40)",
+            "Model 2 :: P - value": "0.02",
+            "Model 3 :: OR (95% CI)": "1.44(1.13,1.85)",
+            "Model 3 :: P - value": "0.01"
+          },
+          {
+            "Variables": "PhenoAge advance quartile",
+            "Model 1 :: OR (95% CI)": "",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q1",
+            "Model 1 :: OR (95% CI)": "Ref",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "Ref",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "Ref",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q2",
+            "Model 1 :: OR (95% CI)": "1.50(1.17,1.92)",
+            "Model 1 :: P - value": "0.004",
+            "Model 2 :: OR (95% CI)": "1.43(1.09,1.88)",
+            "Model 2 :: P - value": "0.01",
+            "Model 3 :: OR (95% CI)": "1.18(0.87,1.61)",
+            "Model 3 :: P - value": "0.27"
+          },
+          {
+            "Variables": "Q3",
+            "Model 1 :: OR (95% CI)": "2.14(1.71,2.69)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.02(1.51,2.70)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.39(1.03,1.87)",
+            "Model 3 :: P - value": "0.03"
+          },
+          {
+            "Variables": "Q4",
+            "Model 1 :: OR (95% CI)": "2.95(2.05,4.24)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.81(1.87,4.23)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.68(1.18,2.39)",
+            "Model 3 :: P - value": "0.01"
+          },
+          {
+            "Variables": "PhenoAge acceleration",
+            "Model 1 :: OR (95% CI)": "1.07(1.05,1.09)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "1.06(1.02,1.11)",
+            "Model 2 :: P - value": "0.03",
+            "Model 3 :: OR (95% CI)": "1.03(1.01,1.05)",
+            "Model 3 :: P - value": "< 0.001"
+          },
+          {
+            "Variables": "PhenoAge acceleration quartile",
+            "Model 1 :: OR (95% CI)": "",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q1",
+            "Model 1 :: OR (95% CI)": "Ref",
+            "Model 1 :: P - value": "",
+            "Model 2 :: OR (95% CI)": "Ref",
+            "Model 2 :: P - value": "",
+            "Model 3 :: OR (95% CI)": "Ref",
+            "Model 3 :: P - value": ""
+          },
+          {
+            "Variables": "Q2",
+            "Model 1 :: OR (95% CI)": "1.64(1.26,2.13)",
+            "Model 1 :: P - value": "0.001",
+            "Model 2 :: OR (95% CI)": "1.55(1.15,2.07)",
+            "Model 2 :: P - value": "0.01",
+            "Model 3 :: OR (95% CI)": "1.26(0.93,1.70)",
+            "Model 3 :: P - value": "0.13"
+          },
+          {
+            "Variables": "Q3",
+            "Model 1 :: OR (95% CI)": "2.18(1.73,2.75)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.07(1.56,2.73)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.47(1.10,1.97)",
+            "Model 3 :: P - value": "0.01"
+          },
+          {
+            "Variables": "Q4",
+            "Model 1 :: OR (95% CI)": "2.97(2.07,4.26)",
+            "Model 1 :: P - value": "< 0.001",
+            "Model 2 :: OR (95% CI)": "2.83(1.91,4.19)",
+            "Model 2 :: P - value": "< 0.001",
+            "Model 3 :: OR (95% CI)": "1.69(1.17,2.43)",
+            "Model 3 :: P - value": "0.01"
+          }
+        ],
+        "markdown": "| Variables                      | Model 1 :: OR (95% CI)   | Model 1 :: P - value   | Model 2 :: OR (95% CI)   | Model 2 :: P - value   | Model 3 :: OR (95% CI)   | Model 3 :: P - value   |\n|:-------------------------------|:-------------------------|:-----------------------|:-------------------------|:-----------------------|:-------------------------|:-----------------------|\n| PhenoAge advance               | 1.07(1.05,1.09)          | < 0.001                | 1.07(1.02,1.11)          | 0.02                   | 1.03(1.02,1.05)          | < 0.001                |\n| #PhenoAge advance              |                          |                        |                          |                        |                          |                        |\n| < 0                            | Ref                      |                        | Ref                      |                        | Ref                      |                        |\n| > 0                            | 2.15(1.72,2.69)          | < 0.001                | 2.06(1.25,3.40)          | 0.02                   | 1.44(1.13,1.85)          | 0.01                   |\n| PhenoAge advance quartile      |                          |                        |                          |                        |                          |                        |\n| Q1                             | Ref                      |                        | Ref                      |                        | Ref                      |                        |\n| Q2                             | 1.50(1.17,1.92)          | 0.004                  | 1.43(1.09,1.88)          | 0.01                   | 1.18(0.87,1.61)          | 0.27                   |\n| Q3                             | 2.14(1.71,2.69)          | < 0.001                | 2.02(1.51,2.70)          | < 0.001                | 1.39(1.03,1.87)          | 0.03                   |\n| Q4                             | 2.95(2.05,4.24)          | < 0.001                | 2.81(1.87,4.23)          | < 0.001                | 1.68(1.18,2.39)          | 0.01                   |\n| PhenoAge acceleration          | 1.07(1.05,1.09)          | < 0.001                | 1.06(1.02,1.11)          | 0.03                   | 1.03(1.01,1.05)          | < 0.001                |\n| PhenoAge acceleration quartile |                          |                        |                          |                        |                          |                        |\n| Q1                             | Ref                      |                        | Ref                      |                        | Ref                      |                        |\n| Q2                             | 1.64(1.26,2.13)          | 0.001                  | 1.55(1.15,2.07)          | 0.01                   | 1.26(0.93,1.70)          | 0.13                   |\n| Q3                             | 2.18(1.73,2.75)          | < 0.001                | 2.07(1.56,2.73)          | < 0.001                | 1.47(1.10,1.97)          | 0.01                   |\n| Q4                             | 2.97(2.07,4.26)          | < 0.001                | 2.83(1.91,4.19)          | < 0.001                | 1.69(1.17,2.43)          | 0.01                   |"
+      }
+    ]
+  }
+}

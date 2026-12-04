@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "paper_id": "Zhang_2024",
-    "title": "",
-    "authors": "",
-    "year": "",
-    "doi": "",
-    "page_count": ""
+    "paper_id": "ZhangY_2024",
+    "title": "Metabolomic profiles of sleep-disordered breathing are associated with hypertension and diabetes mellitus development",
+    "authors": "Ying Zhang, Bing Yu, Qibin Qi, Ali Azarbarzin, Han Chen, Neomi A. Shah, Alberto R. Ramos, Phyllis C. Zee, Jianwen Cai, Martha L. Daviglus, Eric Boerwinkle, Robert Kaplan, Peter Y. Liu, Susan Redline, Tamar Sofer",
+    "year": 2024,
+    "doi": "10.1038/s41467-024-46019-y",
+    "page_count": 16
   },
   "extraction": {
-    "paper_id": "Zhang_2024",
-    "source_file": "Zhang_2024.pdf",
+    "paper_id": "ZhangY_2024",
+    "source_file": "ZhangY_2024.pdf",
     "table_count": 3,
     "tables": [
       {

@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "paper_id": "Castillo-Peinado_2024",
+    "title": "Changes in human sweat metabolome conditioned by severity of obstructive sleep apnea and intermittent hypoxemia",
+    "authors": "Laura S. Castillo‐Peinado, Mónica Calderón‐Santiago, Bernabé Jurado‐Gámez, Feliciano Priego‐Capote",
+    "year": 2023,
+    "doi": "10.1111/jsr.14075",
+    "page_count": 14
+  },
+  "extraction": {
+    "paper_id": "Castillo-Peinado_2024",
+    "source_file": "Castillo-Peinado_2024.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "TABLE 1 Characteristics of the selected cohort.",
+        "row_count": 17,
+        "column_count": 6,
+        "columns": [
+          "Baseline conditions (n = 61)",
+          "",
+          "Controls (n = 20)",
+          "OSA severity groups :: Non-severe (n = 14)",
+          "OSA severity groups :: Severe (n = 27)",
+          "pa"
+        ],
+        "rows": [
+          {
+            "Baseline conditions (n = 61)": "Age, years, mean (SD)",
+            "Controls (n = 20)": "58.4 (8.0)",
+            "OSA severity groups :: Non-severe (n = 14)": "54.9 (5.0)",
+            "OSA severity groups :: Severe (n = 27)": "55.0 (9.7)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "Sex, n (%) :: Female",
+            "Controls (n = 20)": "14 (70)",
+            "OSA severity groups :: Non-severe (n = 14)": "3 (21.4)",
+            "OSA severity groups :: Severe (n = 27)": "5 (18.5)",
+            "pa": "0.0006***"
+          },
+          {
+            "Baseline conditions (n = 61)": "Sex, n (%) :: Male",
+            "Controls (n = 20)": "6 (30)",
+            "OSA severity groups :: Non-severe (n = 14)": "11 (78.6)",
+            "OSA severity groups :: Severe (n = 27)": "22 (81.5)"
+          },
+          {
+            "Baseline conditions (n = 61)": "Smoking, n (%)",
+            "Controls (n = 20)": "7 (35)",
+            "OSA severity groups :: Non-severe (n = 14)": "4 (28.6)",
+            "OSA severity groups :: Severe (n = 27)": "8 (29.6)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "BMI, kg/m2, mean (SD)",
+            "Controls (n = 20)": "32.4 (6.1)",
+            "OSA severity groups :: Non-severe (n = 14)": "29.8 (4.1)",
+            "OSA severity groups :: Severe (n = 27)": "34.1 (5.5)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "SBP, mmHg, mean (SD)",
+            "Controls (n = 20)": "129.3 (10.2)",
+            "OSA severity groups :: Non-severe (n = 14)": "124.2 (10.2)",
+            "OSA severity groups :: Severe (n = 27)": "133.8 (10.2)",
+            "pa": "0.020*"
+          },
+          {
+            "Baseline conditions (n = 61)": "DBP, mmHg, mean (SD)",
+            "Controls (n = 20)": "80.5 (8.2)",
+            "OSA severity groups :: Non-severe (n = 14)": "73.4 (9.6)",
+            "OSA severity groups :: Severe (n = 27)": "83.7 (7.0)",
+            "pa": "0.001**"
+          },
+          {
+            "Baseline conditions (n = 61)": "PSG measures, mean (SD) :: Baseline SpO2, %",
+            "Controls (n = 20)": "95.9 (1.5)",
+            "OSA severity groups :: Non-severe (n = 14)": "95.9 (1.2)",
+            "OSA severity groups :: Severe (n = 27)": "95.5 (1.8)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "PSG measures, mean (SD) :: Average SpO2, %",
+            "Controls (n = 20)": "94.7 (1.6)",
+            "OSA severity groups :: Non-severe (n = 14)": "93.9 (1.0)",
+            "OSA severity groups :: Severe (n = 27)": "91.9 (3.5)",
+            "pa": "<0.0001****"
+          },
+          {
+            "Baseline conditions (n = 61)": "PSG measures, mean (SD) :: AHI, events/h",
+            "Controls (n = 20)": "9.3 (2.8)",
+            "OSA severity groups :: Non-severe (n = 14)": "18.7 (3.6)",
+            "OSA severity groups :: Severe (n = 27)": "55.1 (18.8)",
+            "pa": "<0.0001****"
+          },
+          {
+            "Baseline conditions (n = 61)": "PSG measures, mean (SD) :: ODI, events/h",
+            "Controls (n = 20)": "10.0 (6.0)",
+            "OSA severity groups :: Non-severe (n = 14)": "17.8 (6.8)",
+            "OSA severity groups :: Severe (n = 27)": "53.9 (18.5)",
+            "pa": "<0.0001****"
+          },
+          {
+            "Baseline conditions (n = 61)": "PSG measures, mean (SD) :: T90, %",
+            "Controls (n = 20)": "2.3 (3.7)",
+            "OSA severity groups :: Non-severe (n = 14)": "2.7 (3.5)",
+            "OSA severity groups :: Severe (n = 27)": "20.5 (19.5)",
+            "pa": "<0.0001****"
+          },
+          {
+            "Baseline conditions (n = 61)": "DM, n (%)",
+            "Controls (n = 20)": "4 (20)",
+            "OSA severity groups :: Non-severe (n = 14)": "3 (21.4)",
+            "OSA severity groups :: Severe (n = 27)": "5 (18.5)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "HD, n (%)",
+            "Controls (n = 20)": "2 (10)",
+            "OSA severity groups :: Non-severe (n = 14)": "0 (0)",
+            "OSA severity groups :: Severe (n = 27)": "4 (14.8)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "RAS, n (%)",
+            "Controls (n = 20)": "1 (5)",
+            "OSA severity groups :: Non-severe (n = 14)": "1 (7.1)",
+            "OSA severity groups :: Severe (n = 27)": "2 (7.4)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "GER, n (%)",
+            "Controls (n = 20)": "6 (30)",
+            "OSA severity groups :: Non-severe (n = 14)": "2 (14.3)",
+            "OSA severity groups :: Severe (n = 27)": "8 (29.6)",
+            "pa": "NS"
+          },
+          {
+            "Baseline conditions (n = 61)": "COPD, n (%)",
+            "Controls (n = 20)": "3 (15)",
+            "OSA severity groups :: Non-severe (n = 14)": "1 (7.1)",
+            "OSA severity groups :: Severe (n = 27)": "1 (3.7)",
+            "pa": "NS"
+          }
+        ],
+        "markdown": "| Baseline conditions (n = 61)   | Controls (n = 20)   | OSA severity groups :: Non-severe (n = 14)   | OSA severity groups :: Severe (n = 27)   | pa          | Column_2         |\n|:-------------------------------|:--------------------|:--------------------------------------|:----------------------------------|:------------|:-----------------|\n| Age, years, mean (SD)          | 58.4 (8.0)          | 54.9 (5.0)                            | 55.0 (9.7)                        | NS          | nan              |\n| Sex, n (%)                     | 14 (70)             | 3 (21.4)                              | 5 (18.5)                          | 0.0006***   | Female           |\n| nan                            | 6 (30)              | 11 (78.6)                             | 22 (81.5)                         | nan         | Male             |\n| Smoking, n (%)                 | 7 (35)              | 4 (28.6)                              | 8 (29.6)                          | NS          | nan              |\n| BMI, kg/m2, mean (SD)          | 32.4 (6.1)          | 29.8 (4.1)                            | 34.1 (5.5)                        | NS          | nan              |\n| SBP, mmHg, mean (SD)           | 129.3 (10.2)        | 124.2 (10.2)                          | 133.8 (10.2)                      | 0.020*      | nan              |\n| DBP, mmHg, mean (SD)           | 80.5 (8.2)          | 73.4 (9.6)                            | 83.7 (7.0)                        | 0.001**     | nan              |\n| PSG measures, mean (SD)        | 95.9 (1.5)          | 95.9 (1.2)                            | 95.5 (1.8)                        | NS          | Baseline SpO2, % |\n| nan                            | 94.7 (1.6)          | 93.9 (1.0)                            | 91.9 (3.5)                        | <0.0001**** | Average SpO2, %  |\n| nan                            | 9.3 (2.8)           | 18.7 (3.6)                            | 55.1 (18.8)                       | <0.0001**** | AHI, events/h    |\n| nan                            | 10.0 (6.0)          | 17.8 (6.8)                            | 53.9 (18.5)                       | <0.0001**** | ODI, events/h    |\n| nan                            | 2.3 (3.7)           | 2.7 (3.5)                             | 20.5 (19.5)                       | <0.0001**** | T90, %           |\n| DM, n (%)                      | 4 (20)              | 3 (21.4)                              | 5 (18.5)                          | NS          | nan              |\n| HD, n (%)                      | 2 (10)              | 0 (0)                                 | 4 (14.8)                          | NS          | nan              |\n| RAS, n (%)                     | 1 (5)               | 1 (7.1)                               | 2 (7.4)                           | NS          | nan              |\n| GER, n (%)                     | 6 (30)              | 2 (14.3)                              | 8 (29.6)                          | NS          | nan              |\n| COPD, n (%)                    | 3 (15)              | 1 (7.1)                               | 1 (3.7)                           | NS          | nan              |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Abbreviations: AHI, apnea–hypopnea index; BMI, body mass index; COPD, chronic obstructive pulmonary disease; DBP, diastolic blood pressure; DM, diabetes mellitus; GER, gastro-oesophageal reflux; HD, heart disease; NS, not statistically significant; ODI, oxygen desaturation index; OSA, obstructive sleep apnea; RAS, risk of acute stroke; SBP, systolic blood pressure; SpO2, arterial oxygen saturation measured by pulse oximetry; T90, percentage of total sleep time with SpO2 <90%. aChi-square of independence test was performed to evaluate the independence of the categorical outcome distribution among the severity groups, whereas for numeric variables a Kruskal–Wallis test was applied to evaluate the significant differences between severity groups. *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001.",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 7,
+        "caption": "TABLE 2 Repeated measures analysis of variance (dynamic changes) results, considering obstructive sleep apnea severity characterisation by the apnea–hypopnea index and oxygen desaturation index levels.",
+        "row_count": 13,
+        "column_count": 4,
+        "columns": [
+          "Dynamic changes :: Metabolite",
+          "Repeated measures ANOVA a :: OSA severity groups groups",
+          "Repeated measures ANOVA a :: Changes during sleeping sleeping sleeping",
+          "Repeated measures ANOVA a :: Interaction effect b effect b"
+        ],
+        "rows": [
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Alanine :: Repeated measures ANOVA a :: OSA severity groups": "0.036",
+            "Dynamic changes :: Metabolite :: AHI levels :: Alanine :: Repeated measures ANOVA a :: Changes during sleeping": "NS",
+            "Dynamic changes :: Metabolite :: AHI levels :: Alanine :: Repeated measures ANOVA a :: Interaction effect b": "0.011"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Urea :: Repeated measures ANOVA a :: OSA severity groups": "0.0002",
+            "Dynamic changes :: Metabolite :: AHI levels :: Urea :: Repeated measures ANOVA a :: Interaction effect b": "<0.0001"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Succinate :: Repeated measures ANOVA a :: OSA severity groups": "0.0003",
+            "Dynamic changes :: Metabolite :: AHI levels :: Succinate :: Repeated measures ANOVA a :: Changes during sleeping": "0.021",
+            "Dynamic changes :: Metabolite :: AHI levels :: Succinate :: Repeated measures ANOVA a :: Interaction effect b": "0.0003"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Glycerate :: Repeated measures ANOVA a :: OSA severity groups": "NS",
+            "Dynamic changes :: Metabolite :: AHI levels :: Glycerate :: Repeated measures ANOVA a :: Changes during sleeping": "NS",
+            "Dynamic changes :: Metabolite :: AHI levels :: Glycerate :: Repeated measures ANOVA a :: Interaction effect b": "0.047"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Oxoproline :: Repeated measures ANOVA a :: OSA severity groups": "0.019",
+            "Dynamic changes :: Metabolite :: AHI levels :: Oxoproline :: Repeated measures ANOVA a :: Interaction effect b": "0.0027"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Ribose :: Repeated measures ANOVA a :: OSA severity groups": "0.033",
+            "Dynamic changes :: Metabolite :: AHI levels :: Ribose :: Repeated measures ANOVA a :: Interaction effect b": "0.020"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Tyramine :: Repeated measures ANOVA a :: OSA severity groups": "NS",
+            "Dynamic changes :: Metabolite :: AHI levels :: Tyramine :: Repeated measures ANOVA a :: Interaction effect b": "0.0065"
+          },
+          {
+            "Dynamic changes :: Metabolite :: AHI levels :: Lactose :: Repeated measures ANOVA a :: OSA severity groups": "0.0025",
+            "Dynamic changes :: Metabolite :: AHI levels :: Lactose :: Repeated measures ANOVA a :: Interaction effect b": "0.00096"
+          },
+          {
+            "Dynamic changes :: Metabolite :: ODI levels :: Urea :: Repeated measures ANOVA a :: OSA severity groups": "0.0002",
+            "Dynamic changes :: Metabolite :: ODI levels :: Urea :: Repeated measures ANOVA a :: Changes during sleeping": "NS",
+            "Dynamic changes :: Metabolite :: ODI levels :: Urea :: Repeated measures ANOVA a :: Interaction effect b": "0.0001"
+          },
+          {
+            "Dynamic changes :: Metabolite :: ODI levels :: Succinate :: Repeated measures ANOVA a :: OSA severity groups": "0.0013",
+            "Dynamic changes :: Metabolite :: ODI levels :: Succinate :: Repeated measures ANOVA a :: Changes during sleeping": "0.021",
+            "Dynamic changes :: Metabolite :: ODI levels :: Succinate :: Repeated measures ANOVA a :: Interaction effect b": "<0.0001"
+          },
+          {
+            "Dynamic changes :: Metabolite :: ODI levels :: Oxoproline :: Repeated measures ANOVA a :: OSA severity groups": "0.012",
+            "Dynamic changes :: Metabolite :: ODI levels :: Oxoproline :: Repeated measures ANOVA a :: Changes during sleeping": "NS",
+            "Dynamic changes :: Metabolite :: ODI levels :: Oxoproline :: Repeated measures ANOVA a :: Interaction effect b": "0.0044"
+          },
+          {
+            "Dynamic changes :: Metabolite :: ODI levels :: Lactose :: Repeated measures ANOVA a :: OSA severity groups": "0.0045",
+            "Dynamic changes :: Metabolite :: ODI levels :: Lactose :: Repeated measures ANOVA a :: Interaction effect b": "0.0006"
+          }
+        ],
+        "markdown": "| Metabolite :: Repeated measures ANOVA a :: OSA severity groups   | Metabolite :: Repeated measures ANOVA a :: Changes during sleeping   | Metabolite :: Repeated measures ANOVA a :: Interaction effect b   |   Alanine :: Repeated measures ANOVA a :: OSA severity groups | Alanine :: Repeated measures ANOVA a :: Changes during sleeping   |   Alanine :: Repeated measures ANOVA a :: Interaction effect b |   Urea :: Repeated measures ANOVA a :: OSA severity groups | Urea :: Repeated measures ANOVA a :: Interaction effect b   |   Succinate :: Repeated measures ANOVA a :: OSA severity groups |   Succinate :: Repeated measures ANOVA a :: Changes during sleeping | Succinate :: Repeated measures ANOVA a :: Interaction effect b   | Glycerate :: Repeated measures ANOVA a :: OSA severity groups   | Glycerate :: Repeated measures ANOVA a :: Changes during sleeping   |   Glycerate :: Repeated measures ANOVA a :: Interaction effect b |   Oxoproline :: Repeated measures ANOVA a :: OSA severity groups |   Oxoproline :: Repeated measures ANOVA a :: Interaction effect b |   Ribose :: Repeated measures ANOVA a :: OSA severity groups |   Ribose :: Repeated measures ANOVA a :: Interaction effect b | Tyramine :: Repeated measures ANOVA a :: OSA severity groups   |   Tyramine :: Repeated measures ANOVA a :: Interaction effect b |   Lactose :: Repeated measures ANOVA a :: OSA severity groups |   Lactose :: Repeated measures ANOVA a :: Interaction effect b | Urea :: Repeated measures ANOVA a :: Changes during sleeping   | Oxoproline :: Repeated measures ANOVA a :: Changes during sleeping   |\n|:----------------------------------------------------------|:------------------------------------------------------------|:---------------------------------------------------------|-------------------------------------------------------:|:---------------------------------------------------------|------------------------------------------------------:|----------------------------------------------------:|:---------------------------------------------------|---------------------------------------------------------:|-----------------------------------------------------------:|:--------------------------------------------------------|:---------------------------------------------------------|:-----------------------------------------------------------|--------------------------------------------------------:|----------------------------------------------------------:|---------------------------------------------------------:|------------------------------------------------------:|-----------------------------------------------------:|:--------------------------------------------------------|-------------------------------------------------------:|-------------------------------------------------------:|------------------------------------------------------:|:------------------------------------------------------|:------------------------------------------------------------|\n| groups                                                    | sleeping                                                    | effectb                                                  |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                  0.036 | NS                                                       |                                                 0.011 |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                              0.0002 | <0.0001                                            |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                   0.0003 |                                                      0.021 | 0.0003                                                  | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | NS                                                       | NS                                                         |                                                   0.047 |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                     0.019 |                                                   0.0027 |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                                 0.033 |                                                 0.02 | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | NS                                                      |                                                 0.0065 |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                                 0.0025 |                                               0.00096 | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                              0.0002 | 0.0001                                             |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | NS                                                    | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                   0.0013 |                                                      0.021 | <0.0001                                                 | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | nan                                                         |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                     0.012 |                                                   0.0044 |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                               nan      |                                             nan       | nan                                                   | NS                                                          |\n| nan                                                       | nan                                                         | nan                                                      |                                                nan     | nan                                                      |                                               nan     |                                            nan      | nan                                                |                                                 nan      |                                                    nan     | nan                                                     | nan                                                      | nan                                                        |                                                 nan     |                                                   nan     |                                                 nan      |                                               nan     |                                               nan    | nan                                                     |                                               nan      |                                                 0.0045 |                                               0.0006  | nan                                                   | nan                                                         |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "AHI, apnea–hypopnea index (sum of apnea and hypopnea events occurring per hour); analysis of variance; NS, non-significant p values are not shown (p > 0.05); ODI, oxygen index (number of decreases in oxygen saturation [SpO2] ≥3% per sleep hour); OSA, sleep apnea. measures ANOVA was performed considering pre- and post-sleeping sweat samples whose represent dynamic Changes during sleeping sleep in human sweat metabolome. effect p value adjusted by Bonferroni method.",
+        "pages": [
+          7
+        ]
+      }
+    ]
+  }
+}

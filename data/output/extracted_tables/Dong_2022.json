@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "paper_id": "Dong_2022",
+    "title": "Characterization of fecal metabolome changes in patients with obstructive sleep apnea",
+    "authors": "Ying Dong, Pan Wang, Junling Lin, Chunming Han, Jie Jiao, Kun Zuo, Mulei Chen, Xinchun Yang, Jun Cai, He Jiang, Xiheng Guo, Jing Li",
+    "year": 2022,
+    "doi": "10.5664/jcsm.9668",
+    "page_count": 12
+  },
+  "extraction": {
+    "paper_id": "Dong_2022",
+    "source_file": "Dong_2022.pdf",
+    "table_count": 1,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1-Baseline clinical characteristics of the study cohort.",
+        "row_count": 17,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "Non-OSA (n = 22)",
+          "OSA (n = 44)",
+          "P (Non-OSA vs OSA)"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age, y",
+            "Non-OSA (n = 22)": "33 (27–41.25)",
+            "OSA (n = 44)": "37 (32–46.25)",
+            "P (Non-OSA vs OSA)": ".052"
+          },
+          {
+            "Column_1": "Male/female, n/n",
+            "Non-OSA (n = 22)": "19/3",
+            "OSA (n = 44)": "39/5",
+            "P (Non-OSA vs OSA)": "1.000"
+          },
+          {
+            "Column_1": "Smoking/no smoking, n/n",
+            "Non-OSA (n = 22)": "4/18",
+            "OSA (n = 44)": "18/26",
+            "P (Non-OSA vs OSA)": ".097"
+          },
+          {
+            "Column_1": "BMI, kg/m2",
+            "Non-OSA (n = 22)": "24.36 (22.42–28.98)",
+            "OSA (n = 44)": "26.05 (24.54–29.81)",
+            "P (Non-OSA vs OSA)": ".059"
+          },
+          {
+            "Column_1": "AHI, events/h",
+            "Non-OSA (n = 22)": "4.10 (2.10–4.60)",
+            "OSA (n = 44)": "36.1 (19.95–64.90)",
+            "P (Non-OSA vs OSA)": ".000"
+          },
+          {
+            "Column_1": "Lowest SpO2, %",
+            "Non-OSA (n = 22)": "0.92 (0.90–0.93)",
+            "OSA (n = 44)": "0.79 (0.68–0.86)",
+            "P (Non-OSA vs OSA)": ".000"
+          },
+          {
+            "Column_1": "SBP, mm Hg",
+            "Non-OSA (n = 22)": "121.92 (116.14–130.13)",
+            "OSA (n = 44)": "126.33 (120.75–131.92)",
+            "P (Non-OSA vs OSA)": ".089"
+          },
+          {
+            "Column_1": "DBP, mm Hg",
+            "Non-OSA (n = 22)": "73.17 (69.92–75.58)",
+            "OSA (n = 44)": "74.50 (70–81.58)",
+            "P (Non-OSA vs OSA)": ".250"
+          },
+          {
+            "Column_1": "FBG, mmol/L",
+            "Non-OSA (n = 22)": "5 (4.61–5.30)",
+            "OSA (n = 44)": "4.97 (4.56–5.33)",
+            "P (Non-OSA vs OSA)": ".849"
+          },
+          {
+            "Column_1": "Total cholesterol, mmol/L",
+            "Non-OSA (n = 22)": "4.45 (4.07–5.18)",
+            "OSA (n = 44)": "4.74 (4.13–5.25)",
+            "P (Non-OSA vs OSA)": ".388"
+          },
+          {
+            "Column_1": "Triglyceride, mmol/L",
+            "Non-OSA (n = 22)": "0.88 (0.79–1.21)",
+            "OSA (n = 44)": "1.50 (1.13–2.11)",
+            "P (Non-OSA vs OSA)": ".000"
+          },
+          {
+            "Column_1": "HDL cholesterol, mmol/L",
+            "Non-OSA (n = 22)": "1.16 (1.00–1.50)",
+            "OSA (n = 44)": "1.04 (0.91–1.20)",
+            "P (Non-OSA vs OSA)": ".051"
+          },
+          {
+            "Column_1": "LDL cholesterol, mmol/L",
+            "Non-OSA (n = 22)": "2.87 (2.26–3.20)",
+            "OSA (n = 44)": "2.91 (2.56–3.42)",
+            "P (Non-OSA vs OSA)": ".366"
+          },
+          {
+            "Column_1": "Creatinine, umol/L",
+            "Non-OSA (n = 22)": "74.70 (64.6–81.5)",
+            "OSA (n = 44)": "72.60 (65.20–79.00)",
+            "P (Non-OSA vs OSA)": ".417"
+          },
+          {
+            "Column_1": "Uric acid, umol/L",
+            "Non-OSA (n = 22)": "378 (335–470.25)",
+            "OSA (n = 44)": "406 (361–498)",
+            "P (Non-OSA vs OSA)": ".163"
+          },
+          {
+            "Column_1": "Hypopnea index, events/h",
+            "Non-OSA (n = 22)": "0.65 (0.28–3.23)",
+            "OSA (n = 44)": "10.35 (5.80–16.78)",
+            "P (Non-OSA vs OSA)": ".000"
+          },
+          {
+            "Column_1": "Mean SpO2, %",
+            "Non-OSA (n = 22)": "0.96 (0.95–0.97)",
+            "OSA (n = 44)": "0.94 (0.92–0.95)",
+            "P (Non-OSA vs OSA)": ".000"
+          }
+        ],
+        "markdown": "| Column_1                  | Non-OSA (n = 22)       | OSA (n = 44)           |   P (Non-OSA vs OSA) |\n|:--------------------------|:-----------------------|:-----------------------|---------------------:|\n| Age, y                    | 33 (27–41.25)          | 37 (32–46.25)          |                0.052 |\n| Male/female, n/n          | 19/3                   | 39/5                   |                1     |\n| Smoking/no smoking, n/n   | 4/18                   | 18/26                  |                0.097 |\n| BMI, kg/m2                | 24.36 (22.42–28.98)    | 26.05 (24.54–29.81)    |                0.059 |\n| AHI, events/h             | 4.10 (2.10–4.60)       | 36.1 (19.95–64.90)     |                0     |\n| Lowest SpO2, %            | 0.92 (0.90–0.93)       | 0.79 (0.68–0.86)       |                0     |\n| SBP, mm Hg                | 121.92 (116.14–130.13) | 126.33 (120.75–131.92) |                0.089 |\n| DBP, mm Hg                | 73.17 (69.92–75.58)    | 74.50 (70–81.58)       |                0.25  |\n| FBG, mmol/L               | 5 (4.61–5.30)          | 4.97 (4.56–5.33)       |                0.849 |\n| Total cholesterol, mmol/L | 4.45 (4.07–5.18)       | 4.74 (4.13–5.25)       |                0.388 |\n| Triglyceride, mmol/L      | 0.88 (0.79–1.21)       | 1.50 (1.13–2.11)       |                0     |\n| HDL cholesterol, mmol/L   | 1.16 (1.00–1.50)       | 1.04 (0.91–1.20)       |                0.051 |\n| LDL cholesterol, mmol/L   | 2.87 (2.26–3.20)       | 2.91 (2.56–3.42)       |                0.366 |\n| Creatinine, umol/L        | 74.70 (64.6–81.5)      | 72.60 (65.20–79.00)    |                0.417 |\n| Uric acid, umol/L         | 378 (335–470.25)       | 406 (361–498)          |                0.163 |\n| Hypopnea index, events/h  | 0.65 (0.28–3.23)       | 10.35 (5.80–16.78)     |                0     |\n| Mean SpO2, %              | 0.96 (0.95–0.97)       | 0.94 (0.92–0.95)       |                0     |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "AHI = apnea-hypopnea index, BMI = body mass index, DBP = diastolic blood pressure, FBG = fasting blood glucose, HDL = high-density lipoprotein, LDL = low-density lipoprotein, Non-OSA = normal control, OSA = obstructive sleep apnea, SBP = systolic blood pressure, SpO2 = oxygen saturation.",
+        "pages": [
+          4
+        ]
+      }
+    ]
+  }
+}

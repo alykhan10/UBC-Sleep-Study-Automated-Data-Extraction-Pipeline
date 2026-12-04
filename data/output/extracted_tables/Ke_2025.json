@@ -1,0 +1,1088 @@
+{
+  "metadata": {
+    "paper_id": "Ke_2025",
+    "title": "Polygenic insight identifies precision biomarkers decoding protein catabolism and autophagy pathways in obstructive sleep apnea",
+    "authors": "Xiaoying Ke, Min Huang, Yingying Zheng, Guohao Chen",
+    "year": 2025,
+    "doi": "10.1038/s41598-025-13687-9",
+    "page_count": 27
+  },
+  "extraction": {
+    "paper_id": "Ke_2025",
+    "source_file": "Ke_2025.pdf",
+    "table_count": 6,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 2,
+        "caption": "Table 1. GEO microarray chip information. GEO Gene Expression Omnibus, OSA Obstructive Sleep Apnea.",
+        "row_count": 6,
+        "column_count": 3,
+        "columns": [
+          "Column_1",
+          "GSE135917",
+          "GSE38792"
+        ],
+        "rows": [
+          {
+            "Column_1": "Platform",
+            "GSE135917": "GPL6244",
+            "GSE38792": "GPL6244"
+          },
+          {
+            "Column_1": "Species",
+            "GSE135917": "Homo sapiens",
+            "GSE38792": "Homo sapiens"
+          },
+          {
+            "Column_1": "Tissue",
+            "GSE135917": "Subcutaneous Fat Tissue",
+            "GSE38792": "Visceral adipose tissue"
+          },
+          {
+            "Column_1": "Samples in OSA group",
+            "GSE135917": "34",
+            "GSE38792": "10"
+          },
+          {
+            "Column_1": "Samples in Control group",
+            "GSE135917": "8",
+            "GSE38792": "8"
+          },
+          {
+            "Column_1": "Reference",
+            "GSE135917": "PMID: 31,872,261",
+            "GSE38792": "PMID: 23,288,968"
+          }
+        ],
+        "markdown": "| Column_1                 | GSE135917               | GSE38792                |\n|:-------------------------|:------------------------|:------------------------|\n| Platform                 | GPL6244                 | GPL6244                 |\n| Species                  | Homo sapiens            | Homo sapiens            |\n| Tissue                   | Subcutaneous Fat Tissue | Visceral adipose tissue |\n| Samples in OSA group     | 34                      | 10                      |\n| Samples in Control group | 8                       | 8                       |\n| Reference                | PMID: 31,872,261        | PMID: 23,288,968        |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 10,
+        "caption": "Table 2. Result of GO and KEGG enrichment analysis for hmrdegs. GO Gene Ontology, BP Biological Process, CC Cellular Component, MF Molecular Function, KEGG Kyoto Encyclopedia of Genes and Genomes, HMRDEGs Hypoxia and Mitophagy-Related Differentially Expressed Genes.",
+        "row_count": 18,
+        "column_count": 8,
+        "columns": [
+          "ONTOLOGY",
+          "ID",
+          "Description",
+          "GeneRatio",
+          "BgRatio",
+          "p value",
+          "p. adjust",
+          "q value"
+        ],
+        "rows": [
+          {
+            "ONTOLOGY": "BP",
+            "ID": "GO:0062197",
+            "Description": "Cellular response to chemical stress",
+            "GeneRatio": "6/24",
+            "BgRatio": "317/18,870",
+            "p value": "2.2357E − 06",
+            "p. adjust": "0.00223696",
+            "q value": "0.00137612"
+          },
+          {
+            "ONTOLOGY": "BP",
+            "ID": "GO:0045862",
+            "Description": "Positive regulation of proteolysis Positive regulation of proteasomal ubiquitin-dependent protein",
+            "GeneRatio": "6/24",
+            "BgRatio": "350/18,870",
+            "p value": "3.9591E − 06",
+            "p. adjust": "0.00223696",
+            "q value": "0.00137612"
+          },
+          {
+            "ONTOLOGY": "BP",
+            "ID": "GO:0032436",
+            "Description": "catabolic process",
+            "GeneRatio": "4/24",
+            "BgRatio": "93/18,870",
+            "p value": "5.4471E − 06",
+            "p. adjust": "0.00223696",
+            "q value": "0.00137612"
+          },
+          {
+            "ONTOLOGY": "BP",
+            "ID": "GO:2,000,060",
+            "Description": "Positive regulation of ubiquitin-dependent protein catabolic process",
+            "GeneRatio": "4/24",
+            "BgRatio": "113/18,870",
+            "p value": "1.181E − 05",
+            "p. adjust": "0.00333926",
+            "q value": "0.00205423"
+          },
+          {
+            "ONTOLOGY": "BP",
+            "ID": "GO:1,901,800",
+            "Description": "Positive regulation of proteasomal protein catabolic process",
+            "GeneRatio": "4/24",
+            "BgRatio": "117/18,870",
+            "p value": "1.3552E − 05",
+            "p. adjust": "0.00333926",
+            "q value": "0.00205423"
+          },
+          {
+            "ONTOLOGY": "CC",
+            "ID": "GO:0016234",
+            "Description": "Inclusion body",
+            "GeneRatio": "3/24",
+            "BgRatio": "71/19,886",
+            "p value": "8.3646E − 05",
+            "p. adjust": "0.0124633",
+            "q value": "0.00783634"
+          },
+          {
+            "ONTOLOGY": "CC",
+            "ID": "GO:0005776",
+            "Description": "Autophagosome",
+            "GeneRatio": "3/24",
+            "BgRatio": "116/19,886",
+            "p value": "0.00035796",
+            "p. adjust": "0.02666797",
+            "q value": "0.01676757"
+          },
+          {
+            "ONTOLOGY": "CC",
+            "ID": "GO:0016235",
+            "Description": "Aggresome",
+            "GeneRatio": "2/24",
+            "BgRatio": "35/19,886",
+            "p value": "0.00081062",
+            "p. adjust": "0.04026078",
+            "q value": "0.02531409"
+          },
+          {
+            "ONTOLOGY": "MF",
+            "ID": "GO:0031625",
+            "Description": "Ubiquitin protein ligase binding",
+            "GeneRatio": "6/24",
+            "BgRatio": "308/18,496",
+            "p value": "2.1231E − 06",
+            "p. adjust": "0.00027308",
+            "q value": "0.00015794"
+          },
+          {
+            "ONTOLOGY": "MF",
+            "ID": "GO:0044389",
+            "Description": "Ubiquitin-like protein ligase binding",
+            "GeneRatio": "6/24",
+            "BgRatio": "327/18,496",
+            "p value": "3.0008E − 06",
+            "p. adjust": "0.00027308",
+            "q value": "0.00015794"
+          },
+          {
+            "ONTOLOGY": "MF",
+            "ID": "GO:0035259",
+            "Description": "Nuclear glucocorticoid receptor binding",
+            "GeneRatio": "2/24",
+            "BgRatio": "12/18,496",
+            "p value": "0.00010566",
+            "p. adjust": "0.00567707",
+            "q value": "0.00328344"
+          },
+          {
+            "ONTOLOGY": "MF",
+            "ID": "GO:0008429",
+            "Description": "Phosphatidylethanolamine binding",
+            "GeneRatio": "2/24",
+            "BgRatio": "13/18,496",
+            "p value": "0.00012477",
+            "p. adjust": "0.00567707",
+            "q value": "0.00328344"
+          },
+          {
+            "ONTOLOGY": "MF",
+            "ID": "GO:0140297",
+            "Description": "DNA-binding transcription factor binding",
+            "GeneRatio": "5/24",
+            "BgRatio": "477/18,496",
+            "p value": "0.00031642",
+            "p. adjust": "0.01026426",
+            "q value": "0.00593653"
+          },
+          {
+            "ONTOLOGY": "KEGG",
+            "ID": "hsa05418",
+            "Description": "Fluid shear stress and atherosclerosis",
+            "GeneRatio": "5/19",
+            "BgRatio": "141/8875",
+            "p value": "9.1637E − 06",
+            "p. adjust": "0.00113629",
+            "q value": "0.00093566"
+          },
+          {
+            "ONTOLOGY": "KEGG",
+            "ID": "hsa04621",
+            "Description": "NOD-like receptor signaling pathway",
+            "GeneRatio": "5/19",
+            "BgRatio": "189/8875",
+            "p value": "3.7893E − 05",
+            "p. adjust": "0.00234938",
+            "q value": "0.00193455"
+          },
+          {
+            "ONTOLOGY": "KEGG",
+            "ID": "hsa04137",
+            "Description": "Mitophagy—animal",
+            "GeneRatio": "4/19",
+            "BgRatio": "105/8875",
+            "p value": "6.2543E − 05",
+            "p. adjust": "0.00258512",
+            "q value": "0.00212866"
+          },
+          {
+            "ONTOLOGY": "KEGG",
+            "ID": "hsa04140",
+            "Description": "Autophagy—animal",
+            "GeneRatio": "4/19",
+            "BgRatio": "169/8875",
+            "p value": "0.00039331",
+            "p. adjust": "0.01219269",
+            "q value": "0.01003982"
+          },
+          {
+            "ONTOLOGY": "KEGG",
+            "ID": "hsa05131",
+            "Description": "Shigellosis",
+            "GeneRatio": "4/19",
+            "BgRatio": "250/8875",
+            "p value": "0.00170627",
+            "p. adjust": "0.04231559",
+            "q value": "0.0348439"
+          }
+        ],
+        "markdown": "| ONTOLOGY   | ID           | Description                                                                                       | GeneRatio   | BgRatio    | p value      |   p. adjust |    q value |\n|:-----------|:-------------|:--------------------------------------------------------------------------------------------------|:------------|:-----------|:-------------|------------:|-----------:|\n| BP         | GO:0062197   | Cellular response to chemical stress                                                              | 6/24        | 317/18,870 | 2.2357E − 06 |  0.00223696 | 0.00137612 |\n| BP         | GO:0045862   | Positive regulation of proteolysis Positive regulation of proteasomal ubiquitin-dependent protein | 6/24        | 350/18,870 | 3.9591E − 06 |  0.00223696 | 0.00137612 |\n| BP         | GO:0032436   | catabolic process                                                                                 | 4/24        | 93/18,870  | 5.4471E − 06 |  0.00223696 | 0.00137612 |\n| BP         | GO:2,000,060 | Positive regulation of ubiquitin-dependent protein catabolic process                              | 4/24        | 113/18,870 | 1.181E − 05  |  0.00333926 | 0.00205423 |\n| BP         | GO:1,901,800 | Positive regulation of proteasomal protein catabolic process                                      | 4/24        | 117/18,870 | 1.3552E − 05 |  0.00333926 | 0.00205423 |\n| CC         | GO:0016234   | Inclusion body                                                                                    | 3/24        | 71/19,886  | 8.3646E − 05 |  0.0124633  | 0.00783634 |\n| CC         | GO:0005776   | Autophagosome                                                                                     | 3/24        | 116/19,886 | 0.00035796   |  0.026668   | 0.0167676  |\n| CC         | GO:0016235   | Aggresome                                                                                         | 2/24        | 35/19,886  | 0.00081062   |  0.0402608  | 0.0253141  |\n| MF         | GO:0031625   | Ubiquitin protein ligase binding                                                                  | 6/24        | 308/18,496 | 2.1231E − 06 |  0.00027308 | 0.00015794 |\n| MF         | GO:0044389   | Ubiquitin-like protein ligase binding                                                             | 6/24        | 327/18,496 | 3.0008E − 06 |  0.00027308 | 0.00015794 |\n| MF         | GO:0035259   | Nuclear glucocorticoid receptor binding                                                           | 2/24        | 12/18,496  | 0.00010566   |  0.00567707 | 0.00328344 |\n| MF         | GO:0008429   | Phosphatidylethanolamine binding                                                                  | 2/24        | 13/18,496  | 0.00012477   |  0.00567707 | 0.00328344 |\n| MF         | GO:0140297   | DNA-binding transcription factor binding                                                          | 5/24        | 477/18,496 | 0.00031642   |  0.0102643  | 0.00593653 |\n| KEGG       | hsa05418     | Fluid shear stress and atherosclerosis                                                            | 5/19        | 141/8875   | 9.1637E − 06 |  0.00113629 | 0.00093566 |\n| KEGG       | hsa04621     | NOD-like receptor signaling pathway                                                               | 5/19        | 189/8875   | 3.7893E − 05 |  0.00234938 | 0.00193455 |\n| KEGG       | hsa04137     | Mitophagy—animal                                                                                  | 4/19        | 105/8875   | 6.2543E − 05 |  0.00258512 | 0.00212866 |\n| KEGG       | hsa04140     | Autophagy—animal                                                                                  | 4/19        | 169/8875   | 0.00039331   |  0.0121927  | 0.0100398  |\n| KEGG       | hsa05131     | Shigellosis                                                                                       | 4/19        | 250/8875   | 0.00170627   |  0.0423156  | 0.0348439  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 13,
+        "caption": "Table 3. Results of GSEA for GSE135917. GSEA Gene Set Enrichment Analysis.",
+        "row_count": 20,
+        "column_count": 7,
+        "columns": [
+          "ID",
+          "Set size",
+          "Enrichment score",
+          "NES",
+          "p value",
+          "p. adjust",
+          "q value"
+        ],
+        "rows": [
+          {
+            "ID": "REACTOME_NEGATIVE_REGULATION_OF_NOTCH4_SIGNALING",
+            "Set size": "48",
+            "Enrichment score": "0.714747",
+            "NES": "3.500093",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_AUF1_HNRNP_D0_BINDS_AND_DESTABILIZES_MRNA",
+            "Set size": "48",
+            "Enrichment score": "0.663494",
+            "NES": "3.249106",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_HEDGEHOG_LIGAND_BIOGENESIS",
+            "Set size": "59",
+            "Enrichment score": "0.57964",
+            "NES": "3.022846",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_METABOLISM_OF_POLYAMINES",
+            "Set size": "55",
+            "Enrichment score": "0.617571",
+            "NES": "2.995692",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_CELLULAR_RESPONSE_TO_HYPOXIA",
+            "Set size": "67",
+            "Enrichment score": "0.562945",
+            "NES": "2.97897",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_REGULATION_OF_PTEN_STABILITY_AND_ACTIVITY",
+            "Set size": "63",
+            "Enrichment score": "0.579141",
+            "NES": "2.972406",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "WP_INHIBITION_OF_EXOSOME_BIOGENESIS_AND_SECRETION_BY_MANUMYCIN_A_ IN_CRPC_CELLS",
+            "Set size": "17",
+            "Enrichment score": "0.762878",
+            "NES": "2.923725",
+            "p value": "2.29E − 07",
+            "p. adjust": "7.82E − 06",
+            "q value": "5.40E − 06"
+          },
+          {
+            "ID": "REACTOME_STABILIZATION_OF_P53",
+            "Set size": "50",
+            "Enrichment score": "0.60138",
+            "NES": "2.855201",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_REGULATION_OF_MRNA_STABILITY_BY_PROTEINS_THAT_BIND_AU_ RICH_ELEMENTS",
+            "Set size": "77",
+            "Enrichment score": "0.547256",
+            "NES": "2.83186",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "REACTOME_SIGNALING_BY_NOTCH4",
+            "Set size": "75",
+            "Enrichment score": "0.558014",
+            "NES": "2.831114",
+            "p value": "1.00E − 10",
+            "p. adjust": "7.06E − 09",
+            "q value": "4.87E − 09"
+          },
+          {
+            "ID": "WP_GLYCOLYSIS_IN_SENESCENCE",
+            "Set size": "11",
+            "Enrichment score": "0.831112",
+            "NES": "2.723285",
+            "p value": "3.93E − 06",
+            "p. adjust": "9.26E − 05",
+            "q value": "6.38E − 05"
+          },
+          {
+            "ID": "WP_OXIDATIVE_PHOSPHORYLATION",
+            "Set size": "37",
+            "Enrichment score": "0.563414",
+            "NES": "2.595978",
+            "p value": "2.18E − 07",
+            "p. adjust": "7.70E − 06",
+            "q value": "5.31E − 06"
+          },
+          {
+            "ID": "WP_EXERCISEINDUCED_CIRCADIAN_REGULATION",
+            "Set size": "42",
+            "Enrichment score": "0.509185",
+            "NES": "2.484184",
+            "p value": "8.60E − 07",
+            "p. adjust": "2.63E − 05",
+            "q value": "1.81E − 05"
+          },
+          {
+            "ID": "WP_MITOCHONDRIAL_LONG_CHAIN_FATTY_ACID_BETAOXIDATION",
+            "Set size": "17",
+            "Enrichment score": "0.632757",
+            "NES": "2.42504",
+            "p value": "5.80E − 05",
+            "p. adjust": "0.000824",
+            "q value": "0.000568"
+          },
+          {
+            "ID": "WP_HOSTPATHOGEN_INTERACTION_OF_HUMAN_CORONAVIRUSES_AUTOPHAGY",
+            "Set size": "19",
+            "Enrichment score": "0.605215",
+            "NES": "2.404119",
+            "p value": "6.13E − 05",
+            "p. adjust": "0.000855",
+            "q value": "0.00059"
+          },
+          {
+            "ID": "REACTOME_SELECTIVE_AUTOPHAGY",
+            "Set size": "66",
+            "Enrichment score": "0.448255",
+            "NES": "2.385601",
+            "p value": "3.05E − 08",
+            "p. adjust": "1.33E − 06",
+            "q value": "9.15E − 07"
+          },
+          {
+            "ID": "WP_METABOLIC_REPROGRAMMING_IN_COLON_CANCER",
+            "Set size": "37",
+            "Enrichment score": "0.511911",
+            "NES": "2.358671",
+            "p value": "5.46E − 06",
+            "p. adjust": "0.000122",
+            "q value": "8.43E − 05"
+          },
+          {
+            "ID": "PID_TGFBR_PATHWAY",
+            "Set size": "49",
+            "Enrichment score": "0.467776",
+            "NES": "2.290069",
+            "p value": "6.53E − − 07",
+            "p. adjust": "2.08E − 05",
+            "q value": "1.43E − 05"
+          },
+          {
+            "ID": "REACTOME_TP53_REGULATES_METABOLIC_GENES",
+            "Set size": "80",
+            "Enrichment score": "0.426929",
+            "NES": "2.278438",
+            "p value": "9.56E − 09",
+            "p. adjust": "4.80E − 07",
+            "q value": "3.31E − 07"
+          },
+          {
+            "ID": "REACTOME_CHAPERONE_MEDIATED_AUTOPHAGY",
+            "Set size": "20",
+            "Enrichment score": "0.56754",
+            "NES": "2.251265",
+            "p value": "0.000213",
+            "p. adjust": "0.002345",
+            "q value": "0.001618"
+          }
+        ],
+        "markdown": "| ID                                                                              |   Set size |   Enrichment score |     NES | p value      | p. adjust   | q value    |\n|:--------------------------------------------------------------------------------|-----------:|-------------------:|--------:|:-------------|:------------|:-----------|\n| REACTOME_NEGATIVE_REGULATION_OF_NOTCH4_SIGNALING                                |         48 |           0.714747 | 3.50009 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_AUF1_HNRNP_D0_BINDS_AND_DESTABILIZES_MRNA                              |         48 |           0.663494 | 3.24911 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_HEDGEHOG_LIGAND_BIOGENESIS                                             |         59 |           0.57964  | 3.02285 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_METABOLISM_OF_POLYAMINES                                               |         55 |           0.617571 | 2.99569 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_CELLULAR_RESPONSE_TO_HYPOXIA                                           |         67 |           0.562945 | 2.97897 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_REGULATION_OF_PTEN_STABILITY_AND_ACTIVITY                              |         63 |           0.579141 | 2.97241 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| WP_INHIBITION_OF_EXOSOME_BIOGENESIS_AND_SECRETION_BY_MANUMYCIN_A_ IN_CRPC_CELLS |         17 |           0.762878 | 2.92373 | 2.29E − 07   | 7.82E − 06  | 5.40E − 06 |\n| REACTOME_STABILIZATION_OF_P53                                                   |         50 |           0.60138  | 2.8552  | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_REGULATION_OF_MRNA_STABILITY_BY_PROTEINS_THAT_BIND_AU_ RICH_ELEMENTS   |         77 |           0.547256 | 2.83186 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| REACTOME_SIGNALING_BY_NOTCH4                                                    |         75 |           0.558014 | 2.83111 | 1.00E − 10   | 7.06E − 09  | 4.87E − 09 |\n| WP_GLYCOLYSIS_IN_SENESCENCE                                                     |         11 |           0.831112 | 2.72329 | 3.93E − 06   | 9.26E − 05  | 6.38E − 05 |\n| WP_OXIDATIVE_PHOSPHORYLATION                                                    |         37 |           0.563414 | 2.59598 | 2.18E − 07   | 7.70E − 06  | 5.31E − 06 |\n| WP_EXERCISEINDUCED_CIRCADIAN_REGULATION                                         |         42 |           0.509185 | 2.48418 | 8.60E − 07   | 2.63E − 05  | 1.81E − 05 |\n| WP_MITOCHONDRIAL_LONG_CHAIN_FATTY_ACID_BETAOXIDATION                            |         17 |           0.632757 | 2.42504 | 5.80E − 05   | 0.000824    | 0.000568   |\n| WP_HOSTPATHOGEN_INTERACTION_OF_HUMAN_CORONAVIRUSES_AUTOPHAGY                    |         19 |           0.605215 | 2.40412 | 6.13E − 05   | 0.000855    | 0.00059    |\n| REACTOME_SELECTIVE_AUTOPHAGY                                                    |         66 |           0.448255 | 2.3856  | 3.05E − 08   | 1.33E − 06  | 9.15E − 07 |\n| WP_METABOLIC_REPROGRAMMING_IN_COLON_CANCER                                      |         37 |           0.511911 | 2.35867 | 5.46E − 06   | 0.000122    | 8.43E − 05 |\n| PID_TGFBR_PATHWAY                                                               |         49 |           0.467776 | 2.29007 | 6.53E − − 07 | 2.08E − 05  | 1.43E − 05 |\n| REACTOME_TP53_REGULATES_METABOLIC_GENES                                         |         80 |           0.426929 | 2.27844 | 9.56E − 09   | 4.80E − 07  | 3.31E − 07 |\n| REACTOME_CHAPERONE_MEDIATED_AUTOPHAGY                                           |         20 |           0.56754  | 2.25127 | 0.000213     | 0.002345    | 0.001618   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          13
+        ]
+      },
+      {
+        "table_index": 4,
+        "page": 13,
+        "caption": "Table 4. Results of GSVA for GSE135917. GSVA Gene Set Variation Analysis.",
+        "row_count": 20,
+        "column_count": 7,
+        "columns": [
+          "Pathway",
+          "logFC",
+          "AveExpr",
+          "t",
+          "P.Value",
+          "adj.P.Val",
+          "B"
+        ],
+        "rows": [
+          {
+            "Pathway": "BIOCARTA RAB PATHWAY",
+            "logFC": "1.079768",
+            "AveExpr": "0.066141",
+            "t": "5.949468",
+            "P.Value": "1.15E − 07",
+            "adj.P.Val": "0.00034",
+            "B": "7.42047"
+          },
+          {
+            "Pathway": "WP GLYCOLYSIS IN SENESCENCE",
+            "logFC": "1.06765",
+            "AveExpr": "0.02067",
+            "t": "5.040783",
+            "P.Value": "3.90E − 06",
+            "adj.P.Val": "0.001433",
+            "B": "4.179241"
+          },
+          {
+            "Pathway": "WP INHIBITION OF EXOSOME BIOGENESIS AND SECRETION BY MANUMYCIN A IN CRPC CELLS",
+            "logFC": "0.974077",
+            "AveExpr": "0.052636",
+            "t": "5.049403",
+            "P.Value": "3.77E − 06",
+            "adj.P.Val": "0.001433",
+            "B": "4.209079"
+          },
+          {
+            "Pathway": "KEGG MEDICUS PATHOGEN ESCHERICHIA MAP TO CDC42 SIGNALING PATHWAY",
+            "logFC": "0.973228",
+            "AveExpr": "0.058677",
+            "t": "5.205807",
+            "P.Value": "2.09E − 06",
+            "adj.P.Val": "0.001281",
+            "B": "4.753916"
+          },
+          {
+            "Pathway": "REACTOME FORMATION OF APOPTOSOME",
+            "logFC": "0.965004",
+            "AveExpr": "0.035656",
+            "t": "4.895371",
+            "P.Value": "6.71E − 06",
+            "adj.P.Val": "0.0015",
+            "B": "3.679145"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT SNCA TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION",
+            "logFC": "0.964754",
+            "AveExpr": "0.047436",
+            "t": "4.88058",
+            "P.Value": "7.09E − 06",
+            "adj.P.Val": "0.0015",
+            "B": "3.628623"
+          },
+          {
+            "Pathway": "KEGG MEDICUS PATHOGEN ESCHERICHIA ESPT TO RAC SIGNALING PATHWAY",
+            "logFC": "0.953805",
+            "AveExpr": "0.048337",
+            "t": "5.165818",
+            "P.Value": "2.43E − 06",
+            "adj.P.Val": "0.001281",
+            "B": "4.613998"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT SCRAPIE CONFORMATION PRPSC TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION",
+            "logFC": "0.944379",
+            "AveExpr": "0.041572",
+            "t": "4.767574",
+            "P.Value": "1.08E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "3.244876"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT ABETA TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION",
+            "logFC": "0.940035",
+            "AveExpr": "0.04027",
+            "t": "4.786796",
+            "P.Value": "1.00E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "3.309867"
+          },
+          {
+            "Pathway": "REACTOME CYTOCHROME C MEDIATED APOPTOTIC RESPONSE",
+            "logFC": "0.933837",
+            "AveExpr": "0.032691",
+            "t": "4.876091",
+            "P.Value": "7.21E − 06",
+            "adj.P.Val": "0.0015",
+            "B": "3.613305"
+          },
+          {
+            "Pathway": "WP AEROBIC GLYCOLYSIS",
+            "logFC": "0.929722",
+            "AveExpr": "0.051353",
+            "t": "4.42009",
+            "P.Value": "3.79E − 05",
+            "adj.P.Val": "0.001631",
+            "B": "2.091638"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT ABETA TO VGCC CA2 APOPTOTIC PATHWAY N01006",
+            "logFC": "0.919694",
+            "AveExpr": "0.038965",
+            "t": "4.305127",
+            "P.Value": "5.70E − 05",
+            "adj.P.Val": "0.001738",
+            "B": "1.719822"
+          },
+          {
+            "Pathway": "KEGG MEDICUS REFERENCE COPII VESICLE FORMATION",
+            "logFC": "0.915206",
+            "AveExpr": "0.041616",
+            "t": "4.498387",
+            "P.Value": "2.87E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "2.347748"
+          },
+          {
+            "Pathway": "KEGG MEDICUS PATHOGEN HCMV GB TO PDGFR RAS ERK SIGNALING PATHWAY",
+            "logFC": "0.908566",
+            "AveExpr": "0.053111",
+            "t": "4.675744",
+            "P.Value": "1.51E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "2.936054"
+          },
+          {
+            "Pathway": "BIOCARTA PROTEASOME PATHWAY",
+            "logFC": "0.903748",
+            "AveExpr": "0.017614",
+            "t": "4.393685",
+            "P.Value": "4.17E − 05",
+            "adj.P.Val": "0.001643",
+            "B": "2.005787"
+          },
+          {
+            "Pathway": "WP GLUTATHIONE METABOLISM",
+            "logFC": "0.886324",
+            "AveExpr": "0.057854",
+            "t": "4.551209",
+            "P.Value": "2.37E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "2.521802"
+          },
+          {
+            "Pathway": "KEGG MEDICUS PATHOGEN SHIGELLA IPAC TO ACTIN SIGNALING PATHWAY",
+            "logFC": "0.884306",
+            "AveExpr": "0.03061",
+            "t": "4.6392",
+            "P.Value": "1.72E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "2.81394"
+          },
+          {
+            "Pathway": "KEGG MEDICUS REFERENCE BETA OXIDATION",
+            "logFC": "0.882811",
+            "AveExpr": "0.057356",
+            "t": "4.028536",
+            "P.Value": "0.000148",
+            "adj.P.Val": "0.002283",
+            "B": "0.847335"
+          },
+          {
+            "Pathway": "REACTOME ANTIGEN PRESENTATION FOLDING ASSEMBLY AND PEPTIDE LOADING OF CLASS I MHC",
+            "logFC": "0.876905",
+            "AveExpr": "0.02016",
+            "t": "4.631794",
+            "P.Value": "1.77E − 05",
+            "adj.P.Val": "0.001538",
+            "B": "2.789247"
+          },
+          {
+            "Pathway": "KEGG MEDICUS REFERENCE EGF EGFR RAS RALGDS SIGNALING PATHWAY",
+            "logFC": "0.875816",
+            "AveExpr": "0.040582",
+            "t": "5.146512",
+            "P.Value": "2.61E − 06",
+            "adj.P.Val": "0.001281",
+            "B": "4.546597"
+          }
+        ],
+        "markdown": "| Pathway                                                                                             |    logFC |   AveExpr |       t | P.Value    |   adj.P.Val |        B |\n|:----------------------------------------------------------------------------------------------------|---------:|----------:|--------:|:-----------|------------:|---------:|\n| BIOCARTA RAB PATHWAY                                                                                | 1.07977  |  0.066141 | 5.94947 | 1.15E − 07 |    0.00034  | 7.42047  |\n| WP GLYCOLYSIS IN SENESCENCE                                                                         | 1.06765  |  0.02067  | 5.04078 | 3.90E − 06 |    0.001433 | 4.17924  |\n| WP INHIBITION OF EXOSOME BIOGENESIS AND SECRETION BY MANUMYCIN A IN CRPC CELLS                      | 0.974077 |  0.052636 | 5.0494  | 3.77E − 06 |    0.001433 | 4.20908  |\n| KEGG MEDICUS PATHOGEN ESCHERICHIA MAP TO CDC42 SIGNALING PATHWAY                                    | 0.973228 |  0.058677 | 5.20581 | 2.09E − 06 |    0.001281 | 4.75392  |\n| REACTOME FORMATION OF APOPTOSOME                                                                    | 0.965004 |  0.035656 | 4.89537 | 6.71E − 06 |    0.0015   | 3.67915  |\n| KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT SNCA TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION  | 0.964754 |  0.047436 | 4.88058 | 7.09E − 06 |    0.0015   | 3.62862  |\n| KEGG MEDICUS PATHOGEN ESCHERICHIA ESPT TO RAC SIGNALING PATHWAY                                     | 0.953805 |  0.048337 | 5.16582 | 2.43E − 06 |    0.001281 | 4.614    |\n| KEGG MEDICUS VARIANT SCRAPIE CONFORMATION PRPSC TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION     | 0.944379 |  0.041572 | 4.76757 | 1.08E − 05 |    0.001538 | 3.24488  |\n| KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT ABETA TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION | 0.940035 |  0.04027  | 4.7868  | 1.00E − 05 |    0.001538 | 3.30987  |\n| REACTOME CYTOCHROME C MEDIATED APOPTOTIC RESPONSE                                                   | 0.933837 |  0.032691 | 4.87609 | 7.21E − 06 |    0.0015   | 3.6133   |\n| WP AEROBIC GLYCOLYSIS                                                                               | 0.929722 |  0.051353 | 4.42009 | 3.79E − 05 |    0.001631 | 2.09164  |\n| KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT ABETA TO VGCC CA2 APOPTOTIC PATHWAY N01006            | 0.919694 |  0.038965 | 4.30513 | 5.70E − 05 |    0.001738 | 1.71982  |\n| KEGG MEDICUS REFERENCE COPII VESICLE FORMATION                                                      | 0.915206 |  0.041616 | 4.49839 | 2.87E − 05 |    0.001538 | 2.34775  |\n| KEGG MEDICUS PATHOGEN HCMV GB TO PDGFR RAS ERK SIGNALING PATHWAY                                    | 0.908566 |  0.053111 | 4.67574 | 1.51E − 05 |    0.001538 | 2.93605  |\n| BIOCARTA PROTEASOME PATHWAY                                                                         | 0.903748 |  0.017614 | 4.39368 | 4.17E − 05 |    0.001643 | 2.00579  |\n| WP GLUTATHIONE METABOLISM                                                                           | 0.886324 |  0.057854 | 4.55121 | 2.37E − 05 |    0.001538 | 2.5218   |\n| KEGG MEDICUS PATHOGEN SHIGELLA IPAC TO ACTIN SIGNALING PATHWAY                                      | 0.884306 |  0.03061  | 4.6392  | 1.72E − 05 |    0.001538 | 2.81394  |\n| KEGG MEDICUS REFERENCE BETA OXIDATION                                                               | 0.882811 |  0.057356 | 4.02854 | 0.000148   |    0.002283 | 0.847335 |\n| REACTOME ANTIGEN PRESENTATION FOLDING ASSEMBLY AND PEPTIDE LOADING OF CLASS I MHC                   | 0.876905 |  0.02016  | 4.63179 | 1.77E − 05 |    0.001538 | 2.78925  |\n| KEGG MEDICUS REFERENCE EGF EGFR RAS RALGDS SIGNALING PATHWAY                                        | 0.875816 |  0.040582 | 5.14651 | 2.61E − 06 |    0.001281 | 4.5466   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          13
+        ]
+      },
+      {
+        "table_index": 5,
+        "page": 20,
+        "caption": "Table 5. Results of GSEA for risk groups. GSEA Gene Set Enrichment Analysis.",
+        "row_count": 20,
+        "column_count": 7,
+        "columns": [
+          "ID",
+          "Set Enrichment :: Size",
+          "Set Enrichment :: Score",
+          "NES",
+          "pvalue",
+          "p.adjust",
+          "qvalue"
+        ],
+        "rows": [
+          {
+            "ID": "REACTOME_NEGATIVE_REGULATION_OF_NOTCH4_SIGNALING",
+            "Set Enrichment :: Size": "48",
+            "Set Enrichment :: Score": "0.720522",
+            "NES": "3.695955",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_AUF1_HNRNP_D0_BINDS_AND_DESTABILIZES_MRNA",
+            "Set Enrichment :: Size": "48",
+            "Set Enrichment :: Score": "0.689892",
+            "NES": "3.538839",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "BYSTROEM_CORRELATED_WITH_IL5_DN",
+            "Set Enrichment :: Size": "57",
+            "Set Enrichment :: Score": "0.58871",
+            "NES": "3.283267",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_REGULATION_OF_PTEN_STABILITY_AND_ACTIVITY",
+            "Set Enrichment :: Size": "63",
+            "Set Enrichment :: Score": "0.606667",
+            "NES": "3.212892",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_METABOLISM_OF_POLYAMINES",
+            "Set Enrichment :: Size": "55",
+            "Set Enrichment :: Score": "0.594897",
+            "NES": "3.209871",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_STABILIZATION_OF_P53",
+            "Set Enrichment :: Size": "50",
+            "Set Enrichment :: Score": "0.611983",
+            "NES": "3.207074",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_SIGNALING_BY_NOTCH4",
+            "Set Enrichment :: Size": "75",
+            "Set Enrichment :: Score": "0.563487",
+            "NES": "3.201288",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_HEDGEHOG_LIGAND_BIOGENESIS",
+            "Set Enrichment :: Size": "59",
+            "Set Enrichment :: Score": "0.562063",
+            "NES": "3.198313",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_CELLULAR_RESPONSE_TO_HYPOXIA",
+            "Set Enrichment :: Size": "67",
+            "Set Enrichment :: Score": "0.5642",
+            "NES": "3.139325",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "REACTOME_REGULATION_OF_MRNA_STABILITY_BY_PROTEINS_THAT_BIND_AU_ RICH_ELEMENTS",
+            "Set Enrichment :: Size": "77",
+            "Set Enrichment :: Score": "0.545974",
+            "NES": "3.099099",
+            "pvalue": "1.00E − 10",
+            "p.adjust": "6.44E − 09",
+            "qvalue": "4.56E − 09"
+          },
+          {
+            "ID": "WP_MITOCHONDRIAL_FATTY_ACID_OXIDATION_DISORDERS",
+            "Set Enrichment :: Size": "19",
+            "Set Enrichment :: Score": "0.763648",
+            "NES": "3.007781",
+            "pvalue": "2.41E − 08",
+            "p.adjust": "9.16E − 07",
+            "qvalue": "6.50E − 07"
+          },
+          {
+            "ID": "WP_FATTY_ACID_BIOSYNTHESIS",
+            "Set Enrichment :: Size": "21",
+            "Set Enrichment :: Score": "0.744851",
+            "NES": "2.973303",
+            "pvalue": "2.98E − 08",
+            "p.adjust": "1.10E − 06",
+            "qvalue": "7.80E − 07"
+          },
+          {
+            "ID": "RAHMAN_TP53_TARGETS_PHOSPHORYLATED",
+            "Set Enrichment :: Size": "17",
+            "Set Enrichment :: Score": "0.782156",
+            "NES": "2.916072",
+            "pvalue": "1.04E − 07",
+            "p.adjust": "3.48E − 06",
+            "qvalue": "2.47E − 06"
+          },
+          {
+            "ID": "WP_METABOLIC_REPROGRAMMING_IN_COLON_CANCER",
+            "Set Enrichment :: Size": "37",
+            "Set Enrichment :: Score": "0.576786",
+            "NES": "2.842185",
+            "pvalue": "4.60E − 08",
+            "p.adjust": "1.63E − 06",
+            "qvalue": "1.15E − 06"
+          },
+          {
+            "ID": "SAKAI_TUMOR_INFILTRATING_MONOCYTES_DN",
+            "Set Enrichment :: Size": "72",
+            "Set Enrichment :: Score": "0.489578",
+            "NES": "2.833951",
+            "pvalue": "1.13E − 10",
+            "p.adjust": "7.05E − 09",
+            "qvalue": "5.00E − 09"
+          },
+          {
+            "ID": "REACTOME_PYRUVATE_METABOLISM_AND_CITRIC_ACID_TCA_CYCLE",
+            "Set Enrichment :: Size": "54",
+            "Set Enrichment :: Score": "0.511493",
+            "NES": "2.808144",
+            "pvalue": "5.08E − 09",
+            "p.adjust": "2.25E − 07",
+            "qvalue": "1.60E − 07"
+          },
+          {
+            "ID": "WP_MITOCHONDRIAL_LONG_CHAIN_FATTY_ACID_BETA_OXIDATION",
+            "Set Enrichment :: Size": "17",
+            "Set Enrichment :: Score": "0.735278",
+            "NES": "2.741301",
+            "pvalue": "1.26E − 06",
+            "p.adjust": "3.06E − 05",
+            "qvalue": "2.17E − 05"
+          },
+          {
+            "ID": "GENTILE_UV_LOW_DOSE_DN",
+            "Set Enrichment :: Size": "60",
+            "Set Enrichment :: Score": "0.49164",
+            "NES": "2.737177",
+            "pvalue": "4.56E − 09",
+            "p.adjust": "2.07E − 07",
+            "qvalue": "1.47E − 07"
+          },
+          {
+            "ID": "WP_FATTY_ACID_BETA_OXIDATION",
+            "Set Enrichment :: Size": "30",
+            "Set Enrichment :: Score": "0.601567",
+            "NES": "2.719223",
+            "pvalue": "2.90E − 07",
+            "p.adjust": "8.64E − 06",
+            "qvalue": "6.12E − 06"
+          },
+          {
+            "ID": "MILI_PSEUDOPODIA",
+            "Set Enrichment :: Size": "39",
+            "Set Enrichment :: Score": "0.532567",
+            "NES": "2.703576",
+            "pvalue": "3.17E − 07",
+            "p.adjust": "9.36E − 06",
+            "qvalue": "6.63E − 06"
+          }
+        ],
+        "markdown": "| ID                                                                            |   Set Enrichment :: Size |   Set Enrichment :: Score |     NES | pvalue     | p.adjust   | qvalue     |\n|:------------------------------------------------------------------------------|-------------------------:|--------------------------:|--------:|:-----------|:-----------|:-----------|\n| REACTOME_NEGATIVE_REGULATION_OF_NOTCH4_SIGNALING                              |                       48 |                  0.720522 | 3.69596 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_AUF1_HNRNP_D0_BINDS_AND_DESTABILIZES_MRNA                            |                       48 |                  0.689892 | 3.53884 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| BYSTROEM_CORRELATED_WITH_IL5_DN                                               |                       57 |                  0.58871  | 3.28327 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_REGULATION_OF_PTEN_STABILITY_AND_ACTIVITY                            |                       63 |                  0.606667 | 3.21289 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_METABOLISM_OF_POLYAMINES                                             |                       55 |                  0.594897 | 3.20987 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_STABILIZATION_OF_P53                                                 |                       50 |                  0.611983 | 3.20707 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_SIGNALING_BY_NOTCH4                                                  |                       75 |                  0.563487 | 3.20129 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_HEDGEHOG_LIGAND_BIOGENESIS                                           |                       59 |                  0.562063 | 3.19831 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_CELLULAR_RESPONSE_TO_HYPOXIA                                         |                       67 |                  0.5642   | 3.13932 | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| REACTOME_REGULATION_OF_MRNA_STABILITY_BY_PROTEINS_THAT_BIND_AU_ RICH_ELEMENTS |                       77 |                  0.545974 | 3.0991  | 1.00E − 10 | 6.44E − 09 | 4.56E − 09 |\n| WP_MITOCHONDRIAL_FATTY_ACID_OXIDATION_DISORDERS                               |                       19 |                  0.763648 | 3.00778 | 2.41E − 08 | 9.16E − 07 | 6.50E − 07 |\n| WP_FATTY_ACID_BIOSYNTHESIS                                                    |                       21 |                  0.744851 | 2.9733  | 2.98E − 08 | 1.10E − 06 | 7.80E − 07 |\n| RAHMAN_TP53_TARGETS_PHOSPHORYLATED                                            |                       17 |                  0.782156 | 2.91607 | 1.04E − 07 | 3.48E − 06 | 2.47E − 06 |\n| WP_METABOLIC_REPROGRAMMING_IN_COLON_CANCER                                    |                       37 |                  0.576786 | 2.84219 | 4.60E − 08 | 1.63E − 06 | 1.15E − 06 |\n| SAKAI_TUMOR_INFILTRATING_MONOCYTES_DN                                         |                       72 |                  0.489578 | 2.83395 | 1.13E − 10 | 7.05E − 09 | 5.00E − 09 |\n| REACTOME_PYRUVATE_METABOLISM_AND_CITRIC_ACID_TCA_CYCLE                        |                       54 |                  0.511493 | 2.80814 | 5.08E − 09 | 2.25E − 07 | 1.60E − 07 |\n| WP_MITOCHONDRIAL_LONG_CHAIN_FATTY_ACID_BETA_OXIDATION                         |                       17 |                  0.735278 | 2.7413  | 1.26E − 06 | 3.06E − 05 | 2.17E − 05 |\n| GENTILE_UV_LOW_DOSE_DN                                                        |                       60 |                  0.49164  | 2.73718 | 4.56E − 09 | 2.07E − 07 | 1.47E − 07 |\n| WP_FATTY_ACID_BETA_OXIDATION                                                  |                       30 |                  0.601567 | 2.71922 | 2.90E − 07 | 8.64E − 06 | 6.12E − 06 |\n| MILI_PSEUDOPODIA                                                              |                       39 |                  0.532567 | 2.70358 | 3.17E − 07 | 9.36E − 06 | 6.63E − 06 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          20
+        ]
+      },
+      {
+        "table_index": 6,
+        "page": 20,
+        "caption": "Table 6. Results of GSVA for risk groups. GSVA Gene Set Variation Analysis.",
+        "row_count": 20,
+        "column_count": 7,
+        "columns": [
+          "Pathway",
+          "logFC",
+          "AveExpr",
+          "t",
+          "P.Value",
+          "adj.P.Val",
+          "B"
+        ],
+        "rows": [
+          {
+            "Pathway": "REACTOME CRISTAE FORMATION",
+            "logFC": "1.471968",
+            "AveExpr": "0.015666",
+            "t": "11.69313",
+            "P.Value": "1.30E − 15",
+            "adj.P.Val": "3.81E − 12",
+            "B": "25.19441"
+          },
+          {
+            "Pathway": "REACTOME INHIBITION OF REPLICATION INITIATION OF DAMAGED DNA BY RB1 E2F1",
+            "logFC": "1.334985",
+            "AveExpr": "0.03068",
+            "t": "9.998795",
+            "P.Value": "2.72E − 13",
+            "adj.P.Val": "4.00E − 10",
+            "B": "20.06288"
+          },
+          {
+            "Pathway": "REACTOME MASTL FACILITATES MITOTIC PROGRESSION",
+            "logFC": "1.295186",
+            "AveExpr": "− 0.03711",
+            "t": "8.783679",
+            "P.Value": "1.56E − 11",
+            "adj.P.Val": "7.63E − 09",
+            "B": "16.15048"
+          },
+          {
+            "Pathway": "REACTOME ANTIGEN PRESENTATION FOLDING ASSEMBLY AND PEPTIDE LOADING OF CLASS I MHC",
+            "logFC": "1.268389",
+            "AveExpr": "0.003516",
+            "t": "9.385102",
+            "P.Value": "2.05E − 12",
+            "adj.P.Val": "2.02E − 09",
+            "B": "18.10924"
+          },
+          {
+            "Pathway": "REACTOME FORMATION OF APOPTOSOME",
+            "logFC": "1.230863",
+            "AveExpr": "0.07582",
+            "t": "6.873592",
+            "P.Value": "1.18E − 08",
+            "adj.P.Val": "4.09E − 07",
+            "B": "9.714707"
+          },
+          {
+            "Pathway": "REACTOME CYTOCHROME C MEDIATED APOPTOTIC RESPONSE",
+            "logFC": "1.2014",
+            "AveExpr": "0.063149",
+            "t": "7.197628",
+            "P.Value": "3.78E − 09",
+            "adj.P.Val": "2.37E − 07",
+            "B": "10.82135"
+          },
+          {
+            "Pathway": "REACTOME AUF1 HNRNP D0 BINDS AND DESTABILIZES MRNA",
+            "logFC": "1.19906",
+            "AveExpr": "0.037314",
+            "t": "8.503524",
+            "P.Value": "4.05E − 11",
+            "adj.P.Val": "1.32E − 08",
+            "B": "15.22453"
+          },
+          {
+            "Pathway": "REACTOME CITRIC ACID CYCLE TCA CYCLE",
+            "logFC": "1.194209",
+            "AveExpr": "0.033752",
+            "t": "7.549376",
+            "P.Value": "1.10E − 09",
+            "adj.P.Val": "9.99E − 08",
+            "B": "12.01842"
+          },
+          {
+            "Pathway": "KEGG MEDICUS REFERENCE COPII VESICLE FORMATION",
+            "logFC": "1.187721",
+            "AveExpr": "0.006464",
+            "t": "6.742208",
+            "P.Value": "1.88E − 08",
+            "adj.P.Val": "5.58E − 07",
+            "B": "9.265489"
+          },
+          {
+            "Pathway": "WP TCA CYCLE AKA KREBS OR CITRIC ACID CYCLE",
+            "logFC": "1.186349",
+            "AveExpr": "0.033107",
+            "t": "7.018335",
+            "P.Value": "7.10E − 09",
+            "adj.P.Val": "2.97E − 07",
+            "B": "10.20934"
+          },
+          {
+            "Pathway": "BIOCARTA EIF PATHWAY",
+            "logFC": "1.185903",
+            "AveExpr": "0.022711",
+            "t": "7.516572",
+            "P.Value": "1.24E − 09",
+            "adj.P.Val": "9.99E − 08",
+            "B": "11.90704"
+          },
+          {
+            "Pathway": "WP INHIBITION OF EXOSOME BIOGENESIS AND SECRETION BY MANUMYCIN A IN CRPC CELLS",
+            "logFC": "1.178824",
+            "AveExpr": "0.070092",
+            "t": "6.897002",
+            "P.Value": "1.09E − 08",
+            "adj.P.Val": "3.91E − 07",
+            "B": "9.794729"
+          },
+          {
+            "Pathway": "WP TGF SMAD SIGNALING PATHWAY",
+            "logFC": "1.166361",
+            "AveExpr": "0.042474",
+            "t": "6.994659",
+            "P.Value": "7.72E − 09",
+            "adj.P.Val": "3.01E − 07",
+            "B": "10.12846"
+          },
+          {
+            "Pathway": "KEGG MEDICUS REFERENCE ISOLEUCINE DEGRADATION",
+            "logFC": "1.15542",
+            "AveExpr": "0.078808",
+            "t": "5.736346",
+            "P.Value": "6.43E − 07",
+            "adj.P.Val": "7.48E − 06",
+            "B": "5.839578"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT ABETA TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION",
+            "logFC": "1.154583",
+            "AveExpr": "0.035962",
+            "t": "7.028966",
+            "P.Value": "6.84E − 09",
+            "adj.P.Val": "2.97E − 07",
+            "B": "10.24566"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT SOD1 TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION",
+            "logFC": "1.150939",
+            "AveExpr": "0.034851",
+            "t": "7.132982",
+            "P.Value": "4.74E − 09",
+            "adj.P.Val": "2.63E − 07",
+            "B": "10.6008"
+          },
+          {
+            "Pathway": "KEGG MEDICUS VARIANT SCRAPIE CONFORMATION PRPSC TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION",
+            "logFC": "1.149245",
+            "AveExpr": "0.034733",
+            "t": "6.954073",
+            "P.Value": "8.90E − 09",
+            "adj.P.Val": "3.36E − 07",
+            "B": "9.989785"
+          },
+          {
+            "Pathway": "WP PROTEASOME DEGRADATION",
+            "logFC": "1.146715",
+            "AveExpr": "0.002829",
+            "t": "8.56755",
+            "P.Value": "3.25E − 11",
+            "adj.P.Val": "1.19E − 08",
+            "B": "15.43685"
+          },
+          {
+            "Pathway": "WP TCA CYCLE AND DEFICIENCY OF PYRUVATE DEHYDROGENASE COMPLEX PDHC",
+            "logFC": "1.142976",
+            "AveExpr": "0.047393",
+            "t": "6.020713",
+            "P.Value": "2.38E − 07",
+            "adj.P.Val": "3.55E − 06",
+            "B": "6.80301"
+          },
+          {
+            "Pathway": "REACTOME PLATELET SENSITIZATION BY LDL",
+            "logFC": "1.13461",
+            "AveExpr": "0.023269",
+            "t": "8.991071",
+            "P.Value": "7.71E − 12",
+            "adj.P.Val": "4.83E − 09",
+            "B": "16.83058"
+          }
+        ],
+        "markdown": "| Pathway                                                                                             |   logFC | AveExpr   |        t | P.Value    | adj.P.Val   |        B |\n|:----------------------------------------------------------------------------------------------------|--------:|:----------|---------:|:-----------|:------------|---------:|\n| REACTOME CRISTAE FORMATION                                                                          | 1.47197 | 0.015666  | 11.6931  | 1.30E − 15 | 3.81E − 12  | 25.1944  |\n| REACTOME INHIBITION OF REPLICATION INITIATION OF DAMAGED DNA BY RB1 E2F1                            | 1.33499 | 0.03068   |  9.99879 | 2.72E − 13 | 4.00E − 10  | 20.0629  |\n| REACTOME MASTL FACILITATES MITOTIC PROGRESSION                                                      | 1.29519 | − 0.03711 |  8.78368 | 1.56E − 11 | 7.63E − 09  | 16.1505  |\n| REACTOME ANTIGEN PRESENTATION FOLDING ASSEMBLY AND PEPTIDE LOADING OF CLASS I MHC                   | 1.26839 | 0.003516  |  9.3851  | 2.05E − 12 | 2.02E − 09  | 18.1092  |\n| REACTOME FORMATION OF APOPTOSOME                                                                    | 1.23086 | 0.07582   |  6.87359 | 1.18E − 08 | 4.09E − 07  |  9.71471 |\n| REACTOME CYTOCHROME C MEDIATED APOPTOTIC RESPONSE                                                   | 1.2014  | 0.063149  |  7.19763 | 3.78E − 09 | 2.37E − 07  | 10.8214  |\n| REACTOME AUF1 HNRNP D0 BINDS AND DESTABILIZES MRNA                                                  | 1.19906 | 0.037314  |  8.50352 | 4.05E − 11 | 1.32E − 08  | 15.2245  |\n| REACTOME CITRIC ACID CYCLE TCA CYCLE                                                                | 1.19421 | 0.033752  |  7.54938 | 1.10E − 09 | 9.99E − 08  | 12.0184  |\n| KEGG MEDICUS REFERENCE COPII VESICLE FORMATION                                                      | 1.18772 | 0.006464  |  6.74221 | 1.88E − 08 | 5.58E − 07  |  9.26549 |\n| WP TCA CYCLE AKA KREBS OR CITRIC ACID CYCLE                                                         | 1.18635 | 0.033107  |  7.01834 | 7.10E − 09 | 2.97E − 07  | 10.2093  |\n| BIOCARTA EIF PATHWAY                                                                                | 1.1859  | 0.022711  |  7.51657 | 1.24E − 09 | 9.99E − 08  | 11.907   |\n| WP INHIBITION OF EXOSOME BIOGENESIS AND SECRETION BY MANUMYCIN A IN CRPC CELLS                      | 1.17882 | 0.070092  |  6.897   | 1.09E − 08 | 3.91E − 07  |  9.79473 |\n| WP TGF SMAD SIGNALING PATHWAY                                                                       | 1.16636 | 0.042474  |  6.99466 | 7.72E − 09 | 3.01E − 07  | 10.1285  |\n| KEGG MEDICUS REFERENCE ISOLEUCINE DEGRADATION                                                       | 1.15542 | 0.078808  |  5.73635 | 6.43E − 07 | 7.48E − 06  |  5.83958 |\n| KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT ABETA TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION | 1.15458 | 0.035962  |  7.02897 | 6.84E − 09 | 2.97E − 07  | 10.2457  |\n| KEGG MEDICUS VARIANT MUTATION CAUSED ABERRANT SOD1 TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION  | 1.15094 | 0.034851  |  7.13298 | 4.74E − 09 | 2.63E − 07  | 10.6008  |\n| KEGG MEDICUS VARIANT SCRAPIE CONFORMATION PRPSC TO 26 S PROTEASOME MEDIATED PROTEIN DEGRADATION     | 1.14925 | 0.034733  |  6.95407 | 8.90E − 09 | 3.36E − 07  |  9.98978 |\n| WP PROTEASOME DEGRADATION                                                                           | 1.14671 | 0.002829  |  8.56755 | 3.25E − 11 | 1.19E − 08  | 15.4368  |\n| WP TCA CYCLE AND DEFICIENCY OF PYRUVATE DEHYDROGENASE COMPLEX PDHC                                  | 1.14298 | 0.047393  |  6.02071 | 2.38E − 07 | 3.55E − 06  |  6.80301 |\n| REACTOME PLATELET SENSITIZATION BY LDL                                                              | 1.13461 | 0.023269  |  8.99107 | 7.71E − 12 | 4.83E − 09  | 16.8306  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  }
+}

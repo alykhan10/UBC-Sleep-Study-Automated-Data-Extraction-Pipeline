@@ -1,0 +1,355 @@
+{
+  "metadata": {
+    "paper_id": "KimJ_2009",
+    "title": "Increase in serum haptoglobin and apolipoprotein M in patients with obstructive sleep apnoea",
+    "authors": "Jinkwan Kim, Seunggwan Lee, Kwangho In, Jehyeong Kim, Sehwa You, Kyungho Kang, Jaejeong Sim, Sangyeub Lee, Daewui Yoon, Jungbok Lee, Chol Shin",
+    "year": 2009,
+    "doi": "10.1111/j.1365-2869.2008.00725.x",
+    "page_count": 8
+  },
+  "extraction": {
+    "paper_id": "KimJ_2009",
+    "source_file": "KimJ_2009.pdf",
+    "table_count": 4,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1 General characteristics of the study subjects",
+        "row_count": 14,
+        "column_count": 5,
+        "columns": [
+          "Column_1",
+          "Screened subjects :: OSA (n = 10)",
+          "Screened subjects :: Control (n = 10)",
+          "Total subjects :: OSA (N = 40)",
+          "Total subjects :: Control (N = 34)"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age (years)",
+            "Screened subjects :: OSA (n = 10)": "46.5 ± 3.4",
+            "Screened subjects :: Control (n = 10)": "44.6 ± 2.3",
+            "Total subjects :: OSA (N = 40)": "44.9 ± 4.1",
+            "Total subjects :: Control (N = 34)": "44.7 ± 2.8"
+          },
+          {
+            "Column_1": "Body mass index MI (kg m))",
+            "Screened subjects :: OSA (n = 10)": "27.8 ± 2.3",
+            "Screened subjects :: Control (n = 10)": "26.5 ± 1.2",
+            "Total subjects :: OSA (N = 40)": "27.2 ± 2.1",
+            "Total subjects :: Control (N = 34)": "26.5 ± 1.4"
+          },
+          {
+            "Column_1": "Current smoking (%)",
+            "Screened subjects :: OSA (n = 10)": "50.0",
+            "Screened subjects :: Control (n = 10)": "50.0",
+            "Total subjects :: OSA (N = 40)": "55.2",
+            "Total subjects :: Control (N = 34)": "44.8"
+          },
+          {
+            "Column_1": "Systolic blood pressure (mmHg)",
+            "Screened subjects :: OSA (n = 10)": "122.2 ± 8.2",
+            "Screened subjects :: Control (n = 10)": "119.1 ± 8.1",
+            "Total subjects :: OSA (N = 40)": "123.5 ± 9.2**",
+            "Total subjects :: Control (N = 34)": "114.6 ± 10.3"
+          },
+          {
+            "Column_1": "Diastolic blood pressure (mmHg)",
+            "Screened subjects :: OSA (n = 10)": "81.5 ± 5.7",
+            "Screened subjects :: Control (n = 10)": "83.3 ± 8.8",
+            "Total subjects :: OSA (N = 40)": "82.6 ± 5.9*",
+            "Total subjects :: Control (N = 34)": "79.1 ± 7.6"
+          },
+          {
+            "Column_1": "Creatinine (mg dL))",
+            "Screened subjects :: OSA (n = 10)": "1.05 ± 0.1",
+            "Screened subjects :: Control (n = 10)": "0.98 ± 0.2",
+            "Total subjects :: OSA (N = 40)": "1.0 ± 0.1",
+            "Total subjects :: Control (N = 34)": "1.0 ± 0.1"
+          },
+          {
+            "Column_1": "Total cholesterol (mg dl))",
+            "Screened subjects :: OSA (n = 10)": "204.1 ± 30.5",
+            "Screened subjects :: Control (n = 10)": "200.5 ± 34.1",
+            "Total subjects :: OSA (N = 40)": "213.8 ± 33.5**",
+            "Total subjects :: Control (N = 34)": "184.6 ± 34.5"
+          },
+          {
+            "Column_1": "HDL cholesterol (mg dL))",
+            "Screened subjects :: OSA (n = 10)": "43.6 ± 6.4",
+            "Screened subjects :: Control (n = 10)": "43.3 ± 6.0",
+            "Total subjects :: OSA (N = 40)": "38.2 ± 6.8*",
+            "Total subjects :: Control (N = 34)": "42.4 ± 6.5"
+          },
+          {
+            "Column_1": "Triglyceride (mg dL))",
+            "Screened subjects :: OSA (n = 10)": "211.3 ± 83.3",
+            "Screened subjects :: Control (n = 10)": "162.8 ± 77.1",
+            "Total subjects :: OSA (N = 40)": "214.6 ± 90.3",
+            "Total subjects :: Control (N = 34)": "174.4 ± 98.5"
+          },
+          {
+            "Column_1": "Epworth sleepiness scale",
+            "Screened subjects :: OSA (n = 10)": "9.1 ± 3.2**",
+            "Screened subjects :: Control (n = 10)": "5.5 ± 3.9",
+            "Total subjects :: OSA (N = 40)": "9.4 ± 3.2**",
+            "Total subjects :: Control (N = 34)": "5.8 ± 3.3"
+          },
+          {
+            "Column_1": "Apnoea–hypopnoea index HI (events ⁄ h)",
+            "Screened subjects :: OSA (n = 10)": "56.3 ± 16.4**",
+            "Screened subjects :: Control (n = 10)": "0.7 ± 0.9",
+            "Total subjects :: OSA (N = 40)": "54.1 ± 17.5**",
+            "Total subjects :: Control (N = 34)": "1.7 ± 2.1"
+          },
+          {
+            "Column_1": "Lowest desaturation point (%)",
+            "Screened subjects :: OSA (n = 10)": "74.4 ± 6.0**",
+            "Screened subjects :: Control (n = 10)": "92.0 ± 1.6",
+            "Total subjects :: OSA (N = 40)": "71.8 ± 11.7**",
+            "Total subjects :: Control (N = 34)": "89.7 ± 3.8"
+          },
+          {
+            "Column_1": "Arousal index (events ⁄ h)",
+            "Screened subjects :: OSA (n = 10)": "58.7 ± 15.7**",
+            "Screened subjects :: Control (n = 10)": "10.1 ± 5.6",
+            "Total subjects :: OSA (N = 40)": "55.8 ± 16.5**",
+            "Total subjects :: Control (N = 34)": "10.3 ± 5.4"
+          }
+        ],
+        "markdown": "| Column_1                               | Screened subjects :: OSA (n = 10)   | Screened subjects :: Control (n = 10)   | Total subjects :: OSA (N = 40)   | Total subjects :: Control (N = 34)   |\n|:---------------------------------------|:------------------------------------|:----------------------------------------|:---------------------------------|:-------------------------------------|\n| Age (years)                            | 46.5 ± 3.4                          | 44.6 ± 2.3                              | 44.9 ± 4.1                       | 44.7 ± 2.8                           |\n| Body mass index MI (kg m))             | 27.8 ± 2.3                          | 26.5 ± 1.2                              | 27.2 ± 2.1                       | 26.5 ± 1.4                           |\n| Current smoking (%)                    | 50.0                                | 50.0                                    | 55.2                             | 44.8                                 |\n| Systolic blood pressure (mmHg)         | 122.2 ± 8.2                         | 119.1 ± 8.1                             | 123.5 ± 9.2**                    | 114.6 ± 10.3                         |\n| Diastolic blood pressure (mmHg)        | 81.5 ± 5.7                          | 83.3 ± 8.8                              | 82.6 ± 5.9*                      | 79.1 ± 7.6                           |\n| Creatinine (mg dL))                    | 1.05 ± 0.1                          | 0.98 ± 0.2                              | 1.0 ± 0.1                        | 1.0 ± 0.1                            |\n| Total cholesterol (mg dl))             | 204.1 ± 30.5                        | 200.5 ± 34.1                            | 213.8 ± 33.5**                   | 184.6 ± 34.5                         |\n| HDL cholesterol (mg dL))               | 43.6 ± 6.4                          | 43.3 ± 6.0                              | 38.2 ± 6.8*                      | 42.4 ± 6.5                           |\n| Triglyceride (mg dL))                  | 211.3 ± 83.3                        | 162.8 ± 77.1                            | 214.6 ± 90.3                     | 174.4 ± 98.5                         |\n| Epworth sleepiness scale               | 9.1 ± 3.2**                         | 5.5 ± 3.9                               | 9.4 ± 3.2**                      | 5.8 ± 3.3                            |\n| Apnoea–hypopnoea index HI (events ⁄ h) | 56.3 ± 16.4**                       | 0.7 ± 0.9                               | 54.1 ± 17.5**                    | 1.7 ± 2.1                            |\n| Lowest desaturation point (%)          | 74.4 ± 6.0**                        | 92.0 ± 1.6                              | 71.8 ± 11.7**                    | 89.7 ± 3.8                           |\n| Arousal index (events ⁄ h)             | 58.7 ± 15.7**                       | 10.1 ± 5.6                              | 55.8 ± 16.5**                    | 10.3 ± 5.4                           |\n| AHI, apnoea-hypopnoea index; BMI, body | mass index. *P < 0.05               | versus controls. **P <                  | 0.01 versus controls.            | nan                                  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2 The relative intensities of haptoglobin, PON1 and apo M in OSA and control",
+        "row_count": 4,
+        "column_count": 3,
+        "columns": [
+          "",
+          "OSA (vol%, n=10)",
+          "Control (vol%, n=10)"
+        ],
+        "rows": [
+          {
+            "Haptoglobin alpha 2 chain (two spots) :: OSA": "1.22 ± 0.58*",
+            "Haptoglobin alpha 2 chain (two spots) :: Control": "0.42 ± 0.31"
+          },
+          {
+            "Haptoglobin beta chain (six spots) :: OSA": "3.24 ± 1.02**",
+            "Haptoglobin beta chain (six spots) :: Control": "0.87 ± 0.66"
+          },
+          {
+            "PON1 :: OSA": "0.23 ± 0.21*",
+            "PON1 :: Control": "0.86 ± 0.13"
+          },
+          {
+            "apo M :: OSA": "0.40 ± 0.22*",
+            "apo M :: Control": "0.13 ± 0.08"
+          }
+        ],
+        "markdown": "| OSA and control :: OSA   | OSA and control :: Column_4   | OSA and control :: Control   | OSA and control :: Column_7   | OSA and control :: Haptoglobin alpha 2 chain (two spots) :: OSA   | OSA and control :: Haptoglobin alpha 2 chain (two spots) :: Column_4   |   OSA and control :: Haptoglobin alpha 2 chain (two spots) :: Control | OSA and control :: Haptoglobin alpha 2 chain (two spots) :: Column_6   |   OSA and control :: Haptoglobin alpha 2 chain (two spots) :: Column_7 | OSA and control :: Haptoglobin beta chain (six spots) :: OSA   | OSA and control :: Haptoglobin beta chain (six spots) :: Column_4   |   OSA and control :: Haptoglobin beta chain (six spots) :: Control | OSA and control :: Haptoglobin beta chain (six spots) :: Column_6   |   OSA and control :: Haptoglobin beta chain (six spots) :: Column_7 | OSA and control :: PON1 :: OSA   | OSA and control :: PON1 :: Column_4   |   OSA and control :: PON1 :: Control | OSA and control :: PON1 :: Column_6   |   OSA and control :: PON1 :: Column_7 | OSA and control :: apo M :: OSA   | OSA and control :: apo M :: Column_4   |   OSA and control :: apo M :: Control | OSA and control :: apo M :: Column_6   |   OSA and control :: apo M :: Column_7 |\n|:-------------------------|:------------------------------|:-----------------------------|:------------------------------|:------------------------------------------------------------------|:-----------------------------------------------------------------------|----------------------------------------------------------------------:|:-----------------------------------------------------------------------|-----------------------------------------------------------------------:|:---------------------------------------------------------------|:--------------------------------------------------------------------|-------------------------------------------------------------------:|:--------------------------------------------------------------------|--------------------------------------------------------------------:|:---------------------------------|:--------------------------------------|-------------------------------------:|:--------------------------------------|--------------------------------------:|:----------------------------------|:---------------------------------------|--------------------------------------:|:---------------------------------------|---------------------------------------:|\n| (vol%, n                 | = 10)                         | (vol%,                       | n = 10)                       | nan                                                               | nan                                                                    |                                                                nan    | nan                                                                    |                                                                 nan    | nan                                                            | nan                                                                 |                                                             nan    | nan                                                                 |                                                              nan    | nan                              | nan                                   |                               nan    | nan                                   |                                nan    | nan                               | nan                                    |                                nan    | nan                                    |                                 nan    |\n| nan                      | nan                           | nan                          | nan                           | 1.22 ±                                                            | 0.58*                                                                  |                                                                  0.42 | ±                                                                      |                                                                   0.31 | nan                                                            | nan                                                                 |                                                             nan    | nan                                                                 |                                                              nan    | nan                              | nan                                   |                               nan    | nan                                   |                                nan    | nan                               | nan                                    |                                nan    | nan                                    |                                 nan    |\n| nan                      | nan                           | nan                          | nan                           | nan                                                               | nan                                                                    |                                                                nan    | nan                                                                    |                                                                 nan    | 3.24 ±                                                         | 1.02**                                                              |                                                               0.87 | ±                                                                   |                                                                0.66 | nan                              | nan                                   |                               nan    | nan                                   |                                nan    | nan                               | nan                                    |                                nan    | nan                                    |                                 nan    |\n| nan                      | nan                           | nan                          | nan                           | nan                                                               | nan                                                                    |                                                                nan    | nan                                                                    |                                                                 nan    | nan                                                            | nan                                                                 |                                                             nan    | nan                                                                 |                                                              nan    | 0.23 ±                           | 0.21*                                 |                                 0.86 | ±                                     |                                  0.13 | nan                               | nan                                    |                                nan    | nan                                    |                                 nan    |\n| nan                      | nan                           | nan                          | nan                           | nan                                                               | nan                                                                    |                                                                nan    | nan                                                                    |                                                                 nan    | nan                                                            | nan                                                                 |                                                             nan    | nan                                                                 |                                                              nan    | nan                              | nan                                   |                               nan    | nan                                   |                                nan    | 0.40 ±                            | 0.22*                                  |                                  0.13 | ±                                      |                                   0.08 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "The spot image was analysed using the ImageMaster 2-D Platinum program. The volume of the spots was calculated by total spot normalization and the quantity of spots was expressed as percentage of volume. *P < 0.05 versus controls. **P < 0.01 versus controls. apo M, apolipoprotein M; PON1, paraoxonase-1.",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 3,
+        "page": 5,
+        "caption": "Table 3 Proteins differentially expressed in serum samples of patients with severe OSA",
+        "row_count": 13,
+        "column_count": 7,
+        "columns": [
+          "Area no.",
+          "Protein",
+          "Accession no.",
+          "Peptide match",
+          "Sequence coverage (%)",
+          "Observed :: PI ⁄ mass (Kd)",
+          "Observed :: Confirmation method"
+        ],
+        "rows": [
+          {
+            "Area no.": "1",
+            "Protein": "Haptoglobin alpha 2 chain",
+            "Accession no.": "1006264A",
+            "Peptide match": "6",
+            "Sequence coverage (%)": "23",
+            "Observed :: PI ⁄ mass (Kd)": "6.6 ⁄ 42.3",
+            "Observed :: Confirmation method": "MS, MAP*"
+          },
+          {
+            "Area no.": "1",
+            "Protein": "Haptoglobin alpha 2 chain",
+            "Peptide match": "4",
+            "Sequence coverage (%)": "14",
+            "Observed :: PI ⁄ mass (Kd)": "6.2 ⁄ 42.3"
+          },
+          {
+            "Area no.": "2",
+            "Protein": "Haptoglobin beta chain",
+            "Accession no.": "P50417",
+            "Peptide match": "7",
+            "Sequence coverage (%)": "24",
+            "Observed :: PI ⁄ mass (Kd)": "5.5 ⁄ 37.2",
+            "Observed :: Confirmation method": "MS, MAP"
+          },
+          {
+            "Area no.": "3",
+            "Protein": "Chain B, Alpha-Ferrous-Carbonmonoxy (T-state)",
+            "Accession no.": "1COHB",
+            "Peptide match": "10",
+            "Sequence coverage (%)": "75",
+            "Observed :: PI ⁄ mass (Kd)": "6.8 ⁄ 15.9",
+            "Observed :: Confirmation method": "MS, MAP"
+          },
+          {
+            "Area no.": "4",
+            "Protein": "Apolipoprotein M",
+            "Accession no.": "NP_061974",
+            "Peptide match": "7",
+            "Sequence coverage (%)": "26",
+            "Observed :: PI ⁄ mass (Kd)": "5.7 ⁄ 21.5",
+            "Observed :: Confirmation method": "MS"
+          },
+          {
+            "Area no.": "5",
+            "Protein": "Complement component 3 precursor",
+            "Accession no.": "NP_000055",
+            "Peptide match": "25",
+            "Sequence coverage (%)": "17",
+            "Observed :: PI ⁄ mass (Kd)": "6.0 ⁄ 188.5",
+            "Observed :: Confirmation method": "MS"
+          },
+          {
+            "Area no.": "6",
+            "Protein": "Serum paraoxonase",
+            "Accession no.": "AAA60142",
+            "Peptide match": "7",
+            "Sequence coverage (%)": "23",
+            "Observed :: PI ⁄ mass (Kd)": "5.0 ⁄ 37.9",
+            "Observed :: Confirmation method": "MS, MAP"
+          },
+          {
+            "Area no.": "7",
+            "Protein": "Complement factor B",
+            "Accession no.": "AAH04143",
+            "Peptide match": "12",
+            "Sequence coverage (%)": "17",
+            "Observed :: PI ⁄ mass (Kd)": "6.6 ⁄ 86.9",
+            "Observed :: Confirmation method": "MS"
+          },
+          {
+            "Area no.": "8",
+            "Protein": "Complement C4 precursor",
+            "Accession no.": "P01028",
+            "Peptide match": "12",
+            "Sequence coverage (%)": "7",
+            "Observed :: PI ⁄ mass (Kd)": "6.7 ⁄ 194.3",
+            "Observed :: Confirmation method": "MS"
+          },
+          {
+            "Area no.": "9",
+            "Protein": "Complement component C4a",
+            "Accession no.": "AAB59537",
+            "Peptide match": "15",
+            "Sequence coverage (%)": "9",
+            "Observed :: PI ⁄ mass (Kd)": "6.7 ⁄ 39.9",
+            "Observed :: Confirmation method": "MS, MAP"
+          }
+        ],
+        "markdown": "| Area no.   | Protein                                       | Accession no.                 | Peptide match   | Sequence coverage (%)   | Observed :: PI ⁄ mass (Kd)   | Observed :: Confirmation method   |\n|:-----------|:----------------------------------------------|:------------------------------|:----------------|:------------------------|:-----------------------------|:----------------------------------|\n| 1          | Haptoglobin alpha 2 chain                     | 1006264A                      | 6               | 23                      | 6.6 ⁄ 42.3                   | MS, MAP*                          |\n| 1          | Haptoglobin alpha 2 chain                     | nan                           | 4               | 14                      | 6.2 ⁄ 42.3                   | nan                               |\n| 2          | Haptoglobin beta chain                        | P50417                        | 7               | 24                      | 5.5 ⁄ 37.2                   | MS, MAP                           |\n| 3          | Chain B, Alpha-Ferrous-Carbonmonoxy (T-state) | 1COHB                         | 10              | 75                      | 6.8 ⁄ 15.9                   | MS, MAP                           |\n| 4          | Apolipoprotein M                              | NP_061974                     | 7               | 26                      | 5.7 ⁄ 21.5                   | MS                                |\n| 5          | Complement component 3 precursor              | NP_000055                     | 25              | 17                      | 6.0 ⁄ 188.5                  | MS                                |\n| 6          | Serum paraoxonase                             | AAA60142                      | 7               | 23                      | 5.0 ⁄ 37.9                   | MS, MAP                           |\n| 7          | Complement factor B                           | AAH04143                      | 12              | 17                      | 6.6 ⁄ 86.9                   | MS                                |\n| 8          | Complement C4 precursor                       | P01028                        | 12              | 7                       | 6.7 ⁄ 194.3                  | MS                                |\n| 9          | Complement component C4a                      | AAB59537                      | 15              | 9                       | 6.7 ⁄ 39.9                   | MS, MAP                           |\n| The        | sequence coverage indicates the percentage    | of the calculated             | peptide weight  | that was identified in  | the mass fingerprint.        | The MS spectra of                 |\n| protein    | digests were searched for in the NCBInr       | database using                | the Profound    | database-searching      | program. MS, mass            | spectrometry.                     |\n| *Plasma    | map: SWISS-PROT 2D database                   | (http://www.expasy.ch/ch2d/). | nan             | nan                     | nan                          | nan                               |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "table_index": 4,
+        "page": 7,
+        "caption": "Table 4 Stepwise multiple linear regression analysis of the relationships between haptoglobin and apo M levels, paraoxonase activity and various study variables",
+        "row_count": 7,
+        "column_count": 7,
+        "columns": [
+          "Independent variables",
+          "Haptoglobin (n = 74) :: β",
+          "Haptoglobin (n = 74) :: SE(β)",
+          "Paraoxonase (n = 74) :: β",
+          "Paraoxonase (n = 74) :: SE(β)",
+          "Apo M (n = 74) :: β",
+          "Apo M (n = 74) :: SE(β)"
+        ],
+        "rows": [
+          {
+            "Independent variables :: Constant :: Haptoglobin (n = 74) :: β": "1.31",
+            "Independent variables :: Constant :: Haptoglobin (n = 74) :: SE(β)": "0.07",
+            "Independent variables :: Constant :: Paraoxonase (n = 74) :: β": "72.2",
+            "Independent variables :: Constant :: Paraoxonase (n = 74) :: SE(β)": "58.9",
+            "Independent variables :: Constant :: Apo M (n = 74) :: β": "123.0",
+            "Independent variables :: Constant :: Apo M (n = 74) :: SE(β)": "9.7"
+          },
+          {
+            "Independent variables :: BMI :: Haptoglobin (n = 74) :: β": "-0.02",
+            "Independent variables :: BMI :: Haptoglobin (n = 74) :: SE(β)": "0.03",
+            "Independent variables :: BMI :: Paraoxonase (n = 74) :: β": "2.68",
+            "Independent variables :: BMI :: Paraoxonase (n = 74) :: SE(β)": "6.58",
+            "Independent variables :: BMI :: Apo M (n = 74) :: β": "0.68",
+            "Independent variables :: BMI :: Apo M (n = 74) :: SE(β)": "0.51"
+          },
+          {
+            "Independent variables :: Creatinine :: Haptoglobin (n = 74) :: β": "0.44",
+            "Independent variables :: Creatinine :: Haptoglobin (n = 74) :: SE(β)": "0.49",
+            "Independent variables :: Creatinine :: Paraoxonase (n = 74) :: β": "45.0",
+            "Independent variables :: Creatinine :: Paraoxonase (n = 74) :: SE(β)": "88.2",
+            "Independent variables :: Creatinine :: Apo M (n = 74) :: β": "1.9",
+            "Independent variables :: Creatinine :: Apo M (n = 74) :: SE(β)": "6.8"
+          },
+          {
+            "Independent variables :: Total cholesterol :: Haptoglobin (n = 74) :: β": "-0.001",
+            "Independent variables :: Total cholesterol :: Haptoglobin (n = 74) :: SE(β)": "0.002",
+            "Independent variables :: Total cholesterol :: Paraoxonase (n = 74) :: β": "0.17",
+            "Independent variables :: Total cholesterol :: Paraoxonase (n = 74) :: SE(β)": "0.39",
+            "Independent variables :: Total cholesterol :: Apo M (n = 74) :: β": "-0.02",
+            "Independent variables :: Total cholesterol :: Apo M (n = 74) :: SE(β)": "0.03"
+          },
+          {
+            "Independent variables :: HDL cholesterol :: Haptoglobin (n = 74) :: β": "-0.004",
+            "Independent variables :: HDL cholesterol :: Haptoglobin (n = 74) :: SE(β)": "0.01",
+            "Independent variables :: HDL cholesterol :: Paraoxonase (n = 74) :: β": "3.89**",
+            "Independent variables :: HDL cholesterol :: Paraoxonase (n = 74) :: SE(β)": "1.44",
+            "Independent variables :: HDL cholesterol :: Apo M (n = 74) :: β": "0.05",
+            "Independent variables :: HDL cholesterol :: Apo M (n = 74) :: SE(β)": "0.14"
+          },
+          {
+            "Independent variables :: AHI :: Haptoglobin (n = 74) :: β": "0.008**",
+            "Independent variables :: AHI :: Haptoglobin (n = 74) :: SE(β)": "0.002",
+            "Independent variables :: AHI :: Paraoxonase (n = 74) :: β": "-0.53",
+            "Independent variables :: AHI :: Paraoxonase (n = 74) :: SE(β)": "0.43",
+            "Independent variables :: AHI :: Apo M (n = 74) :: β": "0.17**",
+            "Independent variables :: AHI :: Apo M (n = 74) :: SE(β)": "0.02"
+          },
+          {
+            "Independent variables :: r2 :: Haptoglobin (n = 74) :: β": "0.22",
+            "Independent variables :: r2 :: Paraoxonase (n = 74) :: β": "0.16",
+            "Independent variables :: r2 :: Apo M (n = 74) :: β": "0.40"
+          }
+        ],
+        "markdown": "|   Independent variables :: Constant :: Haptoglobin (n = 74) :: β |   Independent variables :: Constant :: Haptoglobin (n = 74) :: SE(β) |   Independent variables :: Constant :: Paraoxonase (n = 74) :: β |   Independent variables :: Constant :: Paraoxonase (n = 74) :: SE(β) |   Independent variables :: Constant :: Apo M (n = 74) :: β |   Independent variables :: Constant :: Apo M (n = 74) :: SE(β) |   Independent variables :: BMI :: Haptoglobin (n = 74) :: β |   Independent variables :: BMI :: Haptoglobin (n = 74) :: SE(β) |   Independent variables :: BMI :: Paraoxonase (n = 74) :: β |   Independent variables :: BMI :: Paraoxonase (n = 74) :: SE(β) |   Independent variables :: BMI :: Apo M (n = 74) :: β |   Independent variables :: BMI :: Apo M (n = 74) :: SE(β) |   Independent variables :: Creatinine :: Haptoglobin (n = 74) :: β |   Independent variables :: Creatinine :: Haptoglobin (n = 74) :: SE(β) |   Independent variables :: Creatinine :: Paraoxonase (n = 74) :: β |   Independent variables :: Creatinine :: Paraoxonase (n = 74) :: SE(β) |   Independent variables :: Creatinine :: Apo M (n = 74) :: β |   Independent variables :: Creatinine :: Apo M (n = 74) :: SE(β) |   Independent variables :: Total cholesterol :: Haptoglobin (n = 74) :: β |   Independent variables :: Total cholesterol :: Haptoglobin (n = 74) :: SE(β) |   Independent variables :: Total cholesterol :: Paraoxonase (n = 74) :: β |   Independent variables :: Total cholesterol :: Paraoxonase (n = 74) :: SE(β) |   Independent variables :: Total cholesterol :: Apo M (n = 74) :: β |   Independent variables :: Total cholesterol :: Apo M (n = 74) :: SE(β) |   Independent variables :: HDL cholesterol :: Haptoglobin (n = 74) :: β |   Independent variables :: HDL cholesterol :: Haptoglobin (n = 74) :: SE(β) | Independent variables :: HDL cholesterol :: Paraoxonase (n = 74) :: β   |   Independent variables :: HDL cholesterol :: Paraoxonase (n = 74) :: SE(β) |   Independent variables :: HDL cholesterol :: Apo M (n = 74) :: β |   Independent variables :: HDL cholesterol :: Apo M (n = 74) :: SE(β) | Independent variables :: AHI :: Haptoglobin (n = 74) :: β   |   Independent variables :: AHI :: Haptoglobin (n = 74) :: SE(β) |   Independent variables :: AHI :: Paraoxonase (n = 74) :: β |   Independent variables :: AHI :: Paraoxonase (n = 74) :: SE(β) | Independent variables :: AHI :: Apo M (n = 74) :: β   |   Independent variables :: AHI :: Apo M (n = 74) :: SE(β) |   Independent variables :: r2 :: Haptoglobin (n = 74) :: β |   Independent variables :: r2 :: Paraoxonase (n = 74) :: β |   Independent variables :: r2 :: Apo M (n = 74) :: β |\n|-----------------------------------------------------------------:|---------------------------------------------------------------------:|-----------------------------------------------------------------:|---------------------------------------------------------------------:|-----------------------------------------------------------:|---------------------------------------------------------------:|------------------------------------------------------------:|----------------------------------------------------------------:|------------------------------------------------------------:|----------------------------------------------------------------:|------------------------------------------------------:|----------------------------------------------------------:|-------------------------------------------------------------------:|-----------------------------------------------------------------------:|-------------------------------------------------------------------:|-----------------------------------------------------------------------:|-------------------------------------------------------------:|-----------------------------------------------------------------:|--------------------------------------------------------------------------:|------------------------------------------------------------------------------:|--------------------------------------------------------------------------:|------------------------------------------------------------------------------:|--------------------------------------------------------------------:|------------------------------------------------------------------------:|------------------------------------------------------------------------:|----------------------------------------------------------------------------:|:------------------------------------------------------------------------|----------------------------------------------------------------------------:|------------------------------------------------------------------:|----------------------------------------------------------------------:|:------------------------------------------------------------|----------------------------------------------------------------:|------------------------------------------------------------:|----------------------------------------------------------------:|:------------------------------------------------------|----------------------------------------------------------:|-----------------------------------------------------------:|-----------------------------------------------------------:|-----------------------------------------------------:|\n|                                                             1.31 |                                                                 0.07 |                                                             72.2 |                                                                 58.9 |                                                        123 |                                                            9.7 |                                                      nan    |                                                          nan    |                                                      nan    |                                                          nan    |                                                nan    |                                                    nan    |                                                             nan    |                                                                 nan    |                                                                nan |                                                                  nan   |                                                        nan   |                                                            nan   |                                                                   nan     |                                                                       nan     |                                                                    nan    |                                                                        nan    |                                                              nan    |                                                                  nan    |                                                                 nan     |                                                                      nan    | nan                                                                     |                                                                      nan    |                                                            nan    |                                                                nan    | nan                                                         |                                                         nan     |                                                      nan    |                                                          nan    | nan                                                   |                                                    nan    |                                                     nan    |                                                     nan    |                                                nan   |\n|                                                           nan    |                                                               nan    |                                                            nan   |                                                                nan   |                                                        nan |                                                          nan   |                                                       -0.02 |                                                            0.03 |                                                        2.68 |                                                            6.58 |                                                  0.68 |                                                      0.51 |                                                             nan    |                                                                 nan    |                                                                nan |                                                                  nan   |                                                        nan   |                                                            nan   |                                                                   nan     |                                                                       nan     |                                                                    nan    |                                                                        nan    |                                                              nan    |                                                                  nan    |                                                                 nan     |                                                                      nan    | nan                                                                     |                                                                      nan    |                                                            nan    |                                                                nan    | nan                                                         |                                                         nan     |                                                      nan    |                                                          nan    | nan                                                   |                                                    nan    |                                                     nan    |                                                     nan    |                                                nan   |\n|                                                           nan    |                                                               nan    |                                                            nan   |                                                                nan   |                                                        nan |                                                          nan   |                                                      nan    |                                                          nan    |                                                      nan    |                                                          nan    |                                                nan    |                                                    nan    |                                                               0.44 |                                                                   0.49 |                                                                 45 |                                                                   88.2 |                                                          1.9 |                                                              6.8 |                                                                   nan     |                                                                       nan     |                                                                    nan    |                                                                        nan    |                                                              nan    |                                                                  nan    |                                                                 nan     |                                                                      nan    | nan                                                                     |                                                                      nan    |                                                            nan    |                                                                nan    | nan                                                         |                                                         nan     |                                                      nan    |                                                          nan    | nan                                                   |                                                    nan    |                                                     nan    |                                                     nan    |                                                nan   |\n|                                                           nan    |                                                               nan    |                                                            nan   |                                                                nan   |                                                        nan |                                                          nan   |                                                      nan    |                                                          nan    |                                                      nan    |                                                          nan    |                                                nan    |                                                    nan    |                                                             nan    |                                                                 nan    |                                                                nan |                                                                  nan   |                                                        nan   |                                                            nan   |                                                                    -0.001 |                                                                         0.002 |                                                                      0.17 |                                                                          0.39 |                                                               -0.02 |                                                                    0.03 |                                                                 nan     |                                                                      nan    | nan                                                                     |                                                                      nan    |                                                            nan    |                                                                nan    | nan                                                         |                                                         nan     |                                                      nan    |                                                          nan    | nan                                                   |                                                    nan    |                                                     nan    |                                                     nan    |                                                nan   |\n|                                                           nan    |                                                               nan    |                                                            nan   |                                                                nan   |                                                        nan |                                                          nan   |                                                      nan    |                                                          nan    |                                                      nan    |                                                          nan    |                                                nan    |                                                    nan    |                                                             nan    |                                                                 nan    |                                                                nan |                                                                  nan   |                                                        nan   |                                                            nan   |                                                                   nan     |                                                                       nan     |                                                                    nan    |                                                                        nan    |                                                              nan    |                                                                  nan    |                                                                  -0.004 |                                                                        0.01 | 3.89**                                                                  |                                                                        1.44 |                                                              0.05 |                                                                  0.14 | nan                                                         |                                                         nan     |                                                      nan    |                                                          nan    | nan                                                   |                                                    nan    |                                                     nan    |                                                     nan    |                                                nan   |\n|                                                           nan    |                                                               nan    |                                                            nan   |                                                                nan   |                                                        nan |                                                          nan   |                                                      nan    |                                                          nan    |                                                      nan    |                                                          nan    |                                                nan    |                                                    nan    |                                                             nan    |                                                                 nan    |                                                                nan |                                                                  nan   |                                                        nan   |                                                            nan   |                                                                   nan     |                                                                       nan     |                                                                    nan    |                                                                        nan    |                                                              nan    |                                                                  nan    |                                                                 nan     |                                                                      nan    | nan                                                                     |                                                                      nan    |                                                            nan    |                                                                nan    | 0.008**                                                     |                                                           0.002 |                                                       -0.53 |                                                            0.43 | 0.17**                                                |                                                      0.02 |                                                     nan    |                                                     nan    |                                                nan   |\n|                                                           nan    |                                                               nan    |                                                            nan   |                                                                nan   |                                                        nan |                                                          nan   |                                                      nan    |                                                          nan    |                                                      nan    |                                                          nan    |                                                nan    |                                                    nan    |                                                             nan    |                                                                 nan    |                                                                nan |                                                                  nan   |                                                        nan   |                                                            nan   |                                                                   nan     |                                                                       nan     |                                                                    nan    |                                                                        nan    |                                                              nan    |                                                                  nan    |                                                                 nan     |                                                                      nan    | nan                                                                     |                                                                      nan    |                                                            nan    |                                                                nan    | nan                                                         |                                                         nan     |                                                      nan    |                                                          nan    | nan                                                   |                                                    nan    |                                                       0.22 |                                                       0.16 |                                                  0.4 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "AHI, apnoea-hypopnoea index; BMI, body mass index. The parameters included in the analysis were age, BMI, smoking status, creatinine, total cholesterol, HDL cholesterol and AHI. **P < 0.01.",
+        "pages": [
+          7
+        ]
+      }
+    ]
+  }
+}

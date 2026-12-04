@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "paper_id": "Gu_2019",
+    "title": "Bioinformatics analysis to reveal the key genes related to obstructive sleep apnea",
+    "authors": "Xiandong Gu, Wei Yang, Xuming Luo, Xiongbiao Wang, Jihong Tang, Zhuying Cai",
+    "year": 2018,
+    "doi": "10.1007/s11325-018-1694-7",
+    "page_count": 9
+  },
+  "extraction": {
+    "paper_id": "Gu_2019",
+    "source_file": "Gu_2019.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 4,
+        "caption": "Table 1 The pathways enriched for the upregulated genes and the downregulated genes",
+        "row_count": 7,
+        "column_count": 6,
+        "columns": [
+          "Category",
+          "Pathway ID",
+          "Pathway name",
+          "Count",
+          "p value",
+          "Genes"
+        ],
+        "rows": [
+          {
+            "Category": "Up",
+            "Pathway ID": "hsa05169",
+            "Pathway name": "Epstein-Barr virus infection",
+            "Count": "10",
+            "p value": "8.01E-05",
+            "Genes": "POLR2K, IL10RB, RAN, SHFM1, MAPK9, RB1, MAPK10, EIF2AK2, YWHAE, GTF2B"
+          },
+          {
+            "Pathway ID": "hsa04141",
+            "Pathway name": "Protein processing in endoplasmic reticulum",
+            "Count": "7",
+            "p value": "5.70E-03",
+            "Genes": "UBE2G1, DNAJC10, PDIA6, MAPK9, MAPK10, EIF2AK2, LMAN1",
+            "Category": "Up"
+          },
+          {
+            "Pathway ID": "hsa05164",
+            "Pathway name": "Influenza A",
+            "Count": "7",
+            "p value": "6.55E-03",
+            "Genes": "IRAK4, HLA-DRB5, TLR3, MAPK9, IL33, MAPK10, EIF2AK2",
+            "Category": "Up"
+          },
+          {
+            "Pathway ID": "hsa05145",
+            "Pathway name": "Toxoplasmosis",
+            "Count": "5",
+            "p value": "2.72E-02",
+            "Genes": "IRAK4, IL10RB, HLA-DRB5, MAPK9, MAPK10",
+            "Category": "Up"
+          },
+          {
+            "Pathway ID": "hsa05152",
+            "Pathway name": "Tuberculosis",
+            "Count": "6",
+            "p value": "2.80E-02",
+            "Genes": "IRAK4, IL10RB, HLA-DRB5, MAPK9, NFYB, MAPK10",
+            "Category": "Up"
+          },
+          {
+            "Pathway ID": "hsa05160",
+            "Pathway name": "Hepatitis C",
+            "Count": "5",
+            "p value": "3.96E-02",
+            "Genes": "TLR3, MAPK9, MAPK10, EIF2AK2, PPP2R2A",
+            "Category": "Up"
+          },
+          {
+            "Category": "Down",
+            "Pathway ID": "hsa04740",
+            "Pathway name": "Olfactory transduction",
+            "Count": "11",
+            "p value": "1.55E-04",
+            "Genes": "OR13C3, OR4C15, OR52I2, OR10X1, OR1L6, OR4C11, OR11A1, OR9A2, OR1L1, OR2M3, OR2M5"
+          }
+        ],
+        "markdown": "| Category   | Pathway ID   | Pathway name                                |   Count |   p value | Genes                                                                             |\n|:-----------|:-------------|:--------------------------------------------|--------:|----------:|:----------------------------------------------------------------------------------|\n| Up         | hsa05169     | Epstein-Barr virus infection                |      10 |  8.01e-05 | POLR2K, IL10RB, RAN, SHFM1, MAPK9, RB1, MAPK10, EIF2AK2, YWHAE, GTF2B             |\n| Up         | hsa04141     | Protein processing in endoplasmic reticulum |       7 |  0.0057   | UBE2G1, DNAJC10, PDIA6, MAPK9, MAPK10, EIF2AK2, LMAN1                             |\n| Up         | hsa05164     | Influenza A                                 |       7 |  0.00655  | IRAK4, HLA-DRB5, TLR3, MAPK9, IL33, MAPK10, EIF2AK2                               |\n| Up         | hsa05145     | Toxoplasmosis                               |       5 |  0.0272   | IRAK4, IL10RB, HLA-DRB5, MAPK9, MAPK10                                            |\n| Up         | hsa05152     | Tuberculosis                                |       6 |  0.028    | IRAK4, IL10RB, HLA-DRB5, MAPK9, NFYB, MAPK10                                      |\n| Up         | hsa05160     | Hepatitis C                                 |       5 |  0.0396   | TLR3, MAPK9, MAPK10, EIF2AK2, PPP2R2A                                             |\n| Down       | hsa04740     | Olfactory transduction                      |      11 |  0.000155 | OR13C3, OR4C15, OR52I2, OR10X1, OR1L6, OR4C11, OR11A1, OR9A2, OR1L1, OR2M3, OR2M5 |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 7,
+        "caption": "Table 2 The top 10 network nodes and the module nodes",
+        "row_count": 11,
+        "column_count": 9,
+        "columns": [
+          "Interaction network :: Nodes",
+          "Interaction network :: Description",
+          "Interaction network :: Degree",
+          "Module a :: Nodes",
+          "Module a :: Description",
+          "Module a :: Degree",
+          "Module b :: Nodes",
+          "Module b :: Description",
+          "Module b :: Degree"
+        ],
+        "rows": [
+          {
+            "Interaction network :: Nodes": "ACTA1",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "14",
+            "Module a :: Nodes": "ACTL6A",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "12",
+            "Module b :: Nodes": "ACTA1",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "14"
+          },
+          {
+            "Interaction network :: Nodes": "ACTR10",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "13",
+            "Module a :: Nodes": "UBA3",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "9",
+            "Module b :: Nodes": "ACTR10",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "13"
+          },
+          {
+            "Interaction network :: Nodes": "ACTL6A",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "12",
+            "Module a :: Nodes": "ANAPC10",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "7",
+            "Module b :: Nodes": "DNAJC10",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "12"
+          },
+          {
+            "Interaction network :: Nodes": "DNAJC10",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "12",
+            "Module a :: Nodes": "CAPZA1",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "7",
+            "Module b :: Nodes": "TXN",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "10"
+          },
+          {
+            "Interaction network :: Nodes": "IL2",
+            "Interaction network :: Description": "Down",
+            "Interaction network :: Degree": "10",
+            "Module a :: Nodes": "CAPZA2",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "7",
+            "Module b :: Nodes": "TUBA1A",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "9"
+          },
+          {
+            "Interaction network :: Nodes": "TXN",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "10",
+            "Module a :: Nodes": "DSTN",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "7",
+            "Module b :: Nodes": "YWHAE",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "8"
+          },
+          {
+            "Interaction network :: Nodes": "SNRPB2",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "10",
+            "Module a :: Nodes": "ARPC3",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "6",
+            "Module b :: Nodes": "RAB11A",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "7"
+          },
+          {
+            "Interaction network :: Nodes": "RB1",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "10",
+            "Module a :: Nodes": "PLS3",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "6",
+            "Module b :: Nodes": "GLRX",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "5"
+          },
+          {
+            "Interaction network :: Nodes": "TUBA1A",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "9",
+            "Module a :: Nodes": "ASB4",
+            "Module a :: Description": "Down",
+            "Module a :: Degree": "5",
+            "Module b :: Nodes": "TCTN3",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "3"
+          },
+          {
+            "Interaction network :: Nodes": "UBA3",
+            "Interaction network :: Description": "Up",
+            "Interaction network :: Degree": "9",
+            "Module a :: Nodes": "UBE2Q2",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "5",
+            "Module b :: Nodes": "PDIA6",
+            "Module b :: Description": "Up",
+            "Module b :: Degree": "3"
+          },
+          {
+            "Module a :: Nodes": "UBE2G1",
+            "Module a :: Description": "Up",
+            "Module a :: Degree": "4"
+          }
+        ],
+        "markdown": "| Interaction network :: Nodes   | Interaction network :: Description   |   Interaction network :: Degree | Module a :: Nodes   | Module a :: Description   |   Module a :: Degree | Module b :: Nodes   | Module b :: Description   |   Module b :: Degree |\n|:-------------------------------|:-------------------------------------|--------------------------------:|:--------------------|:--------------------------|---------------------:|:--------------------|:--------------------------|---------------------:|\n| ACTA1                          | Up                                   |                              14 | ACTL6A              | Up                        |                   12 | ACTA1               | Up                        |                   14 |\n| ACTR10                         | Up                                   |                              13 | UBA3                | Up                        |                    9 | ACTR10              | Up                        |                   13 |\n| ACTL6A                         | Up                                   |                              12 | ANAPC10             | Up                        |                    7 | DNAJC10             | Up                        |                   12 |\n| DNAJC10                        | Up                                   |                              12 | CAPZA1              | Up                        |                    7 | TXN                 | Up                        |                   10 |\n| IL2                            | Down                                 |                              10 | CAPZA2              | Up                        |                    7 | TUBA1A              | Up                        |                    9 |\n| TXN                            | Up                                   |                              10 | DSTN                | Up                        |                    7 | YWHAE               | Up                        |                    8 |\n| SNRPB2                         | Up                                   |                              10 | ARPC3               | Up                        |                    6 | RAB11A              | Up                        |                    7 |\n| RB1                            | Up                                   |                              10 | PLS3                | Up                        |                    6 | GLRX                | Up                        |                    5 |\n| TUBA1A                         | Up                                   |                               9 | ASB4                | Down                      |                    5 | TCTN3               | Up                        |                    3 |\n| UBA3                           | Up                                   |                               9 | UBE2Q2              | Up                        |                    5 | PDIA6               | Up                        |                    3 |\n| nan                            | nan                                  |                             nan | UBE2G1              | Up                        |                    4 | nan                 | nan                       |                  nan |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "",
+        "pages": [
+          7
+        ]
+      }
+    ]
+  }
+}

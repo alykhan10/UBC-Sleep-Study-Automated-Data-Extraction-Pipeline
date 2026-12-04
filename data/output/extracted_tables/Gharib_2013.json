@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "paper_id": "Gharib_2013",
+    "title": "A Pathway-Based Analysis on the Effects of Obstructive Sleep Apnea in Modulating Visceral Fat Transcriptome",
+    "authors": "Sina A. Gharib, Amanda L. Hayes, Michael J. Rosen, Sanjay R. Patel",
+    "year": 2013,
+    "doi": "10.5665/sleep.2294",
+    "page_count": 9
+  },
+  "extraction": {
+    "paper_id": "Gharib_2013",
+    "source_file": "Gharib_2013.pdf",
+    "table_count": 2,
+    "tables": [
+      {
+        "table_index": 1,
+        "page": 3,
+        "caption": "Table 1—Subject demographics and polysomnographic parameters",
+        "row_count": 11,
+        "column_count": 4,
+        "columns": [
+          "Column_1",
+          "OSA (n = 10)",
+          "Controls (n = 8)",
+          "P-value"
+        ],
+        "rows": [
+          {
+            "Column_1": "Age* (years)",
+            "OSA (n = 10)": "56.1 ± 10.8",
+            "Controls (n = 8)": "54.5 ± 11.6",
+            "P-value": "0.77"
+          },
+          {
+            "Column_1": "Male gender (%)",
+            "OSA (n = 10)": "3 (30)",
+            "Controls (n = 8)": "1 (12.5)",
+            "P-value": "0.59"
+          },
+          {
+            "Column_1": "BMI* (kg/m2)",
+            "OSA (n = 10)": "36.1 ± 9.3",
+            "Controls (n = 8)": "35.2 ± 5.8",
+            "P-value": "0.81"
+          },
+          {
+            "Column_1": "Diabetes (%)",
+            "OSA (n = 10)": "3 (30.0)",
+            "Controls (n = 8)": "0 (0.0)",
+            "P-value": "0.22"
+          },
+          {
+            "Column_1": "CAD (%)",
+            "OSA (n = 10)": "0 (0.0)",
+            "Controls (n = 8)": "0 (0.0)",
+            "P-value": "1"
+          },
+          {
+            "Column_1": "Hypertension (%)",
+            "OSA (n = 10)": "3 (30.0)",
+            "Controls (n = 8)": "3 (37.5)",
+            "P-value": "1"
+          },
+          {
+            "Column_1": "Dyslipidemia (%)",
+            "OSA (n = 10)": "4 (40.0)",
+            "Controls (n = 8)": "3 (37.5)",
+            "P-value": "1"
+          },
+          {
+            "Column_1": "COPD (%)",
+            "OSA (n = 10)": "0 (0.0)",
+            "Controls (n = 8)": "0 (0.0)",
+            "P-value": "1"
+          },
+          {
+            "Column_1": "RDI* (events/h)",
+            "OSA (n = 10)": "19.2 ± 25.9",
+            "Controls (n = 8)": "0.6 ± 0.5",
+            "P-value": "0.05"
+          },
+          {
+            "Column_1": "Minimum SpO2* (%)",
+            "OSA (n = 10)": "79.7 ± 5.1",
+            "Controls (n = 8)": "87.8 ± 3.2",
+            "P-value": "0.001"
+          },
+          {
+            "Column_1": "Time SpO2* < 90% (%)",
+            "OSA (n = 10)": "17.6 ± 28.4",
+            "Controls (n = 8)": "0.2 ± 0.4",
+            "P-value": "0.09"
+          }
+        ],
+        "markdown": "| Column_1             | OSA (n = 10)   | Controls (n = 8)   |   P-value |\n|:---------------------|:---------------|:-------------------|----------:|\n| Age* (years)         | 56.1 ± 10.8    | 54.5 ± 11.6        |     0.77  |\n| Male gender (%)      | 3 (30)         | 1 (12.5)           |     0.59  |\n| BMI* (kg/m2)         | 36.1 ± 9.3     | 35.2 ± 5.8         |     0.81  |\n| Diabetes (%)         | 3 (30.0)       | 0 (0.0)            |     0.22  |\n| CAD (%)              | 0 (0.0)        | 0 (0.0)            |     1     |\n| Hypertension (%)     | 3 (30.0)       | 3 (37.5)           |     1     |\n| Dyslipidemia (%)     | 4 (40.0)       | 3 (37.5)           |     1     |\n| COPD (%)             | 0 (0.0)        | 0 (0.0)            |     1     |\n| RDI* (events/h)      | 19.2 ± 25.9    | 0.6 ± 0.5          |     0.05  |\n| Minimum SpO2* (%)    | 79.7 ± 5.1     | 87.8 ± 3.2         |     0.001 |\n| Time SpO2* < 90% (%) | 17.6 ± 28.4    | 0.2 ± 0.4          |     0.09  |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "*Values are expressed as mean ± standard deviation.",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "table_index": 2,
+        "page": 4,
+        "caption": "Table 2-Enriched biologic pathways in visceral adipose tissue of OSA and control subjects",
+        "row_count": 13,
+        "column_count": 4,
+        "columns": [
+          "Pathway",
+          "OSA",
+          "Control",
+          "FDR"
+        ],
+        "rows": [
+          {
+            "Pathway": "Ubiquitin proteasome proteolysis",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "Positive regulation of NF- κB cascade",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "RNA processing and degradation",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "Lysosome",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "0.001"
+          },
+          {
+            "Pathway": "Protein export",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "0.002"
+          },
+          {
+            "Pathway": "TGF-β signaling pathway",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "0.005"
+          },
+          {
+            "Pathway": "Cell cycle",
+            "OSA": "↑",
+            "Control": "↓",
+            "FDR": "0.006"
+          },
+          {
+            "Pathway": "Retinol metabolism",
+            "OSA": "↓",
+            "Control": "↑",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "Steroid hormone biosynthesis",
+            "OSA": "↓",
+            "Control": "↑",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "Metabolism by cytochrome P450",
+            "OSA": "↓",
+            "Control": "↑",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "Linoleic acid metabolism",
+            "OSA": "↓",
+            "Control": "↑",
+            "FDR": "< 0.001"
+          },
+          {
+            "Pathway": "PPAR signaling pathway",
+            "OSA": "↓",
+            "Control": "↑",
+            "FDR": "0.004"
+          },
+          {
+            "Pathway": "Starch and sucrose metabolism",
+            "OSA": "↓",
+            "Control": "↑",
+            "FDR": "0.004"
+          }
+        ],
+        "markdown": "| Pathway                               | OSA   | Control   | FDR     |\n|:--------------------------------------|:------|:----------|:--------|\n| Ubiquitin proteasome proteolysis      | ↑     | ↓         | < 0.001 |\n| Positive regulation of NF- κB cascade | ↑     | ↓         | < 0.001 |\n| RNA processing and degradation        | ↑     | ↓         | < 0.001 |\n| Lysosome                              | ↑     | ↓         | 0.001   |\n| Protein export                        | ↑     | ↓         | 0.002   |\n| TGF-β signaling pathway               | ↑     | ↓         | 0.005   |\n| Cell cycle                            | ↑     | ↓         | 0.006   |\n| Retinol metabolism                    | ↓     | ↑         | < 0.001 |\n| Steroid hormone biosynthesis          | ↓     | ↑         | < 0.001 |\n| Metabolism by cytochrome P450         | ↓     | ↑         | < 0.001 |\n| Linoleic acid metabolism              | ↓     | ↑         | < 0.001 |\n| PPAR signaling pathway                | ↓     | ↑         | 0.004   |\n| Starch and sucrose metabolism         | ↓     | ↑         | 0.004   |",
+        "mode": "WORD_GRID_RECONSTRUCTED",
+        "comments": "Majority of members are up-regulated; ↓, Majority of members are FDR, false discovery rate.",
+        "pages": [
+          4
+        ]
+      }
+    ]
+  }
+}
